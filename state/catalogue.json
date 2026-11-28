@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1795852807,
+   "checked": 1795897010,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -165,7 +165,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1608/": {
-   "checked": 1795724311,
+   "checked": 1795897010,
    "details_checked": 1795724311,
    "complete": true,
    "validators": {},
@@ -665,6 +665,104 @@
     },
     "https://weeklyworker.co.uk/worker/1599/shortfall/": {
      "signature": "ccd73b52922c37c6ce28452b",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1598/": {
+   "checked": 1795897010,
+   "details_checked": 1795897010,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1598/new-records-for-old/": {
+     "signature": "37756a96d0ef19918f0875b5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/letters/": {
+     "signature": "ee94d447272d159059cd148f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/heatwaves-and-excess-deaths/": {
+     "signature": "1dd622e55fb1da55688a1aac",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/supporting-palestine-is-no-crime/": {
+     "signature": "93ff6ee81d0c3a861438a775",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/partyism-in-theory-and-practice/": {
+     "signature": "4c78b99b6e99c6d9a43885d2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/free-wheeling-dialectic/": {
+     "signature": "1ab61d712b749807ddb0eccf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/fraudsters-great-and-small/": {
+     "signature": "ea9f8bb58b9782aa0dc8d0a6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/slingshots-and-arrows/": {
+     "signature": "a7040e1c063a3bc43428bf25",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/upping-the-sanctions-war/": {
+     "signature": "87540a76926fad338e2c94e6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/online-communist-forum-sunday-august-30-5pm/": {
+     "signature": "2bc3451f30f37224a87de6cc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1598/five-days-to-go/": {
+     "signature": "91f1069767a7d86c8cd0a136",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1597/": {
+   "checked": 1795897010,
+   "details_checked": 1795897010,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1597/republics-dont-grow-on-trees/": {
+     "signature": "7e34c2629301c4f4a93aef0b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1597/letters/": {
+     "signature": "467feda7b3f16f04b8cfdcf2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1597/communist-university-2026/": {
+     "signature": "604693a85852f80a67a03c5a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1597/they-will-keep-coming/": {
+     "signature": "43046cdb6083a672f7303714",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1597/aping-harvey-weinstein/": {
+     "signature": "4cffaf477696d06f5b09c922",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1597/world-order-in-disorder/": {
+     "signature": "7a5ed3298aa2b3394c56e97a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1597/beyond-whose-pale/": {
+     "signature": "dc786d521950f8f32272d9ea",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1597/infantinos-botched-coup/": {
+     "signature": "406123da94541109a8c90b18",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1597/keep-them-coming/": {
+     "signature": "b006b525ddf246b3ae10cdef",
      "validators": {}
     }
    },
@@ -2926,6 +3024,335 @@
    "title": "Shortfall",
    "date": "2026-09-03",
    "lead": "Some disappointing news to start with: we fell rather short of the Weekly Worker’s monthly fighting fund target of £2,750 in August.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/new-records-for-old/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/new-records-for-old/",
+   "title": "New records for old",
+   "date": "2026-08-27",
+   "lead": "Civilisation itself is in danger. Heatwave after heatwave gives a terrifying glimpse of what the future holds. And now, after the thunderstorms and floods, we face a sixth heatwave, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/letters/",
+   "title": "Letters",
+   "date": "2026-08-27",
+   "lead": "Authoritarian DSA; Animal rights; Unite and SWP; Soviet sex; Sex work",
+   "lead_source": "editorial",
+   "authors": [
+    "Jon Hochschartner",
+    "Finn Lees",
+    "Tom G",
+    "Andrew Northall",
+    "John Michael Ryan"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/heatwaves-and-excess-deaths/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/heatwaves-and-excess-deaths/",
+   "title": "Heatwaves and excess deaths",
+   "date": "2026-08-27",
+   "lead": "Our bodies themselves are sending a clear message: something must be done about global warming as a matter of urgency. Already, reports James Linney, many thousands - perhaps millions - are needlessly dying",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/supporting-palestine-is-no-crime/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/supporting-palestine-is-no-crime/",
+   "title": "Supporting Palestine is no crime",
+   "date": "2026-08-27",
+   "lead": "Tony Greenstein was tried at Kingston Crown Court on charges of “inviting support for a proscribed terrorist organisation” - namely Hamas. He faced a possible 14-year sentence. Judge Sarah Plaschkes repeatedly warned him not to treat the proceedings as a “political forum”, threatened him with contempt and even dismissed these powerful closing remarks of his as the ramblings of an old man. The jury took just two hours and seven minutes to unanimously find him not guilty",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/partyism-in-theory-and-practice/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/partyism-in-theory-and-practice/",
+   "title": "Partyism in theory and practice",
+   "date": "2026-08-27",
+   "lead": "Communist University was a model of internationalism, and openings and discussion were of a high quality throughout. But we are not complacent - there should have been a much bigger attendance, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/free-wheeling-dialectic/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/free-wheeling-dialectic/",
+   "title": "Free-wheeling dialectic",
+   "date": "2026-08-27",
+   "lead": "Readings from Bertolt Brecht, Darko Suvin, Bill McGuire, Jimmy Reid and Aeschylus. Tam Dean Burn reports on the CU culture sessions",
+   "lead_source": "editorial",
+   "authors": [
+    "Tam Dean Burn"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/fraudsters-great-and-small/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/fraudsters-great-and-small/",
+   "title": "Fraudsters, great and small",
+   "date": "2026-08-27",
+   "lead": "He was undoubtedly the tragic victim of an openly racist attack dog and a baying mainstream media. However, maintaining that Jason Arday was not guilty of plagiarism is worse than useless. We need the truth about him and, more importantly, the whole neoliberal university system, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/slingshots-and-arrows/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/slingshots-and-arrows/",
+   "title": "Slingshots and arrows",
+   "date": "2026-08-27",
+   "lead": "Andy Hannah reviews Luke Kemp Goliath’s curse: the history and future of societal collapse Penguin Viking, 2025, pp579, £25",
+   "lead_source": "editorial",
+   "authors": [
+    "Andy Hannah"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "reviews": "Reviews"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/upping-the-sanctions-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/upping-the-sanctions-war/",
+   "title": "Upping the sanctions war",
+   "date": "2026-08-27",
+   "lead": "Having predictably failed to overthrow the Tehran regime through air power, the US has turned to threatening Iran’s trading partners, the most important being China, of course. Not surprisingly, says Yassamine Mather, there is no sign of a deal happening in the immediate future",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/online-communist-forum-sunday-august-30-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/online-communist-forum-sunday-august-30-5pm/",
+   "title": "Online Communist Forum, Sunday August 30 5pm",
+   "date": "2026-08-27",
+   "lead": "Trump too designates Palestine Action a terrorist organisation: who's next? Political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1598/five-days-to-go/": {
+   "url": "https://weeklyworker.co.uk/worker/1598/five-days-to-go/",
+   "title": "Five days to go",
+   "date": "2026-08-27",
+   "lead": "Welcome back to the Weekly Worker after our two‑week summer break.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/republics-dont-grow-on-trees/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/republics-dont-grow-on-trees/",
+   "title": "Republics don’t grow on trees",
+   "date": "2026-08-06",
+   "lead": "According to pollsters the king is more popular than ever. So much for the reassuring reformist dream that Charles would kill the monarchy all on his own, writes Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/letters/",
+   "title": "Letters",
+   "date": "2026-08-06",
+   "lead": "Two titans?; Terrorists so-called; Animal rights; It’s not cricket; Unite election; Red escorts",
+   "lead_source": "editorial",
+   "authors": [
+    "RD Hogan",
+    "Tony Greenstein",
+    "Jon Hochschartner",
+    "Jim Nelson",
+    "Dave Vincent",
+    "John Smithee"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/communist-university-2026/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/communist-university-2026/",
+   "title": "Communist University 2026",
+   "date": "2026-08-06",
+   "lead": "See the full timetable for the CPGB's annual school.",
+   "lead_source": "editorial",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/they-will-keep-coming/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/they-will-keep-coming/",
+   "title": "They will keep coming",
+   "date": "2026-08-06",
+   "lead": "Driven by lack of opportunity, poverty, wars, social chaos and climate change, millions of Africans head north in the hope of eventually getting to Europe, Ceuta being just an extreme example. So, asks Eddie Ford, how should the workers’ movement respond?",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/aping-harvey-weinstein/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/aping-harvey-weinstein/",
+   "title": "Aping Harvey Weinstein",
+   "date": "2026-08-06",
+   "lead": "Demanding that elected members of the central executive committee sign non-disclosure agreements is surely a sign of complete political, moral and organisational bankruptcy, says Carla Roberts. Jeremy Corbyn and Karie Murphy ought to hang their heads in shame",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/world-order-in-disorder/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/world-order-in-disorder/",
+   "title": "World order in disorder",
+   "date": "2026-08-06",
+   "lead": "Has Iran won its war with America? Has China’s century arrived? What about Russia and the war in Ukraine? Yassamine Mather interviewed Mike Macnair for the leftwing Iranian online channel, Jonbesh TV",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair",
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/beyond-whose-pale/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/beyond-whose-pale/",
+   "title": "Beyond whose pale?",
+   "date": "2026-08-06",
+   "lead": "Pauline Hanson’s far-right One Nation is on the rise. Its politics are undoubtedly bigoted and vile, but are they that different from the bourgeois mainstream? David Lockwood warns against simplistic responses",
+   "lead_source": "editorial",
+   "authors": [
+    "David Lockwood"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/infantinos-botched-coup/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/infantinos-botched-coup/",
+   "title": "Infantino’s botched coup",
+   "date": "2026-08-06",
+   "lead": "FIFA’s president has survived for the moment, but his attempt to sell off the World Cup spectacularly backfired. Carl Collins says communists can organise supporters to take control of the beautiful game",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1597/keep-them-coming/": {
+   "url": "https://weeklyworker.co.uk/worker/1597/keep-them-coming/",
+   "title": "Keep them coming",
+   "date": "2026-08-06",
+   "lead": "Let me start by reminding readers that the Weekly Worker is about to begin its two-week summer break. In other words, there will be no issue published on August 13 or 20 and the next edition will be on Thursday August 27.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
