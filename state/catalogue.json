@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1795937999,
+   "checked": 1795984833,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -112,7 +112,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1609/": {
-   "checked": 1795852807,
+   "checked": 1795984833,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -865,6 +865,92 @@
     },
     "https://weeklyworker.co.uk/worker/1595/keep-it-rolling-in/": {
      "signature": "8fbf60028b13c70a1bcc88dd",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1594/": {
+   "checked": 1795984833,
+   "details_checked": 1795984833,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1594/return-of-the-military-option/": {
+     "signature": "36d12748842954dcedd87773",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1594/letters/": {
+     "signature": "0abd90217d5d3479ce548e2d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1594/end-dictatorial-control/": {
+     "signature": "747dff7ae87f451041950fdc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1594/anyone-but-england/": {
+     "signature": "643304eb75c0cc51a96612e2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1594/final-death-throes/": {
+     "signature": "c8022ca501482f9df0ba798d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1594/principles-and-guidelines/": {
+     "signature": "0bf3f9d7c19bc4ce3859ef84",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1594/nigel-farage-and-rule-5/": {
+     "signature": "f7e2e1f67a23532c55385bb4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1594/online-communist-forum-sunday-july-19-5pm/": {
+     "signature": "73fc94483e26bda9fe327753",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1594/essential-campaign/": {
+     "signature": "7e9044948801a9138bc24856",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1593/": {
+   "checked": 1795984833,
+   "details_checked": 1795984833,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1593/celebrating-the-defiled-republic/": {
+     "signature": "2b7f112adb64cb91bdf12944",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1593/letters/": {
+     "signature": "351a4c82eb3060fb4da2adb7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1593/from-independence-to-empire/": {
+     "signature": "710c086a28055e192c994898",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1593/karies-clampdown-and-a-mini-me/": {
+     "signature": "193e8132d38315411136b0a7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1593/funeral-in-mashhad/": {
+     "signature": "a882259e97bbd057be68dda5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1593/drones-versus-butter/": {
+     "signature": "019cb85509913ef29d3f4945",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1593/online-communist-forum-sunday-july-12-5pm/": {
+     "signature": "7279d6fe04dfa745b67e8070",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1593/more-than-welcome/": {
+     "signature": "3ce40c0e8c2dff768d31344d",
      "validators": {}
     }
    },
@@ -3802,6 +3888,289 @@
    "title": "Keep it rolling in",
    "date": "2026-07-23",
    "lead": "Things are looking pretty good for this month’s fighting fund - especially after the last seven days, when no less than £1,047 came our way in donations!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/return-of-the-military-option/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/return-of-the-military-option/",
+   "title": "Return of the military option",
+   "date": "2026-07-16",
+   "lead": "Trump is threatening to dramatically escalate attacks. In return Iran strikes against America’s regional allies. There is a distinct danger, warns Yassamine Mather, of a wider conflagration",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/letters/",
+   "title": "Letters",
+   "date": "2026-07-16",
+   "lead": "You’re all mad; Anti-Zionist fool; You’re unwelcome; N-word shocking; N-word secondary; Anti-Semitism; Don’t say it; Off kilter",
+   "lead_source": "editorial",
+   "authors": [
+    "An Immigrant Communist",
+    "Ian Donovan",
+    "Joseph ‘Raz’ O’Connor Meldau",
+    "Brunhilda Olding",
+    "Paul Cooper",
+    "Bill Wright",
+    "Dovah",
+    "Martin Greenfield"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/end-dictatorial-control/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/end-dictatorial-control/",
+   "title": "End dictatorial control",
+   "date": "2026-07-16",
+   "lead": "Whether it is Spain or Argentina, the lasting legacy of the 2026 World Cup will be the open violation of football’s integrity by its own governing body. The game cannot be left in the hands of FIFA, insists Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/anyone-but-england/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/anyone-but-england/",
+   "title": "Anyone but England?",
+   "date": "2026-07-16",
+   "lead": "Despite going down to Argentina, there is still England vs France. Should we apply Lenin’s revolutionary defeatism to this and other matches? Can such an approach win the masses to revolution, or does it leave revolutionaries isolated from the masses? Carl Collins looks at football culture",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/final-death-throes/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/final-death-throes/",
+   "title": "Final death throes",
+   "date": "2026-07-16",
+   "lead": "Rebellion on the YP leadership cannot save the Corbyn party, says Carla Roberts - and not only because it will continue to be dominated by his right-hand woman, Karie Murphy",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/principles-and-guidelines/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/principles-and-guidelines/",
+   "title": "Principles and guidelines",
+   "date": "2026-07-16",
+   "lead": "Ever expanding rules, elaborate procedures and three-minute limits are a gift to bureaucrats and the full-time apparatus. Mike Macnair argues for openness, time for debate and the right to organise around alternative perspectives",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/nigel-farage-and-rule-5/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/nigel-farage-and-rule-5/",
+   "title": "Nigel Farage and rule 5",
+   "date": "2026-07-16",
+   "lead": "The mainstream media is bigging up a candidate dressed as a bin. But the only way to really see off the threat from Nigel Farage and the far right is by fighting for independent working class politics, argues Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/online-communist-forum-sunday-july-19-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/online-communist-forum-sunday-july-19-5pm/",
+   "title": "Online Communist Forum, Sunday July 19 5pm",
+   "date": "2026-07-16",
+   "lead": "Meet the new boss, same as the old boss: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1594/essential-campaign/": {
+   "url": "https://weeklyworker.co.uk/worker/1594/essential-campaign/",
+   "title": "Essential campaign",
+   "date": "2026-07-16",
+   "lead": "With half the month gone, as I write, we’re quite a bit behind the going rate if we’re going to make that £2,750 target for July.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1593/celebrating-the-defiled-republic/": {
+   "url": "https://weeklyworker.co.uk/worker/1593/celebrating-the-defiled-republic/",
+   "title": "Celebrating the defiled republic",
+   "date": "2026-07-09",
+   "lead": "Two hundred and fifty years after the declaration of independence, America still awaits democracy. Only a third revolution can achieve that, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1593/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1593/letters/",
+   "title": "Letters",
+   "date": "2026-07-09",
+   "lead": "N-word; Prohibitions; Lexit hero; YP suspensions; Slick rebrand; Tony’s rants; Faction ban; Britain looted; Cuba work",
+   "lead_source": "editorial",
+   "authors": [
+    "A Black Communist",
+    "Stephanie David",
+    "Gregor Gall",
+    "Republic YP",
+    "Matthew B",
+    "Pete Gregson",
+    "Tony Clark",
+    "Elijah Traven",
+    "Julia Emery"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1593/from-independence-to-empire/": {
+   "url": "https://weeklyworker.co.uk/worker/1593/from-independence-to-empire/",
+   "title": "From independence to empire",
+   "date": "2026-07-09",
+   "lead": "The history of the United States can be divided into four distinct stages. Michael Roberts takes a panoramic look at what is now a descaling hegemon. China is its main rival",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1593/karies-clampdown-and-a-mini-me/": {
+   "url": "https://weeklyworker.co.uk/worker/1593/karies-clampdown-and-a-mini-me/",
+   "title": "Karie’s clampdown and a mini-me",
+   "date": "2026-07-09",
+   "lead": "The botched suspension of three members of YP’s central executive committee is yet another sign of suicidal control-freakery. But, says Carla Roberts, there is a general problem on the left when it comes to free speech",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1593/funeral-in-mashhad/": {
+   "url": "https://weeklyworker.co.uk/worker/1593/funeral-in-mashhad/",
+   "title": "Funeral in Mashhad",
+   "date": "2026-07-09",
+   "lead": "The late Ali Khamenei is being transformed into a potent symbol. But, with his son and successor completely absent, continued sanctions and an on-off war, factional rivalries above may become more acute. Meanwhile, those below experience continued repression and worsening conditions. Yassamine Mather reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1593/drones-versus-butter/": {
+   "url": "https://weeklyworker.co.uk/worker/1593/drones-versus-butter/",
+   "title": "Drones versus butter",
+   "date": "2026-07-09",
+   "lead": "Like his predecessor, Andy Burnham is committed to spending more on the military. Communists, on the other hand, say ‘not a person, not a penny’ for the bourgeois armed forces - a slogan we combine with the call for a popular militia. Eddie Ford explains",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1593/online-communist-forum-sunday-july-12-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1593/online-communist-forum-sunday-july-12-5pm/",
+   "title": "Online Communist Forum, Sunday July 12 5pm",
+   "date": "2026-07-09",
+   "lead": "Nigel Farage’s resignation: voters should decide who they want, not the Commission for Standards and MPs",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1593/more-than-welcome/": {
+   "url": "https://weeklyworker.co.uk/worker/1593/more-than-welcome/",
+   "title": "More than welcome!",
+   "date": "2026-07-09",
+   "lead": "I t’s not been a bad week for the Weekly Worker fighting fund - £414 has come our way, taking our July running total up to £668.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
