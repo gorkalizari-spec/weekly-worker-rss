@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1795897010,
+   "checked": 1795937999,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -55,7 +55,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1795814785,
+   "checked": 1795937999,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -763,6 +763,108 @@
     },
     "https://weeklyworker.co.uk/worker/1597/keep-them-coming/": {
      "signature": "b006b525ddf246b3ae10cdef",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1596/": {
+   "checked": 1795937999,
+   "details_checked": 1795937999,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1596/hell-on-earth/": {
+     "signature": "a58648aae3b29ea0484a5c35",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/letters/": {
+     "signature": "c5f59d940f9a88e163432e5d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/sleaze-at-the-seaside/": {
+     "signature": "9210b49ace50e59fa2d66e8b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/guided-by-conscience-not-judges/": {
+     "signature": "e32336143bca8a3744644e9b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/no-bans-no-coalitions/": {
+     "signature": "aade88cdf863b90847190458",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/playing-for-highest-stakes/": {
+     "signature": "cd5a4072a03d7ca7360cef1e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/capitalisms-compressed-game/": {
+     "signature": "ab35f059e92aeeddd61193ef",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/nothing-is-fixed-or-finished/": {
+     "signature": "2761cdf53f1c8cb53700d183",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/oppose-both-imperialism-and-tyranny/": {
+     "signature": "e594fd5bb32a2e94adc6951b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/online-communist-forum-sunday-august-2-5pm/": {
+     "signature": "8181e6d95eb03a5406ff5af7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1596/just-a-week-away/": {
+     "signature": "ea8f24f5fb3e369b50f6d41a",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1595/": {
+   "checked": 1795937999,
+   "details_checked": 1795937999,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1595/cut-from-the-same-cloth/": {
+     "signature": "05d70878f8a522b6d20c152d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/letters/": {
+     "signature": "bcd301c040d4712db1f6aa76",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/polemic-not-shibboleths/": {
+     "signature": "6bbf5fe946bad53157780446",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/break-from-failed-nostrums/": {
+     "signature": "48acdccf43aeb2277ad5302a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/rebellion-that-never-was/": {
+     "signature": "0fb4e5006f17e8b233028cac",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/most-profitable-yet/": {
+     "signature": "23f9cf55fc99b76cf8f9f23f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/back-to-a-hothouse-earth/": {
+     "signature": "86803480adc9b256fa19b58f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/deadlock-and-danger-of-escalation/": {
+     "signature": "2db7ebe29f006d4c6a5d18be",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/online-communist-forum-sunday-july-26-5pm/": {
+     "signature": "91ed9e519eca29898da3bee7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1595/keep-it-rolling-in/": {
+     "signature": "8fbf60028b13c70a1bcc88dd",
      "validators": {}
     }
    },
@@ -3353,6 +3455,353 @@
    "title": "Keep them coming",
    "date": "2026-08-06",
    "lead": "Let me start by reminding readers that the Weekly Worker is about to begin its two-week summer break. In other words, there will be no issue published on August 13 or 20 and the next edition will be on Thursday August 27.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/hell-on-earth/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/hell-on-earth/",
+   "title": "Hell on Earth",
+   "date": "2026-07-30",
+   "lead": "Record temperatures, intense rainfall, terrifying whirlwinds and murderous wildfires - all are sure signs of a runaway climate crisis that can only get worse. The solution cannot lie in tinkering with capitalism. There has to be climate communism, argues Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/letters/",
+   "title": "Letters",
+   "date": "2026-07-30",
+   "lead": "‘Partyist’ leader?; DSYP marsh; N-word bore; Union factions; Day of mourning; Irish visionaries?; Family abolition",
+   "lead_source": "editorial",
+   "authors": [
+    "Katy MacIntyre",
+    "Dovah",
+    "Jacob Berkson",
+    "Marcus Strom",
+    "David Lindsay",
+    "Billy Clark",
+    "Mila Volkova"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/sleaze-at-the-seaside/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/sleaze-at-the-seaside/",
+   "title": "Sleaze at the seaside",
+   "date": "2026-07-30",
+   "lead": "Can Farage get out from under the mounting corruption allegations against him and his party? As bad as it looks, don’t bet against him, warns Paul Demarty. For certain, negative SWP campaign won’t make an iota of difference",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/guided-by-conscience-not-judges/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/guided-by-conscience-not-judges/",
+   "title": "Guided by conscience, not judges",
+   "date": "2026-07-30",
+   "lead": "Prompted by Rajiv Menon KC being prosecuted for contempt over his defiant Palestine Action defence speech, Mike Macnair shows that the struggle to defend and extend the jury system has a long and contested history",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/no-bans-no-coalitions/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/no-bans-no-coalitions/",
+   "title": "No bans, no coalitions",
+   "date": "2026-07-30",
+   "lead": "There are calls to end the ‘firewall’ against the AfD, there are calls to ban it too. Carla Roberts says we need independent working class politics and our own ‘firewall’ against coalitions with bourgeois parties",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "european-left": "European left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/playing-for-highest-stakes/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/playing-for-highest-stakes/",
+   "title": "Playing for highest stakes",
+   "date": "2026-07-30",
+   "lead": "Hyperscalers are banking on two colossal assumptions. First, that AI will be profitable - eventually. Second, that there will be widespread demand for AI - and soon. Michael Roberts investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/capitalisms-compressed-game/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/capitalisms-compressed-game/",
+   "title": "Capitalism’s compressed game",
+   "date": "2026-07-30",
+   "lead": "Cricket was born in rural England and spread globally alongside British colonialism. Nowadays, however, India is the dominant force and, as shown by The Hundred, commercial considerations rule, says Carl Collins",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/nothing-is-fixed-or-finished/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/nothing-is-fixed-or-finished/",
+   "title": "Nothing is fixed or finished",
+   "date": "2026-07-30",
+   "lead": "We are seeking to establish a collective of artists, musicians, scientists, academics and activists who can work together across a range of performative platforms. Tam Dean Burn looks forward to the evening culture sessions at this year’s CU",
+   "lead_source": "editorial",
+   "authors": [
+    "Tam Dean Burn"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/oppose-both-imperialism-and-tyranny/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/oppose-both-imperialism-and-tyranny/",
+   "title": "Oppose both imperialism and tyranny",
+   "date": "2026-07-30",
+   "lead": "Trump promises to mete out a beating. Saudi Arabia becomes directly involved. Pezeshkian urges Iranians to stand firm against the enemy. Yassamine Mather explains why the ceasefire could not hold",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/online-communist-forum-sunday-august-2-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/online-communist-forum-sunday-august-2-5pm/",
+   "title": "Online Communist Forum, Sunday August 2 5pm",
+   "date": "2026-07-30",
+   "lead": "Mike Macnair: Against Robert’s rules and all that bureaucratic crap",
+   "lead_source": "excerpt",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1596/just-a-week-away/": {
+   "url": "https://weeklyworker.co.uk/worker/1596/just-a-week-away/",
+   "title": "Just a week away",
+   "date": "2026-07-30",
+   "lead": "There is now just over a week to go before Communist University, the CPGB’s annual week-long summer school, which begins on Saturday August 8. In other words, next week will be the final issue of the Weekly Worker before our normal two-week summer break.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/cut-from-the-same-cloth/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/cut-from-the-same-cloth/",
+   "title": "Cut from the same cloth",
+   "date": "2026-07-23",
+   "lead": "Andy Burnham claims he will head a ‘cost of living’ government that will bring back hope and turn the page on 40 years of Thatcherism. But he will do nothing of the sort, reckons Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/letters/",
+   "title": "Letters",
+   "date": "2026-07-23",
+   "lead": "SWP booted; Neo Spart nats; Unite election; Follow SF lead; 1905 dreaming; Still going strong; My permission; Domesticated left; Follow Mandelson; Ageism as well",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul O’Keeffe",
+    "Eibhlin McColgan",
+    "Tony Greenstein",
+    "Elijah Traven",
+    "K Sean",
+    "David John Douglass",
+    "A Black Communist",
+    "Maciej Zurowski",
+    "Steve Freeman",
+    "Margaret Stone"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/polemic-not-shibboleths/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/polemic-not-shibboleths/",
+   "title": "Polemic, not shibboleths",
+   "date": "2026-07-23",
+   "lead": "Overthrowing capitalism entails a culture of radical free speech, not least in the left and our own movement. Paul Demarty responds to the ‘N-word affair’",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/break-from-failed-nostrums/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/break-from-failed-nostrums/",
+   "title": "Break from failed nostrums",
+   "date": "2026-07-23",
+   "lead": "Decision-making must be removed from the hands of the full-time apparatus and take place at the appropriate level. This necessarily involves a narrowing of choices. Mike Macnair concludes his series on procedural principles by discussing the advantages of democratic centralism",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/rebellion-that-never-was/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/rebellion-that-never-was/",
+   "title": "Rebellion that never was",
+   "date": "2026-07-23",
+   "lead": "Opposition forces on the CEC might actually constitute a small majority now. But they have neither the organisational cohesion nor the politics required to carry out the revolution that is needed, explains Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/most-profitable-yet/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/most-profitable-yet/",
+   "title": "Most profitable yet",
+   "date": "2026-07-23",
+   "lead": "Crass commercialisation, a source of huge FIFA revenues, crude political interference by Donald Trump, but also moments of pure football joy. Carl Collins weighs up the pros and cons",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/back-to-a-hothouse-earth/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/back-to-a-hothouse-earth/",
+   "title": "Back to a hothouse earth",
+   "date": "2026-07-23",
+   "lead": "Jack Conrad reviews Bill McGuire The fate of the world: a history and future of the climate crisis Harper Collins, 2026, pp265, £20",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/deadlock-and-danger-of-escalation/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/deadlock-and-danger-of-escalation/",
+   "title": "Deadlock and danger of escalation",
+   "date": "2026-07-23",
+   "lead": "American air superiority is overwhelming, but it cannot stop retaliation or open the Strait of Hormuz. Meanwhile, civilian targets are increasingly being hit, warns Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/online-communist-forum-sunday-july-26-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/online-communist-forum-sunday-july-26-5pm/",
+   "title": "Online Communist Forum, Sunday July 26 5pm",
+   "date": "2026-07-23",
+   "lead": "Andy Burnham’s new cabinet: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1595/keep-it-rolling-in/": {
+   "url": "https://weeklyworker.co.uk/worker/1595/keep-it-rolling-in/",
+   "title": "Keep it rolling in",
+   "date": "2026-07-23",
+   "lead": "Things are looking pretty good for this month’s fighting fund - especially after the last seven days, when no less than £1,047 came our way in donations!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
