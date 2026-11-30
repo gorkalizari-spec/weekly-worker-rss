@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1795984833,
+   "checked": 1796027984,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -55,7 +55,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1795937999,
+   "checked": 1796027984,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -951,6 +951,104 @@
     },
     "https://weeklyworker.co.uk/worker/1593/more-than-welcome/": {
      "signature": "3ce40c0e8c2dff768d31344d",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1592/": {
+   "checked": 1796027984,
+   "details_checked": 1796027984,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1592/ten-years-after/": {
+     "signature": "e7e9217b20de27cc9495a17e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/letters/": {
+     "signature": "0c7ab28c97748303206cd039",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/preparing-for-the-worst/": {
+     "signature": "fa53abf90dd3108af279ad3d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/obscene-wealth-not-main-problem/": {
+     "signature": "3c56fcc85041b505edc9d843",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/legalism-and-labyrinthine-rules/": {
+     "signature": "e5b5155bf9f45d0fd5fca771",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/change-and-stasis/": {
+     "signature": "a156855608307b3e3eabf4ad",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/my-summer-reading/": {
+     "signature": "880a0bb8d3da3efd60c6eda3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/more-than-a-matter-of-words/": {
+     "signature": "ca6227598ade11cd58c0a5eb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/online-communist-forum-sunday-july-5-5pm/": {
+     "signature": "cfc46d493a6d8db31cbb695f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1592/you-did-it/": {
+     "signature": "6d7e0c45a96220b814e3aa5a",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1591/": {
+   "checked": 1796027984,
+   "details_checked": 1796027984,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1591/meet-the-new-boss-same-as-the-old-boss/": {
+     "signature": "31919083c5e8c8f530124e71",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/letters/": {
+     "signature": "d8be7d9ffa3293f008fa2fe7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/two-letters-for-andy/": {
+     "signature": "d10d909d7bde7d6a5193898e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/makerfield-was-historic/": {
+     "signature": "bd3b7065cd72f4b8d55569a9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/time-is-on-our-side/": {
+     "signature": "d498da4df78fbeea68555980",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/north-of-the-border/": {
+     "signature": "7725f49656b63b1cc280d12e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/existential-eco-threat/": {
+     "signature": "7bbe18cf0d1e98a27f3e49ee",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/negotiations-proceed-in-geneva/": {
+     "signature": "77528da2ac2d6dcbb240f415",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/online-communist-forum-sunday-june-28-5pm/": {
+     "signature": "52f9aff105454c7a72d7c22c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1591/vital-necessities/": {
+     "signature": "01a831ff17630bf27590a946",
      "validators": {}
     }
    },
@@ -4171,6 +4269,337 @@
    "title": "More than welcome!",
    "date": "2026-07-09",
    "lead": "I t’s not been a bad week for the Weekly Worker fighting fund - £414 has come our way, taking our July running total up to £668.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/ten-years-after/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/ten-years-after/",
+   "title": "Ten years after",
+   "date": "2026-07-02",
+   "lead": "Brexit went hand-in-hand with the promise of national freedom, economic dynamism, the shredding of bureaucratic regulations and a massive NHS spending boost. Few would argue nowadays that anything like that has been delivered, writes Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/letters/",
+   "title": "Letters",
+   "date": "2026-07-02",
+   "lead": "YP Durham; Gregson’s ego; RS21 network; ‘Partyists’ split; Bolshevik cancer?; Long downturn",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer",
+    "Tony Greenstein",
+    "Billy Clark",
+    "Dovah",
+    "Andrew Northall",
+    "Dylan Riley, Robert Brenner"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/preparing-for-the-worst/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/preparing-for-the-worst/",
+   "title": "Preparing for the worst",
+   "date": "2026-07-02",
+   "lead": "Record heatwaves in the UK and across Europe provide a grim harbinger of things to come, writes Eddie Ford. Meanwhile far-right ideologues demonise Ed Miliband because of his commitment to achieving net zero by 2050",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/obscene-wealth-not-main-problem/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/obscene-wealth-not-main-problem/",
+   "title": "Obscene wealth not main problem",
+   "date": "2026-07-02",
+   "lead": "Instead of showing how ‘transparent’ the royal family is, writes Carla Roberts, the release of the tax returns of Charles III and William Mountbatten-Windsor shows how vulnerable this abhorrent institution really is",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/legalism-and-labyrinthine-rules/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/legalism-and-labyrinthine-rules/",
+   "title": "Legalism and labyrinthine rules",
+   "date": "2026-07-02",
+   "lead": "Neither Major Henry M Robert nor Lord (Walter) Citrine provide the approach needed by the revolutionary working class. Mike Macnair critiques the widely accepted parliamentary forms of decision-making in the third of a series of articles",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/change-and-stasis/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/change-and-stasis/",
+   "title": "Change and stasis",
+   "date": "2026-07-02",
+   "lead": "Andy Burnham will be crowned leader and become the seventh prime minster in ten years. We should not expect a mass influx into the Labour Party. Scott Evans reports on the June 28 aggregate of CPGB comrades",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/my-summer-reading/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/my-summer-reading/",
+   "title": "My summer reading",
+   "date": "2026-07-02",
+   "lead": "Here are three widely-read titles that I could not ignore, writes Michael Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/more-than-a-matter-of-words/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/more-than-a-matter-of-words/",
+   "title": "More than a matter of words",
+   "date": "2026-07-02",
+   "lead": "Negotiations are happening, but their significance is much disputed and there are those, not least inside Iran, who want no agreement. Then there is Lebanon and the danger of civil war. Yassamine Mather reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/online-communist-forum-sunday-july-5-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/online-communist-forum-sunday-july-5-5pm/",
+   "title": "Online Communist Forum, Sunday July 5 5pm",
+   "date": "2026-07-02",
+   "lead": "Guns vs butter: the outgoing Starmer government’s £298bn defence investment plan",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1592/you-did-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1592/you-did-it/",
+   "title": "You did it!",
+   "date": "2026-07-02",
+   "lead": "Well done, comrades! Once again, you took us past the Weekly Worker monthly fighting fund target of £2,750! Thanks to some excellent donations in the last six days of the month, our running total was boosted by a more than useful £788, taking our final June total up to £2,937.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/meet-the-new-boss-same-as-the-old-boss/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/meet-the-new-boss-same-as-the-old-boss/",
+   "title": "Meet the new boss, same as the old boss",
+   "date": "2026-06-25",
+   "lead": "Sir Keir was not a total failure. He did a ‘good job’ in thoroughly marginalising the Labour left. But will Andy Burnham be any different? Unlikely, given the objective conditions, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/letters/",
+   "title": "Letters",
+   "date": "2026-06-25",
+   "lead": "Just conjecture; Fan fiction; Pro-western; Critical support?; Dead trans; Missed me?; Editorial note",
+   "lead_source": "editorial",
+   "authors": [
+    "Max Shanly",
+    "Bryce Bailey",
+    "Maciej Zurowski",
+    "Ted Reese",
+    "Jackson Unger",
+    "Pete Gregson",
+    "Peter Manson"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/two-letters-for-andy/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/two-letters-for-andy/",
+   "title": "Two letters for Andy",
+   "date": "2026-06-25",
+   "lead": "Can he halt long-term British decline with his Manchesterism magic? Within the confines of the present political system, can anyone? Paul Demarty examines the prospects for the ‘king of the north’",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/makerfield-was-historic/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/makerfield-was-historic/",
+   "title": "Makerfield was historic",
+   "date": "2026-06-25",
+   "lead": "Andy Burnham gained a sweeping victory, but it would be foolish to project the results onto the national picture. People were not only voting against Reform, but to get rid of a widely despised prime minister, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/time-is-on-our-side/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/time-is-on-our-side/",
+   "title": "Time is on our side",
+   "date": "2026-06-25",
+   "lead": "Quick decision-making is perfectly understandable during civil war conditions. But to create unity, prevent irresponsible splits and to educate the party and the working class, provision must be made for extensive debate. Mike Macnair continues to explore procedural principles",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/north-of-the-border/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/north-of-the-border/",
+   "title": "North of the border",
+   "date": "2026-06-25",
+   "lead": "Labour trailed far behind in Scotland’s two by-elections. The trade union movement commits to bone-headed sectionalism. As for the left nationalists, they merely serve petty bourgeois nationalism. Tam Dean Burn comments",
+   "lead_source": "editorial",
+   "authors": [
+    "Tam Dean Burn"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/existential-eco-threat/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/existential-eco-threat/",
+   "title": "Existential eco threat",
+   "date": "2026-06-25",
+   "lead": "London’s Raindance is the largest independent film festival in the UK. Launched in 1993, its 34th festival featured 197 films from around the world, including many by first-time film makers. Jim Moody looks at three which highlight the ecological impact of capitalism",
+   "lead_source": "editorial",
+   "authors": [
+    "Jim Moody"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/negotiations-proceed-in-geneva/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/negotiations-proceed-in-geneva/",
+   "title": "Negotiations proceed in Geneva",
+   "date": "2026-06-25",
+   "lead": "There is little enthusiasm for the interim agreement. In Iran, hardliners wanted to keep on fighting and have, as a result, suffered from a government crackdown. But, in Israel, there is fear that Trump is putting his personal political interests first. Yassamine Mather looks at the new rhetoric coming from Washington",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/online-communist-forum-sunday-june-28-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/online-communist-forum-sunday-june-28-5pm/",
+   "title": "Online Communist Forum, Sunday June 28 5pm",
+   "date": "2026-06-25",
+   "lead": "Andy Burnham and the keys of No10",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1591/vital-necessities/": {
+   "url": "https://weeklyworker.co.uk/worker/1591/vital-necessities/",
+   "title": "Vital necessities",
+   "date": "2026-06-25",
+   "lead": "As I write, there are just six days left in June for us to reach that much needed fundraising monthly target of £2,750. As things stand, we have £2,149 in the kitty, so another £601 will do the trick!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
