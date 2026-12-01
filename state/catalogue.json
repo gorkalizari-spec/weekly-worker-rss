@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796027984,
+   "checked": 1796092325,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -112,7 +112,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1609/": {
-   "checked": 1795984833,
+   "checked": 1796092325,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1049,6 +1049,108 @@
     },
     "https://weeklyworker.co.uk/worker/1591/vital-necessities/": {
      "signature": "01a831ff17630bf27590a946",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1590/": {
+   "checked": 1796092325,
+   "details_checked": 1796092325,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1590/art-of-the-memorandum/": {
+     "signature": "5790e06f6fad8292755082cf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/letters/": {
+     "signature": "dbe1f1a9b4c59fdff28dae72",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/attempting-to-silence-us-all/": {
+     "signature": "411e837b7e1793de7524b9c2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/who-wants-to-be-a-trillionaire/": {
+     "signature": "156c49a64463507d8e63e0b1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/rot-at-the-heart/": {
+     "signature": "eb2b28bbe3145733466a1d75",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/centrality-of-democracy/": {
+     "signature": "29a4b33352c2328932c28fbb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/labours-toxic-arms-race/": {
+     "signature": "f2f9bf6c41ddbe14ef67ce62",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/politics-of-restoration/": {
+     "signature": "4a819f11900b0ec8d1ee5229",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/popular-and-respected/": {
+     "signature": "88c04734ed1eb0d5055a2981",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/online-communist-forum-sunday-june-21-5pm/": {
+     "signature": "086db47e96f8669aefd1fc7f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1590/we-can-do-it/": {
+     "signature": "6a21500ea149a9e2a839d049",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1589/": {
+   "checked": 1796092325,
+   "details_checked": 1796092325,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1589/explaining-henry-nowak/": {
+     "signature": "3d071c6ddb1bae16aaaca573",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/letters/": {
+     "signature": "c555f09dbfe1bbf892e99d4d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/just-one-big-trade/": {
+     "signature": "473231ba9f9bdd23de552235",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/another-fine-mess/": {
+     "signature": "3efb96266f058a4ec1fb9ac4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/statements-from-connections-convention/": {
+     "signature": "46059dc49d12fe74a55eaebd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/beautiful-game-ugly-bans/": {
+     "signature": "9d3ffc94585e1daf7372f1b9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/immunising-the-world/": {
+     "signature": "066f3d4218481c232024c59f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/fuel-on-the-fire/": {
+     "signature": "4855b2a2ccd2faec1a8c81d3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/online-communist-forum-sunday-june-14-5pm/": {
+     "signature": "28fa0638661ffe75e62e566b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1589/good-work/": {
+     "signature": "6bdf56e816555dd18c0c21c9",
      "validators": {}
     }
    },
@@ -4600,6 +4702,350 @@
    "title": "Vital necessities",
    "date": "2026-06-25",
    "lead": "As I write, there are just six days left in June for us to reach that much needed fundraising monthly target of £2,750. As things stand, we have £2,149 in the kitty, so another £601 will do the trick!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/art-of-the-memorandum/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/art-of-the-memorandum/",
+   "title": "Art of the memorandum",
+   "date": "2026-06-18",
+   "lead": "The interim agreement extends the ceasefire, opens the Strait of Hormuz and, perhaps, ends the four months of conflict between the two countries. With both sides claiming victory, Yassamine Mather gives her take on the diplomacy to come",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/letters/",
+   "title": "Letters",
+   "date": "2026-06-18",
+   "lead": "Shanly resigns; WP nonsense; Atheist chime; Imperial China?; Left patriarchs; Mind control; Far-right march",
+   "lead_source": "editorial",
+   "authors": [
+    "Jon Benson",
+    "Carla Roberts",
+    "Bill Wright",
+    "Kieran Jeffs",
+    "Deb Foulkes",
+    "Tony Clark",
+    "Anna Price"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/attempting-to-silence-us-all/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/attempting-to-silence-us-all/",
+   "title": "Attempting to silence us all",
+   "date": "2026-06-18",
+   "lead": "Top British judges show themselves to be stunningly ignorant about basic British history. Clearly we should have no illusions in such people, including when they sit in international courts. Rather we should put our trust in the working class movement and mass politics, writes Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/who-wants-to-be-a-trillionaire/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/who-wants-to-be-a-trillionaire/",
+   "title": "Who wants to be a trillionaire?",
+   "date": "2026-06-18",
+   "lead": "Amid an increasingly obvious tech bubble, Elon Musk has added a 13th digit to his net worth. Paul Demarty asks what this tells us about American capitalism today",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/rot-at-the-heart/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/rot-at-the-heart/",
+   "title": "Rot at the heart",
+   "date": "2026-06-18",
+   "lead": "Erdoğan’s blatant intervention in the internal affairs of the main opposition party is all part of a master plan to ensure him a third presidential term. Meanwhile, lacking a principled programme, the left is reduced to tailism. Esen Uslu reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/centrality-of-democracy/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/centrality-of-democracy/",
+   "title": "Centrality of democracy",
+   "date": "2026-06-18",
+   "lead": "Too many on the left consider lengthy debates, polemics, decision-making votes and minority rights a diversion from the ‘real struggle’. A fundamental error. Mike Macnair begins a series of articles",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/labours-toxic-arms-race/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/labours-toxic-arms-race/",
+   "title": "Labour’s toxic arms race",
+   "date": "2026-06-18",
+   "lead": "British imperialism is weak economically and yet feels obliged to commit to bigger and bigger arms budgets. However, we need to do more than oppose increases in so-called defence spending, argues Carl Collins",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/politics-of-restoration/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/politics-of-restoration/",
+   "title": "Politics of restoration",
+   "date": "2026-06-18",
+   "lead": "Challenging Reform UK from the right, Rupert Lowe’s Restore Britain not only has open fascist support, it is finding a real resonance for its promise to reverse mass migration and hold a binding referendum on the death penalty, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/popular-and-respected/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/popular-and-respected/",
+   "title": "Popular and respected",
+   "date": "2026-06-18",
+   "lead": "He loved many things: cigarettes, good-looking young men, restaurants, opera and Picasso ... but above all he loved his art. Mike Belbin remembers David Hockney July 9 1937-June 11 2026",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Belbin"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/online-communist-forum-sunday-june-21-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/online-communist-forum-sunday-june-21-5pm/",
+   "title": "Online Communist Forum, Sunday June 21 5pm",
+   "date": "2026-06-18",
+   "lead": "Assessing Makerfield",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1590/we-can-do-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1590/we-can-do-it/",
+   "title": "We can do it",
+   "date": "2026-06-18",
+   "lead": "With exactly two weeks still to go before the end of June, I am confident that the Weekly Worker monthly fighting fund target of £2,750 is within reach. But will we actually get there? So far we have raised £1,420, meaning that we still need another £1,330.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/explaining-henry-nowak/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/explaining-henry-nowak/",
+   "title": "Explaining Henry Nowak",
+   "date": "2026-06-11",
+   "lead": "Far-right demagogues exploit the murder of a young man to attack migrants. But the left would be wrong to line up behind multicultural liberalism and the police, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/letters/",
+   "title": "Letters",
+   "date": "2026-06-11",
+   "lead": "Ouija politics; YP IoW; Common ground; Modern Greens; Illusory sun; Exaggeration",
+   "lead_source": "editorial",
+   "authors": [
+    "Max Shanly",
+    "Jim Moody",
+    "Farzad Kamangar",
+    "Dovah",
+    "Conor McC",
+    "Pete Gregson"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/just-one-big-trade/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/just-one-big-trade/",
+   "title": "Just one big trade",
+   "date": "2026-06-11",
+   "lead": "Hype around AI remains so big that essentially all private investments in the US are now in tech hardware and software. But if AI is to succeed for capital, writes Michael Roberts, it will be at the expense of the working class",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/another-fine-mess/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/another-fine-mess/",
+   "title": "Another fine mess",
+   "date": "2026-06-11",
+   "lead": "Corbyn’s Your Party has finally started to set up some tightly-controlled branches. Meanwhile most of the left and much of the membership has long gone. Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/statements-from-connections-convention/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/statements-from-connections-convention/",
+   "title": "Statements from Connections Convention",
+   "date": "2026-06-11",
+   "lead": "We believe:",
+   "lead_source": "excerpt",
+   "authors": [
+    "Connections (Your Party)"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/beautiful-game-ugly-bans/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/beautiful-game-ugly-bans/",
+   "title": "Beautiful game, ugly bans",
+   "date": "2026-06-11",
+   "lead": "It is clear that America is in charge. Fans and officials from more than a quarter of the countries participating in the World Cup face ticket cancellations, visa rejections and debilitating restrictions. So much for the internationalism of FIFA and the sporting spirit, writes Carl Collins",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/immunising-the-world/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/immunising-the-world/",
+   "title": "Immunising the world",
+   "date": "2026-06-11",
+   "lead": "Some experts are saying the latest outbreak could be at least as bad as 2014. But, says James Linney, Ebola could be eradicated with sufficient resources and basic disease management",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/fuel-on-the-fire/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/fuel-on-the-fire/",
+   "title": "Fuel on the fire",
+   "date": "2026-06-11",
+   "lead": "An important study shows that human-driven global warming is accelerating. As a consequence we will soon see the planet cross key tipping points, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/online-communist-forum-sunday-june-14-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/online-communist-forum-sunday-june-14-5pm/",
+   "title": "Online Communist Forum, Sunday June 14 5pm",
+   "date": "2026-06-11",
+   "lead": "US turns once again to negotiating with bombs",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1589/good-work/": {
+   "url": "https://weeklyworker.co.uk/worker/1589/good-work/",
+   "title": "Good work",
+   "date": "2026-06-11",
+   "lead": "With exactly a third of the month gone, we are on course to reach our £2,750 fighting fund target for June. That’s because we’ve already raised £936, which is just a tiny bit over a third of that target!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
