@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796092325,
+   "checked": 1796180326,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -55,7 +55,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1796027984,
+   "checked": 1796180326,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1151,6 +1151,104 @@
     },
     "https://weeklyworker.co.uk/worker/1589/good-work/": {
      "signature": "6bdf56e816555dd18c0c21c9",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1588/": {
+   "checked": 1796180326,
+   "details_checked": 1796180326,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1588/not-only-a-field-of-play/": {
+     "signature": "264380461d8ff65914b85a2e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1588/letters/": {
+     "signature": "4f90e9ba36f86150db7ea84c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1588/small-nation-crook/": {
+     "signature": "1ca1bc1708e9da0aca6b5813",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1588/there-is-an-alternative/": {
+     "signature": "a0d423083da06b4611764c27",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1588/our-flag-stays-red/": {
+     "signature": "61b540c3d5b420a4bada3bee",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1588/humans-and-other-animals/": {
+     "signature": "27cdd70e51af0604293b0740",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1588/looking-for-an-off-ramp/": {
+     "signature": "2b90da3f002741db78660748",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1588/online-communist-forum-sunday-june-7-5pm/": {
+     "signature": "a123f1a41174302834c9a948",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1588/you-did-it/": {
+     "signature": "cf59245a90b31da821188feb",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1587/": {
+   "checked": 1796180326,
+   "details_checked": 1796180326,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1587/people-want-to-believe/": {
+     "signature": "3744db77b8e62cabce63b9a3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/letters/": {
+     "signature": "0d6ad6feb21c8c6ebc3c9d95",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/brazen-cruelty-and-shared-principles/": {
+     "signature": "fd68448494952a158c9638ea",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/notes-on-the-war/": {
+     "signature": "27b1799531fc7bf5ed46982b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/art-of-not-doing-the-deal/": {
+     "signature": "49e46d0c7ee6fb8834fadd04",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/applying-the-law/": {
+     "signature": "0af9251a54c731dccfca460d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/t-traps-and-punic-wars/": {
+     "signature": "2acf391feeb24ea23852083d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/the-universal-elixir/": {
+     "signature": "b67bac6ec3f8ac459c644508",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/under-siege-and-still-resisting/": {
+     "signature": "9150ca3e7b54b4e4cb309df7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/online-communist-forum-sunday-may-31-5pm/": {
+     "signature": "3c10fce291da4c952b0d0a21",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1587/finish-with-a-bang/": {
+     "signature": "9fecd0e6ddcfbadad7541256",
      "validators": {}
     }
    },
@@ -5055,6 +5153,338 @@
    },
    "categories": {
     "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/not-only-a-field-of-play/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/not-only-a-field-of-play/",
+   "title": "Not only a field of play",
+   "date": "2026-06-04",
+   "lead": "With the Mexico versus South Africa opening match of the 2026 World Cup just days away, Carl Collins examines the background and inherent contradictions of the beautiful game. It is not just about money, money, money",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/letters/",
+   "title": "Letters",
+   "date": "2026-06-04",
+   "lead": "UFO commies; UFO truther; UFO relevance; YP Scotland; YP feds; YP’s St Jeremy; Cuba disgrace; One of the Neets; Lost generation; Radical centre?",
+   "lead_source": "editorial",
+   "authors": [
+    "Dave Douglass",
+    "Noa Rodman",
+    "Tony Clark",
+    "Tam Dean Burn",
+    "Ian Spencer",
+    "Alan Story",
+    "Robert Clough",
+    "John Smithee",
+    "Ian Reynolds",
+    "David Lindsay"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/small-nation-crook/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/small-nation-crook/",
+   "title": "Small-nation crook",
+   "date": "2026-06-04",
+   "lead": "Peter Murrell’s bizarre shopping habits have badly damaged the SNP. But the national question is still very much on the agenda, argues Paul Demarty. Around half of voters remain committed to separation",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/there-is-an-alternative/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/there-is-an-alternative/",
+   "title": "There is an alternative",
+   "date": "2026-06-04",
+   "lead": "Tony Blair accuses Labour of ‘playing with fire’ with personality politics. Instead he offers a political line that effectively amounts to banking on deregulation, the wonders of AI and tailing whoever occupies the White House. Mike Macnair thinks this is a recipe for continued decline",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis",
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/our-flag-stays-red/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/our-flag-stays-red/",
+   "title": "Our flag stays red",
+   "date": "2026-06-04",
+   "lead": "In terms of origins, the Green Party is unmistakably the progeny of far-right politics. Nowadays, though, it passes as leftwing. But that does not make it socialist, let alone revolutionary, argues Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/humans-and-other-animals/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/humans-and-other-animals/",
+   "title": "Humans and other animals",
+   "date": "2026-06-04",
+   "lead": "Can carnivorous capitalism be ended through moral appeals or alternative technology, or does it require something more fundamental? Jon Hochschartner explores the relationship between the exploitation of animals and the Marxist theory of base and superstructure",
+   "lead_source": "editorial",
+   "authors": [
+    "Jon Hochschartner"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/looking-for-an-off-ramp/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/looking-for-an-off-ramp/",
+   "title": "Looking for an off ramp",
+   "date": "2026-06-04",
+   "lead": "Tump is in trouble. Congress has voted to embarrass him, Israel is determined on aggression and, far from collapsing, the Tehran regime continues to resist. Meanwhile, as Yassamine Mather reports, ordinary Iranians are suffering terrible deprivation",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/online-communist-forum-sunday-june-7-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/online-communist-forum-sunday-june-7-5pm/",
+   "title": "Online Communist Forum, Sunday June 7 5pm",
+   "date": "2026-06-04",
+   "lead": "The problem isn’t two-tier policing. It’s the police",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1588/you-did-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1588/you-did-it/",
+   "title": "You did it!",
+   "date": "2026-06-04",
+   "lead": "Very good news at long last - we went soaring past our monthly Weekly Worker fighting fund target for May! As readers will know, that target is £2,750, but the £548 we received in the last four days took us up to £3,143. Just what the doctor ordered!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/people-want-to-believe/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/people-want-to-believe/",
+   "title": "People want to believe",
+   "date": "2026-05-28",
+   "lead": "Though it is quite obviously a distraction tactic, the release of Nasa and war department files on UFOs has been a big hit with the public. Paul Demarty looks at the modern obsession with ‘alien visitors’",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/letters/",
+   "title": "Letters",
+   "date": "2026-05-28",
+   "lead": "Spart change; YP and AI; Christian lens; Spanish left; Soviet pop; Beautiful game; Stupid and crass",
+   "lead_source": "editorial",
+   "authors": [
+    "Patrick Sliney",
+    "Tam Dean Burn",
+    "Jon Hochschartner",
+    "Paul Davies",
+    "Thelma Clark",
+    "Ian Elcoate",
+    "Dermot Hudson"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/brazen-cruelty-and-shared-principles/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/brazen-cruelty-and-shared-principles/",
+   "title": "Brazen cruelty and shared principles",
+   "date": "2026-05-28",
+   "lead": "Global protests over the treatment of Gaza aid flotilla activists will bring some comfort to the Palestinian masses, but the stench of hypocrisy from the bourgeois establishment is hard to stomach, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2026-05-28",
+   "lead": "All of a sudden, it is Russia which is said to be on the back foot militarily, its economy facing ruin and its supply of manpower reaching exhaustion point. In reality, argues Jack Conrad, the stalemate continues",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/art-of-not-doing-the-deal/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/art-of-not-doing-the-deal/",
+   "title": "Art of not doing the deal",
+   "date": "2026-05-28",
+   "lead": "Talks about talks, draft memorandums, shuttle diplomacy, strange rumours and threats of escalating military strikes. Yassamine Mather explains what is going on",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/applying-the-law/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/applying-the-law/",
+   "title": "Applying the law",
+   "date": "2026-05-28",
+   "lead": "Using tear gas and rubber bullets, the police stormed the HQ of the main opposition party in Ankara. Esen Uslu reports on the latest step towards one-man rule",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/t-traps-and-punic-wars/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/t-traps-and-punic-wars/",
+   "title": "T-traps and Punic wars",
+   "date": "2026-05-28",
+   "lead": "Michael Roberts delves into the history of the ancient world to find a suitable analogy for the rivalry between the US and China. It is not, he says, Athens and Sparta, but Rome and Carthage",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/the-universal-elixir/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/the-universal-elixir/",
+   "title": "The universal elixir",
+   "date": "2026-05-28",
+   "lead": "Supposedly the left does not lack fighting spirit. No, what it lacks is a shared understanding of what it is fighting for. But don’t worry, Nicholas Keats has discovered the solution that will serve social democrats and revolutionary communists alike: decommodification",
+   "lead_source": "editorial",
+   "authors": [
+    "Nicholas Keats"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/under-siege-and-still-resisting/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/under-siege-and-still-resisting/",
+   "title": "Under siege and still resisting",
+   "date": "2026-05-28",
+   "lead": "Attempting to replicate its success in Venezuela, the White House seems intent on leaving the existing regime intact, but transforming the country into a pliant neo-colony, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/online-communist-forum-sunday-may-31-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/online-communist-forum-sunday-may-31-5pm/",
+   "title": "Online Communist Forum, Sunday May 31 5pm",
+   "date": "2026-05-28",
+   "lead": "Tony Blair and his ‘coherent’ plan: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1587/finish-with-a-bang/": {
+   "url": "https://weeklyworker.co.uk/worker/1587/finish-with-a-bang/",
+   "title": "Finish with a bang",
+   "date": "2026-05-28",
+   "lead": "C an we do it? Our aim this month is not only to reach that £2,750 target, but to add another £250 to the total, taking us up to £3,000 for May. That would really eat into the overall deficit suffered since the second half of 2025.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
    }
   }
  },
