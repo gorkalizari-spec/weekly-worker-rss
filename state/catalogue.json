@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796180326,
+   "checked": 1796283976,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -55,7 +55,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1796180326,
+   "checked": 1796283976,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1249,6 +1249,112 @@
     },
     "https://weeklyworker.co.uk/worker/1587/finish-with-a-bang/": {
      "signature": "9fecd0e6ddcfbadad7541256",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1586/": {
+   "checked": 1796283976,
+   "details_checked": 1796283976,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1586/more-than-street-numbers/": {
+     "signature": "7db0bf650c91ae30363e55e8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/letters/": {
+     "signature": "3cec49c766ac1e989b22913a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/burnham-rolls-the-dice/": {
+     "signature": "c9b85ae5496e7c5d6c171794",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/behind-members-backs/": {
+     "signature": "883252a03271cbd5c6c91405",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/a-perfect-spy/": {
+     "signature": "e2df664dcd79b7f0230feaa6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/further-swing-to-right/": {
+     "signature": "81ace54ed41b182c0b272339",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/reshaping-the-balance/": {
+     "signature": "618e3f1ce30b5a8c3ba9a36b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/sectarianism-spawns-liberalism/": {
+     "signature": "b7076f81fa1c37ed5bdb4eca",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/diagnosis-of-systemic-failure/": {
+     "signature": "9ca85970592b1458b2a8ca72",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/online-communist-forum-sunday-may-24-5pm/": {
+     "signature": "dadfd410a8fa0f26da38685c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1586/play-your-part/": {
+     "signature": "6d0bc3e9be033e7945489fc3",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1585/": {
+   "checked": 1796283976,
+   "details_checked": 1796283976,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1585/how-much-longer/": {
+     "signature": "0e705d2ff88e8062f072efbc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/letters/": {
+     "signature": "453770ca6038e985fd9ef0a2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/toxic-nationalist-recipes/": {
+     "signature": "b4314a33157b51e55863e1c6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/jeremys-potemkin-village/": {
+     "signature": "92f3da452e9ee7bd4b4bb7c5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/what-could-have-been-done/": {
+     "signature": "15ae809a6628ec82ac9334f0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/break-with-diplomatic-self-silencing/": {
+     "signature": "429428875aeace29128e2d25",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/ceasefire-on-life-support/": {
+     "signature": "29808492c21993742ebbe066",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/living-in-dangerous-times/": {
+     "signature": "7f94f5edb2d651b5672cd815",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/bent-on-provocation-and-violence/": {
+     "signature": "5a238c8f1b2f9ea98b8dcebd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/online-communist-forum-sunday-may-17-5pm/": {
+     "signature": "84a48d960e194ffa1a50949d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1585/your-support/": {
+     "signature": "d25a6b36c795db995238eed2",
      "validators": {}
     }
    },
@@ -5485,6 +5591,364 @@
    },
    "categories": {
     "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/more-than-street-numbers/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/more-than-street-numbers/",
+   "title": "More than street numbers",
+   "date": "2026-05-21",
+   "lead": "Far more were on the Palestine march than Tommy Robinson’s Unite the Kingdom. But, what with Reform UK, it would be a profound mistake to dismiss the far right as just a marginal force, argues Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/letters/",
+   "title": "Letters",
+   "date": "2026-05-21",
+   "lead": "Dismal results; Kitchen communism; Hard-right Greens?; Imperialist China?",
+   "lead_source": "editorial",
+   "authors": [
+    "John Kelly",
+    "George O’Shannassy",
+    "Lee Gloster",
+    "International Socialist Alternative (Revolutionary)"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/burnham-rolls-the-dice/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/burnham-rolls-the-dice/",
+   "title": "Burnham rolls the dice",
+   "date": "2026-05-21",
+   "lead": "Can the ‘king of the north’ complete his royal progress towards Westminster? And, if he does, what then? Paul Demarty explains the limits of Manchesterism",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/behind-members-backs/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/behind-members-backs/",
+   "title": "Behind members’ backs",
+   "date": "2026-05-21",
+   "lead": "The first couple of official Your Party branches are being set up in the most hesitant, most fearful, most controlled way imaginable. Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/a-perfect-spy/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/a-perfect-spy/",
+   "title": "A perfect spy",
+   "date": "2026-05-21",
+   "lead": "BBC bosses and the securocracy continue with their campaign to denigrate Michael Bettaney and therefore hide the murderous criminality of the British state in the Six Counties and the sheer incompetence of MI5. Jack Conrad puts the record straight",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/further-swing-to-right/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/further-swing-to-right/",
+   "title": "Further swing to right",
+   "date": "2026-05-21",
+   "lead": "Narendra Modi’s far-right BJP has made further gains at state elections and has almost totally marginalised the left. Given the country’s extremes of wealth and poverty this might seem paradoxical. Michael Roberts investigates the politics and economics of the world’s most populous country",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/reshaping-the-balance/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/reshaping-the-balance/",
+   "title": "Reshaping the balance",
+   "date": "2026-05-21",
+   "lead": "China is increasingly being treated as a near-peer economic rival. In light of the Trump-Xi summit, Yassamine Mather examines the nature of the country and its rivalry with the US",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/sectarianism-spawns-liberalism/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/sectarianism-spawns-liberalism/",
+   "title": "Sectarianism spawns liberalism",
+   "date": "2026-05-21",
+   "lead": "We do not advocate an ecumenical party, nor non-aggression pacts. On the contrary, political debates and political struggles are vital. As a sort of addendum, Mike Macnair replies to Red Ant Collective’s ‘anti-factionalism’",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/diagnosis-of-systemic-failure/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/diagnosis-of-systemic-failure/",
+   "title": "Diagnosis of systemic failure",
+   "date": "2026-05-21",
+   "lead": "There is a huge gap between the life expectancy of the rich and the poor. When it comes to healthy life expectancy, things are bad and getting worse. However it could be very different, says James Linney",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/online-communist-forum-sunday-may-24-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/online-communist-forum-sunday-may-24-5pm/",
+   "title": "Online Communist Forum, Sunday May 24 5pm",
+   "date": "2026-05-21",
+   "lead": "Hands off Cuba! End the Blockade!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1586/play-your-part/": {
+   "url": "https://weeklyworker.co.uk/worker/1586/play-your-part/",
+   "title": "Play your part!",
+   "date": "2026-05-21",
+   "lead": "The Weekly Worker fighting fund got a big boost this week, receiving more than a thousand pounds towards our £2,750 monthly target for May!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/how-much-longer/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/how-much-longer/",
+   "title": "How much longer?",
+   "date": "2026-05-14",
+   "lead": "Though Sir Keir Starmer’s leadership hangs in the balance, his failure is less due to incompetence than to Britain’s objective situation, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/letters/",
+   "title": "Letters",
+   "date": "2026-05-14",
+   "lead": "Never again!; YP Scotland; CPGB ‘secrets’; Full throttle; BDS now",
+   "lead_source": "editorial",
+   "authors": [
+    "Dr Agnes Kory",
+    "Tam Dean Burn",
+    "Steve Freeman",
+    "Frank Kavanagh",
+    "BDS Movement"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/toxic-nationalist-recipes/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/toxic-nationalist-recipes/",
+   "title": "Toxic nationalist recipes",
+   "date": "2026-05-14",
+   "lead": "With the rise of Reform UK, the SNP and Plaid as the biggest parties in Scotland and Wales, our demand for a federal republic has become even more relevant, argues Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/jeremys-potemkin-village/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/jeremys-potemkin-village/",
+   "title": "Jeremy’s Potemkin village",
+   "date": "2026-05-14",
+   "lead": "Left election results were, in general, dismal - Your Party and YP-backed candidates being no exception. So the Corbyn clique has fallen back on official optimism, make-believe and self-deception, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/what-could-have-been-done/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/what-could-have-been-done/",
+   "title": "What could have been done?",
+   "date": "2026-05-14",
+   "lead": "People, their accumulated class traditions, their militant organisations, their ability to produce and sustain a whole body of strong, capable, far-sighted leaders - that is what makes history. Jack Conrad concludes his series of articles on the 1926 General Strike",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/break-with-diplomatic-self-silencing/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/break-with-diplomatic-self-silencing/",
+   "title": "Break with diplomatic self-silencing",
+   "date": "2026-05-14",
+   "lead": "Common-sense anti-factionalism is beginning to be called into question. So the likes of Claudia Webbe, RS21 and the Mandelites have been putting up what passes as an argument. As Mike Macnair shows, the results are neither impressive nor convincing",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/ceasefire-on-life-support/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/ceasefire-on-life-support/",
+   "title": "Ceasefire on life support",
+   "date": "2026-05-14",
+   "lead": "With Donald Trump in Beijing, hopes of an Iran deal rose. But not by much. Yassamine Mather does not believe that China will come to the rescue of the US. There is, therefore, the danger of another outbreak of hostilities. Meanwhile many poor countries stand on the brink of economic collapse",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/living-in-dangerous-times/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/living-in-dangerous-times/",
+   "title": "Living in dangerous times",
+   "date": "2026-05-14",
+   "lead": "Mainstream media has the government in Iran deeply divided. This seems largely unfounded. Meanwhile the Strait of Hormuz remains doubly blockaded. The risk of a sudden escalation is obvious. Scott Evans reports on the May 10 CPGB aggregate",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/bent-on-provocation-and-violence/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/bent-on-provocation-and-violence/",
+   "title": "Bent on provocation and violence",
+   "date": "2026-05-14",
+   "lead": "Zionists are turning up on leftwing demonstrations in Italy. They want to get excluded, so they can claim to be victims of anti-Semitism. However, as Toby Abse reports, a particular target of the Zionists is leftwing Jews",
+   "lead_source": "editorial",
+   "authors": [
+    "Toby Abse"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/online-communist-forum-sunday-may-17-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/online-communist-forum-sunday-may-17-5pm/",
+   "title": "Online Communist Forum, Sunday May 17 5pm",
+   "date": "2026-05-14",
+   "lead": "Labour’s fratricidal civil war: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1585/your-support/": {
+   "url": "https://weeklyworker.co.uk/worker/1585/your-support/",
+   "title": "Your support",
+   "date": "2026-05-14",
+   "lead": "As usual, this week’s fighting fund has been marked by the generosity and support of more than a few readers. But I have to say that we’re still behind the going rate, when it comes to our monthly target of £2,750.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
    }
   }
  },
