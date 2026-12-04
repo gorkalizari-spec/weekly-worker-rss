@@ -2,53 +2,49 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796283976,
+   "checked": 1796371304,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
    "items": {
-    "https://weeklyworker.co.uk/worker/1611/just-days-to-go/": {
-     "signature": "8cb58d59f47c7e5ad61eabe6",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1611/online-communist-forum-sunday-november-29-5pm/": {
-     "signature": "237dde75deae45808b159c5b",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1611/ussr-a-marxist-post-mortem-internal-contradictions/": {
-     "signature": "3bce6083572253129e4eee9b",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1611/health-under-attack/": {
-     "signature": "d537197cfa7b8eac7625dfe4",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1611/two-takes-on-a-genocidal-nightmare/": {
-     "signature": "5c512327a8dc8fe205e843d6",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1611/time-has-run-out/": {
-     "signature": "ca2d98633cba136704ec3ef1",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1611/wholly-jewish-in-implementation/": {
-     "signature": "d55b022bdb67cafce85468f7",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1611/deterrents-real-and-imagined/": {
-     "signature": "de1bbf4ec4010591a04357df",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1611/funny-if-only/": {
-     "signature": "0212307d5decfed320e9825f",
-     "validators": {}
-    },
     "https://weeklyworker.co.uk/worker/1611/challenging-false-assumptions/": {
      "signature": "fd7481d30ad9d76de5f1f2e1",
      "validators": {}
     },
     "https://weeklyworker.co.uk/worker/1611/letters/": {
      "signature": "da7224e3557d43b9acc7f7b9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1611/funny-if-only/": {
+     "signature": "0212307d5decfed320e9825f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1611/deterrents-real-and-imagined/": {
+     "signature": "de1bbf4ec4010591a04357df",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1611/wholly-jewish-in-implementation/": {
+     "signature": "d55b022bdb67cafce85468f7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1611/time-has-run-out/": {
+     "signature": "ca2d98633cba136704ec3ef1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1611/two-takes-on-a-genocidal-nightmare/": {
+     "signature": "5c512327a8dc8fe205e843d6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1611/health-under-attack/": {
+     "signature": "d537197cfa7b8eac7625dfe4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1611/online-communist-forum-sunday-november-29-5pm/": {
+     "signature": "237dde75deae45808b159c5b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1611/just-days-to-go/": {
+     "signature": "8cb58d59f47c7e5ad61eabe6",
      "validators": {}
     }
    },
@@ -1355,6 +1351,153 @@
     },
     "https://weeklyworker.co.uk/worker/1585/your-support/": {
      "signature": "d25a6b36c795db995238eed2",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1612/": {
+   "checked": 1796371304,
+   "details_checked": 1796371304,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1612/online-communist-forum-sunday-december-6-5pm/": {
+     "signature": "da030df21f1756415c50331b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/ussr-a-marxist-post-mortem-internal-contradictions/": {
+     "signature": "094a79d50e91bd6ac507d1e7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/food-for-thought/": {
+     "signature": "3c64fb9eee66f973ca488a0e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/squeeze-till-the-pips-squeak/": {
+     "signature": "818847fd7301fa54dc9675fb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/illusions-in-the-red-autumn/": {
+     "signature": "a1ff41b667418b1b3ec8add2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/embrace-the-future-but-carefully/": {
+     "signature": "4a31cb967a63f64d98c4a37c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/down-the-slippery-slope/": {
+     "signature": "0dddbdb702aa76233885a0da",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/one-year-on/": {
+     "signature": "cae8d09dce28b17edfc6406b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/alternative-for-britain/": {
+     "signature": "0300f7c2f32b3a4e4de8ffe7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/american-gangster-satire/": {
+     "signature": "735bbf2a35e9898b3edf39cc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/letters/": {
+     "signature": "9cdeca600ad51f6041a20193",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1584/": {
+   "checked": 1796371304,
+   "details_checked": 1796371304,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1584/never-let-a-crisis/": {
+     "signature": "ec6c67f4948370ba604acad5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1584/letters/": {
+     "signature": "e3f008920f553a04d2a2d135",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1584/not-red-on-the-inside/": {
+     "signature": "43b14816fae15fabc59da3b5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1584/considerations-of-defeat/": {
+     "signature": "9228b0a8afa25cec6b337a01",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1584/socialism-requires-democracy/": {
+     "signature": "7c682be8e046829458dc87bb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1584/standoff-amid-talk-of-a-deal/": {
+     "signature": "b79fca6053a8dd7c57ee6bbe",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1584/he-who-pays-the-piper/": {
+     "signature": "df73e60d4812ac6d55d21453",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1584/online-communist-forum-sunday-may-10-5pm/": {
+     "signature": "cd02e3d222f7628f310f1e8a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1584/do-your-bit/": {
+     "signature": "25fd9a9501ab35e4b92543d0",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1583/": {
+   "checked": 1796371304,
+   "details_checked": 1796371304,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1583/americas-centrist-assassins/": {
+     "signature": "9fdca3a0fb44c9dc1cd14e73",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/letters/": {
+     "signature": "900a27255d0aad2affd82928",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/second-round-in-islamabad/": {
+     "signature": "0e86276b0681d15cdb976603",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/new-proscriptions-for-old/": {
+     "signature": "43bba3aaf4b6fbb0f38a0fbd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/a-surfeit-of-slogans/": {
+     "signature": "38dd1bf5056afb27101f7c22",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/green-capitalism-is-a-con/": {
+     "signature": "d379f88c5e0af1a616f58f94",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/caught-in-the-crossfire/": {
+     "signature": "f998989832c654298a178212",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/banking-on-perfect-safety/": {
+     "signature": "1fc06bf03db40ef2186d9e9e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/online-communist-forum-sunday-may-3-5pm/": {
+     "signature": "1815bddd1d24adffacc5b391",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1583/one-day-to-go/": {
+     "signature": "ac3913a812284a9b42f5a56b",
      "validators": {}
     }
    },
@@ -5950,47 +6093,546 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1612/online-communist-forum-sunday-december-6-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/online-communist-forum-sunday-december-6-5pm/",
+   "title": "Online Communist Forum, Sunday December 6 5pm",
+   "date": "2026-12-03",
+   "lead": "November 2026 was the first month 2°C above pre-industrial times: political report from the CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/ussr-a-marxist-post-mortem-internal-contradictions/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/ussr-a-marxist-post-mortem-internal-contradictions/",
+   "title": "USSR - A Marxist post-mortem: Internal contradictions",
+   "date": "2026-12-03",
+   "lead": "Jack Conrad uses the logic of Marxism to lay bare the Soviet Union’s inner laws",
+   "lead_source": "excerpt",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "cpgb-news": "CPGB News"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/food-for-thought/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/food-for-thought/",
+   "title": "Food for thought",
+   "date": "2026-12-03",
+   "lead": "“Here’s payment for the food for thought you provide,” said comrade BD in a note accompanying his £30 PayPal donation. That’s a very useful phrase, because “food for thought” is exactly what the Weekly Worker hopes to provide in the battle to establish the mass, democratic,…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/squeeze-till-the-pips-squeak/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/squeeze-till-the-pips-squeak/",
+   "title": "Squeeze till the Pips squeak",
+   "date": "2026-12-03",
+   "lead": "Cutting welfare spending in favour of increasing warfare spending has become the new common sense. Securing benefits is already notoriously difficult and, for many, hugely stressful. So what to make of the Timms Review? Ian Spencer investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/illusions-in-the-red-autumn/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/illusions-in-the-red-autumn/",
+   "title": "Illusions in the Red Autumn",
+   "date": "2026-12-03",
+   "lead": "The protest movement in Europe appears to have ebbed. We also now have the prospect of a far-right government in Spain and a Marine Le Pen presidency in France. A left which cannot see beyond strikes and streets, says Mike Macnair, is no answer",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/embrace-the-future-but-carefully/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/embrace-the-future-but-carefully/",
+   "title": "Embrace the future, but carefully",
+   "date": "2026-12-03",
+   "lead": "A genuinely useful socialist AI should be able to identify contradictions, examine alternative interpretations and criticise the arguments of the organisation that developed it. Yassamine Mather addressed the CPGB’s November 29 membership aggregate",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/down-the-slippery-slope/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/down-the-slippery-slope/",
+   "title": "Down the slippery slope",
+   "date": "2026-12-03",
+   "lead": "Warning signals were flashing from the beginning, says former CEC member, Sophie Wilson. Sortition, pre-chosen motions, referendums, banning groups, lack of accountability ended without even the pretence of democracy",
+   "lead_source": "editorial",
+   "authors": [
+    "Sophie Wilson"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/one-year-on/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/one-year-on/",
+   "title": "One year on",
+   "date": "2026-12-03",
+   "lead": "We need to be honest about Corbyn’s behaviour, we need to be honest about the left’s mistakes, we need to be honest about the lessons that must be learned, says former Grassroots Left organiser, Tina Becker",
+   "lead_source": "editorial",
+   "authors": [
+    "Tina Becker"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/alternative-for-britain/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/alternative-for-britain/",
+   "title": "Alternative for Britain?",
+   "date": "2026-12-03",
+   "lead": "Jeremy Corbyn has ordered an online plebiscite. There is to be a new name, a new constitution, but the same old Dear Leader. Vote ‘no’, says Carla Roberts. But nothing will revive what is a stinking corpse - run, guarded and exploited by an unelected clique of scavengers",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/american-gangster-satire/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/american-gangster-satire/",
+   "title": "American gangster satire",
+   "date": "2026-12-03",
+   "lead": "Made in Scotland by Rockstar North, the stupendous commercial success of Grand Theft Auto VI has had the media trumpeting over a native success story - that along with conservative tut-tutting. But, asks Paul Demarty, how should we interpret what is a mass cultural phenomenon?",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1612/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1612/letters/",
+   "title": "Letters",
+   "date": "2026-12-03",
+   "lead": "Serious error; Serious veganism; Kent wisdom; Hungary 1956; Barbarism 2030; Northite unity; Cash or card; Ukraine confusion; Fascist threat",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare",
+    "Tom Taylor",
+    "K Sean",
+    "Ruggero Orilia",
+    "Paul Cooper",
+    "Bruno Kretzschmar",
+    "Jim Nelson",
+    "Tam Dean Burn",
+    "Spartacist League"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/never-let-a-crisis/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/never-let-a-crisis/",
+   "title": "Never let a crisis",
+   "date": "2026-05-07",
+   "lead": "No time has been lost in exploiting the Golders Green stabbings. The whole establishment is being mobilised to clamp down on so-called anti-Semitism. Paul Demarty calls for a robust defence of our right to protest and, hand‑in‑hand with that, a new culture of free speech on the left",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism",
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/letters/",
+   "title": "Letters",
+   "date": "2026-05-07",
+   "lead": "Deeply shocking; YP Scotland; Prostitution; Blind rage; All change; People’s football; Boycott Aviva",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Tam Dean Burn",
+    "Bill Wright",
+    "Jim Nelson",
+    "Sian Grech",
+    "Ted Reese",
+    "Andrew Taylor"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/not-red-on-the-inside/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/not-red-on-the-inside/",
+   "title": "Not red on the inside",
+   "date": "2026-05-07",
+   "lead": "Under Zack Polanski the Greens have attempted to redwash their policies. This has fooled many on the left, including some on the organised left. In reality the Greens remain a thoroughly petty-bourgeois party, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/considerations-of-defeat/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/considerations-of-defeat/",
+   "title": "Considerations of defeat",
+   "date": "2026-05-07",
+   "lead": "Making the Anglo-Russian Trade Union Committee pivotal has become a shibboleth. But the argument does not add up. Jack Conrad says we should stop repeating tired clichés about the 1926 General Strike and learn to think instead",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/socialism-requires-democracy/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/socialism-requires-democracy/",
+   "title": "Socialism requires democracy",
+   "date": "2026-05-07",
+   "lead": "We on the left are a minority, we Marxists are a minority of that minority and we partyists are a minority of that minority. How do we change that? Not, argues Mike Macnair, by silencing ourselves through factional bans and speech controls",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/standoff-amid-talk-of-a-deal/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/standoff-amid-talk-of-a-deal/",
+   "title": "Standoff amid talk of a deal",
+   "date": "2026-05-07",
+   "lead": "No surprise, the Tehran regime has survived. Nor has it been forced to sue for an unequal peace. But the country is economically on its knees and the latest Pakistani‑brokered deal could easily flounder. Yassamine Mather gives her assessment",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/he-who-pays-the-piper/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/he-who-pays-the-piper/",
+   "title": "He who pays the piper",
+   "date": "2026-05-07",
+   "lead": "Nigel Farage likes to present himself as one of your mates down the pub, but in reality, writes Eddie Ford, his friends are filthy rich. Then there is Christopher Harborne, the crypto billionaire and Reform mega‑donor",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/online-communist-forum-sunday-may-10-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/online-communist-forum-sunday-may-10-5pm/",
+   "title": "Online Communist Forum, Sunday May 10 5pm",
+   "date": "2026-05-07",
+   "lead": "What to make of May 7? Political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1584/do-your-bit/": {
+   "url": "https://weeklyworker.co.uk/worker/1584/do-your-bit/",
+   "title": "Do your bit",
+   "date": "2026-05-07",
+   "lead": "Well done, everyone! We managed to squeeze past that £2,750 Weekly Worker fighting fund target for April!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/americas-centrist-assassins/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/americas-centrist-assassins/",
+   "title": "America’s centrist assassins",
+   "date": "2026-04-30",
+   "lead": "Why do young men keep trying to kill Donald Trump? Why do political ‘moderates’ turn to ‘extremist’ methods? Paul Demarty investigates a phenomenon with deep historical roots",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/letters/",
+   "title": "Letters",
+   "date": "2026-04-30",
+   "lead": "Hebrew nation; Hebrew workers; Green accusations; Green Lefts; Stalinist kitchens; DSP schema; Spart China",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein",
+    "Moshé Machover",
+    "Pete Gregson",
+    "Chris Anthemum",
+    "David Passerine",
+    "David Rüper",
+    "Kieran Jeffs"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/second-round-in-islamabad/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/second-round-in-islamabad/",
+   "title": "Second round in Islamabad",
+   "date": "2026-04-30",
+   "lead": "On-off negotiations are happening under the shadow of a prolonged blockade and the threat of the fragile ceasefire suddenly giving way to another round of shock and awe. Yassamine Mather looks beyond the talks about talks",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/new-proscriptions-for-old/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/new-proscriptions-for-old/",
+   "title": "New proscriptions for old",
+   "date": "2026-04-30",
+   "lead": "Claudia Webbe, Tristan Colum and Duncan Chapel have all declared war on the curse of faction and division. In each case it amounts to using dead Marxists to silence living Marxists. Mike Macnair defends political democracy and the right to organise",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/a-surfeit-of-slogans/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/a-surfeit-of-slogans/",
+   "title": "A surfeit of slogans",
+   "date": "2026-04-30",
+   "lead": "Obviously the CPGB made mistakes. But they stemmed from national conditions and circumstances, not Stalin’s diktats. Jack Conrad marks the centenary of the 1926 General Strike",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/green-capitalism-is-a-con/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/green-capitalism-is-a-con/",
+   "title": "Green capitalism is a con",
+   "date": "2026-04-30",
+   "lead": "The US-Israeli assault on Iran has laid bare capitalism’s continued dependence on fossil fuels. Australian prime minister Anthony Albanese has made urgent trips across Southeast Asia to ensure continued oil and gas supplies. Marcus Strom reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/caught-in-the-crossfire/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/caught-in-the-crossfire/",
+   "title": "Caught in the crossfire",
+   "date": "2026-04-30",
+   "lead": "So far the Kurds have refused to be used against Iran. Syria remains divided and highly unstable. Meanwhile, tensions between Turkey and Israel mount. Esen Uslu explores the web of contradictions",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/banking-on-perfect-safety/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/banking-on-perfect-safety/",
+   "title": "Banking on perfect safety",
+   "date": "2026-04-30",
+   "lead": "Forty years ago the Chernobyl disaster happened. Eddie Ford argues that nuclear power remains inherently unsafe, incredibly expensive and is tied inextricably to weapons of mass destruction",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/online-communist-forum-sunday-may-3-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/online-communist-forum-sunday-may-3-5pm/",
+   "title": "Online Communist Forum, Sunday May 3 5pm",
+   "date": "2026-04-30",
+   "lead": "Mike Macnair: Claudia Webbe and her historically ignorant attempt to use dead Marxists to silence living Marxists",
+   "lead_source": "excerpt",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1583/one-day-to-go/": {
+   "url": "https://weeklyworker.co.uk/worker/1583/one-day-to-go/",
+   "title": "One day to go",
+   "date": "2026-04-30",
+   "lead": "Comrades, as I write, we have not yet reached that much-needed fighting fund monthly target of £2,750, with just one day of April remaining.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
-  "https://weeklyworker.co.uk/worker/1611/just-days-to-go/": {
-   "title": "Just days to go!",
+  "https://weeklyworker.co.uk/worker/1612/online-communist-forum-sunday-december-6-5pm/": {
+   "title": "Online Communist Forum, Sunday December 6 5pm",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1611/online-communist-forum-sunday-november-29-5pm/": {
-   "title": "Online Communist Forum, Sunday November 29 5pm",
-   "lead": ""
-  },
-  "https://weeklyworker.co.uk/worker/1611/ussr-a-marxist-post-mortem-internal-contradictions/": {
+  "https://weeklyworker.co.uk/worker/1612/ussr-a-marxist-post-mortem-internal-contradictions/": {
    "title": "USSR - A Marxist post-mortem: Internal contradictions",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1611/health-under-attack/": {
-   "title": "Health under attack",
+  "https://weeklyworker.co.uk/worker/1612/food-for-thought/": {
+   "title": "Food for thought",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1611/two-takes-on-a-genocidal-nightmare/": {
-   "title": "Two takes on a genocidal nightmare",
+  "https://weeklyworker.co.uk/worker/1612/squeeze-till-the-pips-squeak/": {
+   "title": "Squeeze till the Pips squeak",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1611/time-has-run-out/": {
-   "title": "Time has run out",
+  "https://weeklyworker.co.uk/worker/1612/illusions-in-the-red-autumn/": {
+   "title": "Illusions in the Red Autumn",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1611/wholly-jewish-in-implementation/": {
-   "title": "Wholly Jewish in implementation?",
+  "https://weeklyworker.co.uk/worker/1612/embrace-the-future-but-carefully/": {
+   "title": "Embrace the future, but carefully",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1611/deterrents-real-and-imagined/": {
-   "title": "Deterrents real and imagined",
+  "https://weeklyworker.co.uk/worker/1612/down-the-slippery-slope/": {
+   "title": "Down the slippery slope",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1611/funny-if-only/": {
-   "title": "Funny, if only",
+  "https://weeklyworker.co.uk/worker/1612/one-year-on/": {
+   "title": "One year on",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1611/challenging-false-assumptions/": {
-   "title": "Challenging false assumptions",
+  "https://weeklyworker.co.uk/worker/1612/alternative-for-britain/": {
+   "title": "Alternative for Britain?",
+   "lead": ""
+  },
+  "https://weeklyworker.co.uk/worker/1612/american-gangster-satire/": {
+   "title": "American gangster satire",
    "lead": ""
   }
  },
@@ -7724,6 +8366,7 @@
   }
  },
  "known": [
+  "https://weeklyworker.co.uk/worker/1612/",
   "https://weeklyworker.co.uk/worker/1611/",
   "https://weeklyworker.co.uk/worker/1610/",
   "https://weeklyworker.co.uk/worker/1609/",
