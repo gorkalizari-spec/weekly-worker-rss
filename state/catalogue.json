@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1796283976,
+   "checked": 1796417902,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796371304,
+   "checked": 1796417902,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -1498,6 +1498,108 @@
     },
     "https://weeklyworker.co.uk/worker/1583/one-day-to-go/": {
      "signature": "ac3913a812284a9b42f5a56b",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1582/": {
+   "checked": 1796417902,
+   "details_checked": 1796417902,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1582/style-is-everything/": {
+     "signature": "d6e3501cc143c7370fa777d3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/letters/": {
+     "signature": "ab4dbeab42fdadfa23e46bb0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/he-didnt-want-to-know/": {
+     "signature": "ac51b70983c49d46b56cb45b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/not-so-bold-politics/": {
+     "signature": "8bb036ea40cdb51ea016f9f5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/the-good-the-bad-and-the-party/": {
+     "signature": "5597f772ef140b9159bdee79",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/sloganeering-on-autopilot/": {
+     "signature": "5b0a55340d1c3184cbf94d61",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/third-period-inflation/": {
+     "signature": "cba012f1e5d4459ed6e76a38",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/just-so-stories/": {
+     "signature": "c4c6d7641a271a351ea3b20b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/matters-of-perception/": {
+     "signature": "9eacc53280ee0e45d834705b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/online-communist-forum-sunday-april-26-5pm/": {
+     "signature": "4e0d10cbdc5595bce8826d26",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1582/make-sure-we-do-it/": {
+     "signature": "1c531e5d232b0866d666795f",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1681/": {
+   "checked": 1796417902,
+   "details_checked": 1796417902,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1581/funeral-games/": {
+     "signature": "0e47afc2cd9a672f76673ad3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1681/letters/": {
+     "signature": "8a4508f80d83823f4a840a36",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1581/trickle-down-effect/": {
+     "signature": "88623ff75cc3b226f33b356a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1581/end-of-something-special/": {
+     "signature": "535d637dff72b196d9507f9c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1581/combat-social-democracy/": {
+     "signature": "cc5fce1bdad19781b6e3ec97",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1581/possibilities-and-perceptions/": {
+     "signature": "a09a1dff835ff50bb564e32e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1581/agreeing-the-best-model/": {
+     "signature": "4d857f4f50fd2eff13ab9d1b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1581/two-irreconcilable-positions/": {
+     "signature": "cab2603741e9edd132d314a9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1581/online-communist-forum-sunday-april-19-5pm/": {
+     "signature": "0515305a360d6b75c710f65f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1581/need-your-help/": {
+     "signature": "b7e3f11f2a938591c79c3df7",
      "validators": {}
     }
    },
@@ -6592,6 +6694,348 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1582/style-is-everything/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/style-is-everything/",
+   "title": "Style is everything",
+   "date": "2026-04-23",
+   "lead": "The CPB’s uniform ban, its craving for respectability, the purging of young rebels who object to its Zionism and its reactionary attacks on trans people - all are morbid symptoms of bureaucratic control-freakery. Eddie Ford tells the tale of two lives and two funerals",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "communist-party-of-britain": "Communist Party of Britain"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/letters/",
+   "title": "Letters",
+   "date": "2026-04-23",
+   "lead": "Orgreave enquiry; Double game; Brothel politics; YP delusions; Darker corners",
+   "lead_source": "editorial",
+   "authors": [
+    "David Douglass",
+    "Paul O’Keeffe",
+    "John Smithee",
+    "Steve Freeman",
+    "Carl Collins"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/he-didnt-want-to-know/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/he-didnt-want-to-know/",
+   "title": "He didn’t want to know",
+   "date": "2026-04-23",
+   "lead": "Claimed ignorance of Peter Mandelson’s security rating tells us a great deal about the inner workings of the state. But, says Paul Demarty, we should be demanding full access. Publish everything and ‘security’ be damned",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/not-so-bold-politics/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/not-so-bold-politics/",
+   "title": "Not so bold politics",
+   "date": "2026-04-23",
+   "lead": "Tony Greenstein’s suspension from the Green Party exposes its current left posturing as a total sham. It also shows that investing hopes in the Green Party is completely misplaced. The Green Party is petty-bourgeois through and through, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/the-good-the-bad-and-the-party/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/the-good-the-bad-and-the-party/",
+   "title": "The good, the bad and the party",
+   "date": "2026-04-23",
+   "lead": "Confusion reigned over what attitude to take, when it came to the ‘official’ lefts in the trade unions and the Labour Party. Factional rights could conceivably have helped bring about clarity. Jack Conrad marks the centenary of the 1926 General Strike",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/sloganeering-on-autopilot/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/sloganeering-on-autopilot/",
+   "title": "Sloganeering on autopilot",
+   "date": "2026-04-23",
+   "lead": "Marxism demands concrete analysis: it embraces complexity, it rejects trite formulations. With that in mind, Carl Collins takes issue with those who use the slogan, ‘No war but the class war’, to negate political struggle",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/third-period-inflation/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/third-period-inflation/",
+   "title": "Third period inflation",
+   "date": "2026-04-23",
+   "lead": "Donald Trump’s tariff tantrums have driven prices up. So too has the war with Iran. The turn by central banks to a psychological theory of ‘consumer expectations’ will do nothing to solve the problem, says Michael Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/just-so-stories/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/just-so-stories/",
+   "title": "Just so stories",
+   "date": "2026-04-23",
+   "lead": "Members of the ISA in the US say they have been expelled for wanting to defend Iran and urging no support for Democrats. Here the comrades outline their political approach. The similarity with the Spartacists is striking, but, significantly, it goes completely unmentioned",
+   "lead_source": "editorial",
+   "authors": [
+    "International Socialist Alternative ex-members"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "spartacist-league-and-descendants": "Spartacist League and descendants"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/matters-of-perception/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/matters-of-perception/",
+   "title": "Matters of perception",
+   "date": "2026-04-23",
+   "lead": "Negotiations have not happened, the Strait of Hormuz remains closed and yet the ceasefire continues. Pushing the line that Iran has won is, though, not only factually wrong. It is dangerous, warns Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/online-communist-forum-sunday-april-26-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/online-communist-forum-sunday-april-26-5pm/",
+   "title": "Online Communist Forum, Sunday April 26 5pm",
+   "date": "2026-04-23",
+   "lead": "Will Sir Olly be Sir Keir’s nemesis? Political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1582/make-sure-we-do-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1582/make-sure-we-do-it/",
+   "title": "Make sure we do it!",
+   "date": "2026-04-23",
+   "lead": "As I was hoping, the third week of April turned out to be the best so far - just as it almost always is, whatever month we are in. But it was the three brilliant three-figure donations that made all the difference - thanks a million to comrades SK, PM and JS!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/funeral-games/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/funeral-games/",
+   "title": "Funeral games",
+   "date": "2026-04-16",
+   "lead": "Secret votes, gagging orders and hunting down whistleblowers. Yet, apart from rotten politics, there is nothing to hide. By imposing a needless bureaucratic dictatorship and purging the left, the Corbyn clique is killing what it imagines it is protecting. Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1681/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1681/letters/",
+   "title": "Letters",
+   "date": "2026-04-16",
+   "lead": "Pox on ’em; OCF clarity; Red capitalism; War opponents; Bloomin’ roses",
+   "lead_source": "editorial",
+   "authors": [
+    "Tam Dean Burn",
+    "Carl Collins",
+    "Frank Kavanagh",
+    "Bill Wright",
+    "Nick Woodfin"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/trickle-down-effect/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/trickle-down-effect/",
+   "title": "Trickle-down effect",
+   "date": "2026-04-16",
+   "lead": "Evidence suggests that the El Niño phenomenon is of increasing frequency and intensity, with the possibility of a ‘super’ event any time soon. Anthropogenic global warming could easily be a big influence, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/end-of-something-special/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/end-of-something-special/",
+   "title": "End of something special",
+   "date": "2026-04-16",
+   "lead": "Viktor Orbán’s downfall is a blow to the Trumpist ‘fascist international’. But Péter Magyar is no liberal. He comes from the far right and remains on the far right, says Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/combat-social-democracy/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/combat-social-democracy/",
+   "title": "Combat social democracy",
+   "date": "2026-04-16",
+   "lead": "Donald Trump hates the Spanish government with a passion. That suits the Spanish government and has brought forth much praise from invertebrate peaceniks and goopy liberals, says Paul Davies",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Davies"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/possibilities-and-perceptions/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/possibilities-and-perceptions/",
+   "title": "Possibilities and perceptions",
+   "date": "2026-04-16",
+   "lead": "Marking the centenary of the 1926 General Strike, Jack Conrad highlights the failure of the ‘official’ lefts both in the trade unions and the Labour Party. However, while there was betrayal, there were also objective limits to what could have been achieved",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/agreeing-the-best-model/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/agreeing-the-best-model/",
+   "title": "Agreeing the best model",
+   "date": "2026-04-16",
+   "lead": "To stand or not to stand in elections has long divided the left. Marx argued for standing. But on what programme, around what issues? On April 11 the Netherlands Communistisch Platform held a day-school to discuss ‘Marxism and electoralism’. Mike Macnair and Rogier Specht provided introductions",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/two-irreconcilable-positions/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/two-irreconcilable-positions/",
+   "title": "Two irreconcilable positions",
+   "date": "2026-04-16",
+   "lead": "Will the current ceasefire lead to a lasting peace deal, or is it merely a tactical breathing space from one phase of an unresolved war to the next? Yassamine Mather looks at the complex issues involved",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/online-communist-forum-sunday-april-19-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/online-communist-forum-sunday-april-19-5pm/",
+   "title": "Online Communist Forum, Sunday April 19 5pm",
+   "date": "2026-04-16",
+   "lead": "US-Iran: will it be more jaw-jaw, or more war-war? Politicalreport from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1581/need-your-help/": {
+   "url": "https://weeklyworker.co.uk/worker/1581/need-your-help/",
+   "title": "Need your help",
+   "date": "2026-04-16",
+   "lead": "With exactly half the month gone as I write, I have some bad news: we are well below the halfway mark for the Weekly Worker £2,750 monthly fighting fund target for April. To be precise, we have just £1,098 in the kitty.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -10027,6 +10471,9 @@
    "us-left": {
     "party-programme": "Party & Programme"
    },
+   "spartacist-league-and-descendants": {
+    "party-programme": "Party & Programme"
+   },
    "socialist-resistance": {
     "party-programme": "Party & Programme"
    },
@@ -10046,6 +10493,9 @@
     "cpgb-news": "CPGB News"
    },
    "european-left": {
+    "party-programme": "Party & Programme"
+   },
+   "communist-party-of-britain": {
     "party-programme": "Party & Programme"
    }
   },
@@ -10150,6 +10600,16 @@
     "checked": "2026-11-26",
     "in_menu": false
    },
+   "spartacist-league-and-descendants": {
+    "name": "Spartacist League and descendants",
+    "parents": {
+     "the-left": "The left"
+    },
+    "children": {},
+    "validators": {},
+    "checked": "2026-12-04",
+    "in_menu": false
+   },
    "socialist-resistance": {
     "name": "Socialist Resistance",
     "parents": {
@@ -10218,6 +10678,16 @@
     "children": {},
     "validators": {},
     "checked": "2026-11-26",
+    "in_menu": false
+   },
+   "communist-party-of-britain": {
+    "name": "Communist Party of Britain",
+    "parents": {
+     "the-left": "The left"
+    },
+    "children": {},
+    "validators": {},
+    "checked": "2026-12-04",
     "in_menu": false
    }
   }
