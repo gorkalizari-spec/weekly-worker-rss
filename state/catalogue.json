@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796371304,
+   "checked": 1796503243,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796457585,
+   "checked": 1796503243,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -1702,6 +1702,104 @@
     },
     "https://weeklyworker.co.uk/worker/1579/near-miss/": {
      "signature": "f5b275be5d89ab04b7e527ec",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1578/": {
+   "checked": 1796503243,
+   "details_checked": 1796503243,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1578/misusing-the-f-word/": {
+     "signature": "3069df8a28071243ae85c6c1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/letters/": {
+     "signature": "dc9435f33c35da673a683a79",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/fifteen-theses-on-fascism/": {
+     "signature": "2cce6d1053d8382ccdb37a07",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/talks-bluff-and-oil/": {
+     "signature": "7fb2a4319fb69f898196da96",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/thou-shalt-not-criticise-karie/": {
+     "signature": "59aba27abbe67a5f09584846",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/secularism-means-mutual-toleration/": {
+     "signature": "db4742fff29b2809941b3b76",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/through-the-slough-of-despond/": {
+     "signature": "d21abe41087a6206ce07e62b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/reform-at-the-crossroads/": {
+     "signature": "80a14b2e5533fc641c5b1790",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/online-communist-forum-sunday-march-29-5pm/": {
+     "signature": "2a799a994e5d4145f09b297f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1578/just-days-left/": {
+     "signature": "595de34de2e15370f4c5c491",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1577/": {
+   "checked": 1796503243,
+   "details_checked": 1796503243,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1577/peering-through-the-fog-of-war/": {
+     "signature": "17b50f07902365f7df7bfdee",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/letters/": {
+     "signature": "f8c7a4d2e597f7144bc106a3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/dont-give-in-to-the-big-lie/": {
+     "signature": "1042a85711cc803d991cb3f6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/madmen-versus-marx/": {
+     "signature": "35df7ff23f680ff833363376",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/black-friday-betrayal/": {
+     "signature": "8d6c2d556aacdaae75ae62df",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/syndicalist-quackery/": {
+     "signature": "9f41dd4f7c7f13376364c3e1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/we-need-light-and-air/": {
+     "signature": "0bae9b5619d72cd2ab957fde",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/one-dimensional-men/": {
+     "signature": "802407d263cced64b1aa6323",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/online-communist-forum-sunday-march-22-5pm/": {
+     "signature": "c0a49d2794410a601af1d82f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1577/counting-on-you/": {
+     "signature": "72f903ff22897876bf4b7434",
      "validators": {}
     }
    },
@@ -7478,6 +7576,335 @@
    "title": "Near miss",
    "date": "2026-04-02",
    "lead": "Thanks very much to all the comrades who made last-minute donations to try and ensure we reached that £2,750 Weekly Worker fighting fund target for March. An excellent £551 was received in the last six days of the month, but unfortunately that left us exactly £100 short!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/misusing-the-f-word/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/misusing-the-f-word/",
+   "title": "Misusing the F-word",
+   "date": "2026-03-26",
+   "lead": "To effectively combat the far-right menace we need clear definitions, sound historical analysis and militant class politics, says Jack Conrad. The broad-as-possible strategy of Together Alliance is worse than useless",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/letters/",
+   "title": "Letters",
+   "date": "2026-03-26",
+   "lead": "Union influence; Genuine debate; YP or Greens; Universalism; Lab stocktake; Biblical Kippers",
+   "lead_source": "editorial",
+   "authors": [
+    "David Douglass",
+    "Frank Kavanagh",
+    "Your Party Youth",
+    "Tam Dean Burn",
+    "Bruno Kretzschmar",
+    "Carl Collins"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/fifteen-theses-on-fascism/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/fifteen-theses-on-fascism/",
+   "title": "Fifteen theses on fascism",
+   "date": "2026-03-26",
+   "lead": "1. Besides garbled populist propaganda denigrating foreigners, corrupt establishment politicians, migrants, communists, greedy capitalists, religious, ethnic and other minorities, etc, fascism launches physical force, primarily against the organised working class.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/talks-bluff-and-oil/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/talks-bluff-and-oil/",
+   "title": "Talks, bluff and oil",
+   "date": "2026-03-26",
+   "lead": "Doubtless negotiations are happening, but certainly not directly. Those negotiations might be about quickly ending the war, or about bringing down the price of oil and reassuring markets. Yassamine Mather explains what is probably going on",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/thou-shalt-not-criticise-karie/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/thou-shalt-not-criticise-karie/",
+   "title": "Thou shalt not criticise Karie",
+   "date": "2026-03-26",
+   "lead": "CEC members may not ‘misrepresent’ or ‘publicly oppose or undermine a decision’. Nor may they pass on ‘confidential’ information or ‘personally attack’ officers. The CEC’s code of conduct is a bureaucrat’s dream. It is designed to silence all and every opposition. Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/secularism-means-mutual-toleration/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/secularism-means-mutual-toleration/",
+   "title": "Secularism means mutual toleration",
+   "date": "2026-03-26",
+   "lead": "Communists oppose the scurrilous attacks on Muslim public worship. Eddie Ford says it is all part of the right’s culture war designed to promote white nationalism and a particularly bigoted version of Christianity",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/through-the-slough-of-despond/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/through-the-slough-of-despond/",
+   "title": "Through the Slough of Despond",
+   "date": "2026-03-26",
+   "lead": "Things have changed here and there, but not positively. Israel’s war on the Palestinians has become a US-Israeli war on Iran, YP proved stillborn and the climate crisis gets worse. Mike Macnair reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/reform-at-the-crossroads/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/reform-at-the-crossroads/",
+   "title": "Reform at the crossroads",
+   "date": "2026-03-26",
+   "lead": "Have we reached ‘peak Farage’? Perhaps, argues Paul Demarty. But, whatever the fate of Reform, the drift to the right is likely to continue. Lining up with the centre is no answer - independent working class politics is needed",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/online-communist-forum-sunday-march-29-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/online-communist-forum-sunday-march-29-5pm/",
+   "title": "Online Communist Forum, Sunday March 29 5pm",
+   "date": "2026-03-26",
+   "lead": "Talks, bluff and oil: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1578/just-days-left/": {
+   "url": "https://weeklyworker.co.uk/worker/1578/just-days-left/",
+   "title": "Just days left",
+   "date": "2026-03-26",
+   "lead": "As I noted last week, we were expecting a few large donations over the next seven days - and, thankfully, my anticipation turned out to be justified: we received no fewer than four three-figure contributions. Comrades SK, PM, LM and JC, I can’t thank you enough!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/peering-through-the-fog-of-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/peering-through-the-fog-of-war/",
+   "title": "Peering through the fog of war",
+   "date": "2026-03-19",
+   "lead": "One leader after another is being assassinated. Apart from that, Trump’s war aims remain contradictory and unclear. The regime is certainly not going to spontaneously collapse, argues Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/letters/",
+   "title": "Letters",
+   "date": "2026-03-19",
+   "lead": "YP Scots split; Provo YP; YP questions; Accessible Marx; Another Titanic; Weekly satire",
+   "lead_source": "editorial",
+   "authors": [
+    "David Rüper",
+    "Republic Your Party",
+    "Concerned member",
+    "Aaron Swanick",
+    "Frank Kavanagh",
+    "Carl Collins"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/dont-give-in-to-the-big-lie/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/dont-give-in-to-the-big-lie/",
+   "title": "Don’t give in to the big lie",
+   "date": "2026-03-19",
+   "lead": "Jeremy Corbyn got it wrong. So has Zohran Mamdani. We must oppose, not appease, media claims that opposition to Zionism is equivalent to anti-Semitism, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/madmen-versus-marx/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/madmen-versus-marx/",
+   "title": "Madmen versus Marx",
+   "date": "2026-03-19",
+   "lead": "Private property and war go hand-in-hand. Capitalism in turn has made wars ever bigger and ever more dangerous. How do we rescue human civilisation? Ted Reese outlines some of his answers",
+   "lead_source": "editorial",
+   "authors": [
+    "Ted Reese"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/black-friday-betrayal/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/black-friday-betrayal/",
+   "title": "Black Friday betrayal",
+   "date": "2026-03-19",
+   "lead": "Marking the centenary of the 1926 General Strike, Jack Conrad charts the delayed birth of the CPGB, the return of the Great Unrest, the collapse of the Triple Alliance and Lenin’s thoughts on the councils of action",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/syndicalist-quackery/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/syndicalist-quackery/",
+   "title": "Syndicalist quackery",
+   "date": "2026-03-19",
+   "lead": "Their understanding of who constitutes the working class is radically false. So is their strategy of industrial colonisation. Mike Macnair thinks that the Spartacists are trapped in a dumb orthodoxy",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/we-need-light-and-air/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/we-need-light-and-air/",
+   "title": "We need light and air",
+   "date": "2026-03-19",
+   "lead": "Real power is being exercised behind the backs of the elected committee members. The aim is clear: a politically pliant membership which votes in the approved way in occasional referendums and does the donkey work in elections. Meanwhile demands for closed sessions, secrecy and codes of conduct are threatening to paralyse Grassroots Left, reports Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/one-dimensional-men/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/one-dimensional-men/",
+   "title": "One-dimensional men",
+   "date": "2026-03-19",
+   "lead": "Louis Theroux’s latest documentary has sparked perplexed commentary in the liberalosphere. Why is the tacky world of masculinist influencers so attractive to so many young men? Paul Demarty gives us his take",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "reviews": "Reviews"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/online-communist-forum-sunday-march-22-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/online-communist-forum-sunday-march-22-5pm/",
+   "title": "Online Communist Forum, Sunday March 22 5pm",
+   "date": "2026-03-19",
+   "lead": "US-Israel: what are their war aims?",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1577/counting-on-you/": {
+   "url": "https://weeklyworker.co.uk/worker/1577/counting-on-you/",
+   "title": "Counting on you",
+   "date": "2026-03-19",
+   "lead": "Unfortunately, the running total for the Weekly Worker March fighting fund is still very much behind where we need to be. That despite some useful contributions in the last week.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
