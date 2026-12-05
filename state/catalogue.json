@@ -108,7 +108,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1609/": {
-   "checked": 1796092325,
+   "checked": 1796457585,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796417902,
+   "checked": 1796457585,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -1600,6 +1600,108 @@
     },
     "https://weeklyworker.co.uk/worker/1581/need-your-help/": {
      "signature": "b7e3f11f2a938591c79c3df7",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1580/": {
+   "checked": 1796457585,
+   "details_checked": 1796457585,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1580/back-to-reality/": {
+     "signature": "a6cfd5a33c576dc935871735",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/letters/": {
+     "signature": "0f4dbcf05700a89ab0661592",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/no-time-to-waste/": {
+     "signature": "4121359dc2fe91c43836e706",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/basic-rights-are-under-attack/": {
+     "signature": "51cf31b12c6229f5b9c18e86",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/a-study-in-bureaucratic-inertia/": {
+     "signature": "e1c9911d9cdd7897b1cd0e14",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/an-unexpected-result/": {
+     "signature": "32ba06b55dd4f036f02cba71",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/ambitions-and-institutional-limits/": {
+     "signature": "b408903c665f3cbc064f581a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/not-a-clean-but-a-dirty-split/": {
+     "signature": "611309f5c545b66e99da9ca1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/politics-of-civilisational-threat/": {
+     "signature": "176fdf5dded7acbbb4c7c74d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/online-communist-forum-sunday-april-12-5pm/": {
+     "signature": "a6ee1e6e24bc9889bfc02b54",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1580/week-in-week-out/": {
+     "signature": "08ca4e6500ecde90814a16ea",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1579/": {
+   "checked": 1796457585,
+   "details_checked": 1796457585,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1579/together-but-for-what/": {
+     "signature": "66b31104cb736735a20a6cd8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/letters/": {
+     "signature": "9702db01b6b06fcc19759fc1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/getting-ready-to-govern/": {
+     "signature": "31699a95c876bf1392dea999",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/getting-the-right-headlines/": {
+     "signature": "a3d004df1b4147e29e65251b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/we-will-not-be-silent/": {
+     "signature": "44c29850db20a1cfdd39a01a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/fridays-black-and-red/": {
+     "signature": "eb7113ef83455e4fe5414e2d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/assessments-and-perspectives/": {
+     "signature": "b83c6aff0c156a0b1e668628",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/destruction-and-instability/": {
+     "signature": "b04d9defea88692257b290e1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/online-communist-forum-sunday-april-5-5pm/": {
+     "signature": "4a9c2f124892305b8d67f176",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1579/near-miss/": {
+     "signature": "f5b275be5d89ab04b7e527ec",
      "validators": {}
     }
    },
@@ -7026,6 +7128,356 @@
    "title": "Need your help",
    "date": "2026-04-16",
    "lead": "With exactly half the month gone as I write, I have some bad news: we are well below the halfway mark for the Weekly Worker £2,750 monthly fighting fund target for April. To be precise, we have just £1,098 in the kitty.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/back-to-reality/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/back-to-reality/",
+   "title": "Back to reality",
+   "date": "2026-04-09",
+   "lead": "Artemis II and the new space race do not represent a great leap in human progress, argues Paul Demarty.Instead what we have is a criminal refusal to take responsibility for the dire conditions here on Earth",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/letters/",
+   "title": "Letters",
+   "date": "2026-04-09",
+   "lead": "Those keys; Didn’t join; False premise; Marxist demands; Formerly radical; Kanye ban",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins",
+    "Thomas Donnelly",
+    "Andy Hannah",
+    "Paul B Smith",
+    "Paul Cooper",
+    "Matthew Harper"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/no-time-to-waste/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/no-time-to-waste/",
+   "title": "No time to waste",
+   "date": "2026-04-09",
+   "lead": "Far-right politicians and media outlets are peddling a delusional and reckless North Sea fantasy. Britain pays global prices for both gas and oil. Meanwhile, the planet continues to heat up and targets are being routinely missed, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/basic-rights-are-under-attack/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/basic-rights-are-under-attack/",
+   "title": "Basic rights are under attack",
+   "date": "2026-04-09",
+   "lead": "It is not only the government, the police and the judiciary. Too much of the left takes a ‘free speech … but’ approach. Then there are the AWL scabs, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/a-study-in-bureaucratic-inertia/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/a-study-in-bureaucratic-inertia/",
+   "title": "A study in bureaucratic inertia",
+   "date": "2026-04-09",
+   "lead": "Marking a hundred years since the 1926 General Strike, Jack Conrad shows that, while the Tory government urgently, assiduously, ruthlessly prepared, the TUC was content to pass left-sounding resolutions and then urge strikers to tend to their gardens",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/an-unexpected-result/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/an-unexpected-result/",
+   "title": "An unexpected result",
+   "date": "2026-04-09",
+   "lead": "Following its referendum defeat, the far-right government is mired in corruption and clearly in trouble. However, writes Toby Abse, the ‘centre-left’ is a complete shambles and offers nothing substantially different",
+   "lead_source": "editorial",
+   "authors": [
+    "Toby Abse"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "fascism": "Fascism",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/ambitions-and-institutional-limits/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/ambitions-and-institutional-limits/",
+   "title": "Ambitions and institutional limits",
+   "date": "2026-04-09",
+   "lead": "Equipped with a long political pedigree and what counts nowadays as a radical social democratic platform, Avi Lewis has just been elected NDP leader. Siamak Mehr reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Siamak Mehr"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "global-left": "Global left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/not-a-clean-but-a-dirty-split/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/not-a-clean-but-a-dirty-split/",
+   "title": "Not a clean, but a dirty split",
+   "date": "2026-04-09",
+   "lead": "The standard left narrative of the 1914-21 schism in the Second International is misleading and nowadays too easily leads to irresponsible splits. Mike Macnair argues for historical complication",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/politics-of-civilisational-threat/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/politics-of-civilisational-threat/",
+   "title": "Politics of civilisational threat",
+   "date": "2026-04-09",
+   "lead": "The most revealing feature of the fragile US-Israeli two-week ceasefire with Iran is its vagueness. Yassamine Mather assesses the internal and regional effects of the war",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/online-communist-forum-sunday-april-12-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/online-communist-forum-sunday-april-12-5pm/",
+   "title": "Online Communist Forum, Sunday April 12 5pm",
+   "date": "2026-04-09",
+   "lead": "Two ceasefires, the US-Israeli one and its Iranian other: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1580/week-in-week-out/": {
+   "url": "https://weeklyworker.co.uk/worker/1580/week-in-week-out/",
+   "title": "Week in, week out",
+   "date": "2026-04-09",
+   "lead": "Let me start this week by quoting comrade AN, who sent us this message, immediately following his £50 donation: “I think the WW is a genuinely high-quality weekly Marxist/ communist paper and I read everything in it. I don’t agree with every single thing in it, of course, but…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/together-but-for-what/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/together-but-for-what/",
+   "title": "Together, but for what?",
+   "date": "2026-04-02",
+   "lead": "Hundreds of thousands rallied in central London on March 28. Yes, the spirit was great. Yes, it was much bigger than Tommy Robinson’s ‘Unite the kingdom’ rally. But where, asks Ian Spencer, does the Together Alliance’s broad-as-possible politics take us?",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/letters/",
+   "title": "Letters",
+   "date": "2026-04-02",
+   "lead": "Seismic threat; YP end game; YP conference; Divisive YP nats; Protest routine; United fronts; Sectarian rubbish; Polanski Alt; Labour confusion; Kirov conspiracy",
+   "lead_source": "editorial",
+   "authors": [
+    "Palestine Solidarity Campaign, Palestinian Forum in Britain, Friends of Al-Aqsa, Stop the War Coalition, Muslim Association of Britain, Campaign for N",
+    "YP members",
+    "Eibhlin McColgan",
+    "Steve Freeman",
+    "Niall McGann",
+    "Paul O’Keeffe",
+    "Tony Clark",
+    "Carl Collins",
+    "Jim Moody",
+    "Andrew Northall"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/getting-ready-to-govern/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/getting-ready-to-govern/",
+   "title": "Getting ready to govern",
+   "date": "2026-04-02",
+   "lead": "It is very telling that Zack Polanski missed his own party’s conference. He feared embarrassment. But he need not have worried. The Greens have plenty of checks and balances against democracy and the membership is largely passive, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/getting-the-right-headlines/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/getting-the-right-headlines/",
+   "title": "Getting the right headlines",
+   "date": "2026-04-02",
+   "lead": "James Meadway’s ‘DOGE of the left’ is very much about marketing and very little about substance. Despite the technocratic wonkery, there can be no escaping basic class and global realities. Paul Demarty assesses eco‑populism and finds it wanting",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/we-will-not-be-silent/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/we-will-not-be-silent/",
+   "title": "We will not be silent",
+   "date": "2026-04-02",
+   "lead": "Claims by the Irish government to be a staunch ally of Palestine have been well and truly exposed. However, while Micheál Martin kowtows before imperialism, members of Kneecap show a brave defiance. They are far from alone. Anne McShane reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/fridays-black-and-red/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/fridays-black-and-red/",
+   "title": "Fridays black and red",
+   "date": "2026-04-02",
+   "lead": "Marking the centenary of the 1926 General Strike, Jack Conrad charts the transition from an aristocratic Con-Lib two-party system to the bourgeois Con-Lab two-party system. Though the first Labour government was a tame affair, it set the stage for an historic clash of class against class",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour",
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/assessments-and-perspectives/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/assessments-and-perspectives/",
+   "title": "Assessments and perspectives",
+   "date": "2026-04-02",
+   "lead": "After a raft of amendments, the following perspectives were unanimously agreed at the March 22 AGM of CPGB members",
+   "lead_source": "editorial",
+   "authors": [
+    "Communist Party of Great Britain"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/destruction-and-instability/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/destruction-and-instability/",
+   "title": "Destruction and instability",
+   "date": "2026-04-02",
+   "lead": "Is Iran winning the war? Is mere survival victory? Yassamine Mather examines the structural changes taking place which have largely sidelined the position of supreme leader and brought the IRGC very much to the fore",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/online-communist-forum-sunday-april-5-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/online-communist-forum-sunday-april-5-5pm/",
+   "title": "Online Communist Forum, Sunday April 5 5pm",
+   "date": "2026-04-02",
+   "lead": "Has Trump really achieved all his Iran objectives?",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1579/near-miss/": {
+   "url": "https://weeklyworker.co.uk/worker/1579/near-miss/",
+   "title": "Near miss",
+   "date": "2026-04-02",
+   "lead": "Thanks very much to all the comrades who made last-minute donations to try and ensure we reached that £2,750 Weekly Worker fighting fund target for March. An excellent £551 was received in the last six days of the month, but unfortunately that left us exactly £100 short!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
