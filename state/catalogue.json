@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796503243,
+   "checked": 1796589687,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796543179,
+   "checked": 1796589687,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -1906,6 +1906,108 @@
     },
     "https://weeklyworker.co.uk/worker/1575/target-so-close/": {
      "signature": "3bb8f245c88e5ecbd8b92fd1",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1574/": {
+   "checked": 1796589687,
+   "details_checked": 1796589687,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1574/not-just-a-feudal-relic/": {
+     "signature": "5e2cfdfc433156b8e1651e2d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/letters/": {
+     "signature": "3f2a31eda50c09858b82f5b2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/those-who-do-the-counting/": {
+     "signature": "215876b6d0aa5d61b5a1e091",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/sticking-plaster-budgets/": {
+     "signature": "8b478ecd2c8e1cfa460b4301",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/beware-of-sparts-bearing-gifts/": {
+     "signature": "f12878b4f0904f03909c72d8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/escape-from-paradise/": {
+     "signature": "22e1633d0aa42e9ab8f5bf9c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/a-strange-endgame/": {
+     "signature": "e1d19f77f7c6dc51dec485e6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/eagle-vs-dragon/": {
+     "signature": "8819cb5e2e36b101086e6f13",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/strike-against-death-machine/": {
+     "signature": "8c686adb57145cc66cbd5ffb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/online-communist-forum-sunday-february-29-5pm/": {
+     "signature": "b8e8b27fba8a8e25f10573be",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1574/three-days-left/": {
+     "signature": "a5554725160b354577261a96",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1573/": {
+   "checked": 1796589687,
+   "details_checked": 1796589687,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1573/burn-baby-burn/": {
+     "signature": "12f8f1d1e348329954f487d6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/letters/": {
+     "signature": "6c2e27187892948a0cefafc5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/going-beyond-protest-politics/": {
+     "signature": "c6c7cac31760916231bdc33b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/notes-on-the-war/": {
+     "signature": "b6437b7102c83e7ae1f7bc33",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/drag-towards-bureaucracy/": {
+     "signature": "0f59190b9e9d8e8e9c0e65fd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/ban-fraudulent-legislation/": {
+     "signature": "52e0ee76c5d2202719965bcb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/the-dog-and-the-tail/": {
+     "signature": "3c45b97612ff4f2f55506062",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/marxist-or-liberal-foreign-policy/": {
+     "signature": "74be99863abcda4aa3bad971",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/online-communist-forum-sunday-february-22-5pm/": {
+     "signature": "fe56f68bbbd844bd62334242",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1573/essential-role/": {
+     "signature": "53b4ed321b8d08d9da608142",
      "validators": {}
     }
    },
@@ -8374,6 +8476,355 @@
    "title": "Target so close",
    "date": "2026-03-05",
    "lead": "Another excellent bit of last- minute help came our way at the end of February, with a tremendous £460 donated in the last couple of days. Many thanks to the comrades who responded to my request last week to play their part as soon as they read that appeal.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/not-just-a-feudal-relic/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/not-just-a-feudal-relic/",
+   "title": "Not just a feudal relic",
+   "date": "2026-02-26",
+   "lead": "It is not enough to exploit occasional royal scandals, let alone adopt monarchical socialism, argues Paul Demarty. The left needs to consistently advocate a democratic republic as a matter of basic programmatic principle",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/letters/",
+   "title": "Letters",
+   "date": "2026-02-26",
+   "lead": "Muslim voices; Lavalette’s muddle; Arm, arm, arm UK!; Welcome; Political science; Republican ticks",
+   "lead_source": "editorial",
+   "authors": [
+    "Geoff Nash",
+    "Paul Cooper",
+    "Jim Nelson",
+    "Yassamine Mather",
+    "Frank Kavanagh",
+    "Republic YP"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/those-who-do-the-counting/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/those-who-do-the-counting/",
+   "title": "Those who do the counting",
+   "date": "2026-02-26",
+   "lead": "Shedloads of members’ money was spent on a red-baiting election campaign. Grassroots Left remains committed to fight for the kind of socialist, democratic and anti-Zionist party that is urgently needed. Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/sticking-plaster-budgets/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/sticking-plaster-budgets/",
+   "title": "Sticking plaster budgets",
+   "date": "2026-02-26",
+   "lead": "We want a democracy for the people that works through the people. Tam Dean Burn reports on the ‘people’s budget’ initiative proposed by Your Party councillors in Glasgow",
+   "lead_source": "editorial",
+   "authors": [
+    "Tam Dean Burn"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/beware-of-sparts-bearing-gifts/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/beware-of-sparts-bearing-gifts/",
+   "title": "Beware of Sparts bearing gifts",
+   "date": "2026-02-26",
+   "lead": "We have a common view that open polemics, as sharp as may be necessary, are essential to any lasting, any worthwhile unity. However, there are those who object. Mike Macnair replies to Vincent David of the Spartacist League",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/escape-from-paradise/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/escape-from-paradise/",
+   "title": "Escape from paradise",
+   "date": "2026-02-26",
+   "lead": "Under a catastrophic US oil blockade, the country is suffering blackouts, shortages of basics and a draining exodus of young people. Yet there are still those on the left who imagine that small and medium-sized countries can be really independent and even build their very own socialist society, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "stalinism": "Stalinism",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/a-strange-endgame/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/a-strange-endgame/",
+   "title": "A strange endgame",
+   "date": "2026-02-26",
+   "lead": "Did Chávez and Maduro preside over a brave ‘socialist’ experiment? No, argues Michael Roberts - it was the absence of socialist policies, not least to end the sabotage of the economy, that brought the country to its knees",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/eagle-vs-dragon/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/eagle-vs-dragon/",
+   "title": "Eagle vs dragon",
+   "date": "2026-02-26",
+   "lead": "Artificial intelligence has moved beyond fancy software and millions of chips. Today it is about geostrategic competition between the US and China. Yassamine Mather investigates how these two countries have adopted two different approaches",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/strike-against-death-machine/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/strike-against-death-machine/",
+   "title": "Strike against death machine",
+   "date": "2026-02-26",
+   "lead": "There has not being anything like the February 6 coordination in terms of scale so far. Toby Abse welcomes the overtly political strike action taken by dockers against Israel’s continued assault on the Palestinians",
+   "lead_source": "editorial",
+   "authors": [
+    "Toby Abse"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "europe": "Europe",
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/online-communist-forum-sunday-february-29-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/online-communist-forum-sunday-february-29-5pm/",
+   "title": "Online Communist Forum, Sunday March 1 5pm",
+   "date": "2026-02-26",
+   "lead": "The monarchy will not scandalise itself out of existence: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1574/three-days-left/": {
+   "url": "https://weeklyworker.co.uk/worker/1574/three-days-left/",
+   "title": "Three days left",
+   "date": "2026-02-26",
+   "lead": "Can we do it? A week ago, I have to admit I was rather pessimistic about us getting anywhere near the Weekly Worker monthly £2,750 fighting fund target for February, but, thanks in particular to four brilliant three-figure donations, I know now that we’ll at least be able to get…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/burn-baby-burn/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/burn-baby-burn/",
+   "title": "Burn, baby, burn",
+   "date": "2026-02-19",
+   "lead": "Yet another study shows the climate system rapidly approaching multiple tipping points, writes Eddie Ford. Meanwhile the US president is criminally chucking more fuel onto the fire",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/letters/",
+   "title": "Letters",
+   "date": "2026-02-19",
+   "lead": "Petty points; Unpack the crap; Vote GL?; Imperiali STV; Change tactics; Lights out; YP duals; More confusion; Frog apologist; Hugo voter; Poison pen",
+   "lead_source": "editorial",
+   "authors": [
+    "Ted Reese",
+    "Vincent David",
+    "Matt Rubens",
+    "Phil Pope",
+    "PE Williams",
+    "Julian Harris",
+    "Republic Your Party",
+    "Tony Clark",
+    "Andrew Northall",
+    "John Smithee",
+    "Warwick Alderman"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/going-beyond-protest-politics/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/going-beyond-protest-politics/",
+   "title": "Going beyond protest politics",
+   "date": "2026-02-19",
+   "lead": "On the one side, almost exclusively made up of the right and far right, there are those who blindly argue that global heating is not happening, or if it is, it is no big deal. On the other side, almost everyone else. So what is to be done? Bill McGuire takes a look at Jack Conrad’s The little red climate book",
+   "lead_source": "editorial",
+   "authors": [
+    "Bill McGuire"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2026-02-19",
+   "lead": "Four years since the launch of the ‘special military operation’, Russia is predictably bogged down in a war of attrition. Exactly what the US wanted, says Jack Conrad. But now we have Trump, the trifecta and the shredding of the post-World War II order",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/drag-towards-bureaucracy/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/drag-towards-bureaucracy/",
+   "title": "Drag towards bureaucracy",
+   "date": "2026-02-19",
+   "lead": "Grassroots Left is discussing how the party can be run democratically and what to do to ensure that CEC members are properly held to account. Carla Roberts explains",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/ban-fraudulent-legislation/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/ban-fraudulent-legislation/",
+   "title": "Ban fraudulent legislation",
+   "date": "2026-02-19",
+   "lead": "Judges have struck down the government decision to proscribe Palestine Action under terrorism legislation. This is an important victory - but a limited one, argues Mike Macnair. In the name of ‘national security’ the government can, and says it will, appeal",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/the-dog-and-the-tail/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/the-dog-and-the-tail/",
+   "title": "The dog and the tail",
+   "date": "2026-02-19",
+   "lead": "Many, including on the left, believe that America’s support for Israel damages its national interests, that the explanation for the irrational behaviour lies with the sinister influence of the pro-Israel lobby, even wealthy Jews. Moshé Machover disagrees. American support for Israel is not irrational: it serves its national interests",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/marxist-or-liberal-foreign-policy/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/marxist-or-liberal-foreign-policy/",
+   "title": "Marxist or liberal foreign policy?",
+   "date": "2026-02-19",
+   "lead": "Alexandria Ocasio-Cortez has made a splash at the Munich security conference with a ‘left’ defence of US power, writes Paul Demarty. Can the Democratic Socialists of America hold its elects to account?",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/online-communist-forum-sunday-february-22-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/online-communist-forum-sunday-february-22-5pm/",
+   "title": "Online Communist Forum, Sunday February 22 5pm",
+   "date": "2026-02-19",
+   "lead": "Four years of the war: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1573/essential-role/": {
+   "url": "https://weeklyworker.co.uk/worker/1573/essential-role/",
+   "title": "Essential role",
+   "date": "2026-02-19",
+   "lead": "Despite some very handy donations received over the last week, I’m afraid that we are well below the going rate, when it comes to the Weekly Worker’s monthly £2,750 fighting fund target.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
