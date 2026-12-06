@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1796417902,
+   "checked": 1796543179,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796503243,
+   "checked": 1796543179,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -1800,6 +1800,112 @@
     },
     "https://weeklyworker.co.uk/worker/1577/counting-on-you/": {
      "signature": "72f903ff22897876bf4b7434",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1576/": {
+   "checked": 1796543179,
+   "details_checked": 1796543179,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1576/satellite-guided-war-of-terror/": {
+     "signature": "8cff03662778643e2cf07e21",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/letters/": {
+     "signature": "72b60648fd095f2cc703ac9f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/within-the-circle-of-fire/": {
+     "signature": "605102dcfb8af9a9fbedded8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/abolish-the-monarchy-system/": {
+     "signature": "7badd053a22bbad9fc8b0bad",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/key-questions-for-uniting-the-left/": {
+     "signature": "9d04e8e0c104968429da8f78",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/great-unrest-to-councils-of-action/": {
+     "signature": "0f7646be789cb68fae6903ad",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/corbyns-suffocating-regime/": {
+     "signature": "53a62fb83d0b360d6a18dd54",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/how-not-to-do-democracy/": {
+     "signature": "ed819473202a93514d593097",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/selling-the-torygraph/": {
+     "signature": "aaa9bff9959033326c271c8e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/online-communist-forum-sunday-march-15-5pm/": {
+     "signature": "b77797f86a43b8f278a6b376",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1576/below-going-rate/": {
+     "signature": "e8074f9524d609b962b35433",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1575/": {
+   "checked": 1796543179,
+   "details_checked": 1796543179,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1575/defeat-us-israeli-aggression-defend-the-peoples-of/": {
+     "signature": "f08756aeb67f9a6ee8dd3931",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/letters/": {
+     "signature": "07be99539640404328ec91c4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/nur-a-regional-collective/": {
+     "signature": "177b31cd02a58d7e2f219dc2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/labour-on-the-ropes/": {
+     "signature": "fc8d941d5e92fcc25017e5b5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/german-takes-on-the-general-strike/": {
+     "signature": "c34f2f4b993b7c7c610b185c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/sinking-into-the-gutter/": {
+     "signature": "8f3f35dbc0fa0cb7505e165e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/not-a-serious-response/": {
+     "signature": "87230ed065c90444e00cc288",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/definitely-his-party-now/": {
+     "signature": "dc73adecee87bc99151be033",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/when-saturday-comes/": {
+     "signature": "8da116d3a7a33a8f63c4dc62",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/online-communist-forum-sunday-march-8-5pm/": {
+     "signature": "89e77636943a2dad086e906e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1575/target-so-close/": {
+     "signature": "3bb8f245c88e5ecbd8b92fd1",
      "validators": {}
     }
    },
@@ -7905,6 +8011,369 @@
    "title": "Counting on you",
    "date": "2026-03-19",
    "lead": "Unfortunately, the running total for the Weekly Worker March fighting fund is still very much behind where we need to be. That despite some useful contributions in the last week.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/satellite-guided-war-of-terror/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/satellite-guided-war-of-terror/",
+   "title": "Satellite-guided war of terror",
+   "date": "2026-03-12",
+   "lead": "Not so long ago Trump was saying that there would be a popular welcome for US intervention. A big lie: the working class has always opposed regime change from above. Yassamine Mather assesses the battle for hearts and minds",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/letters/",
+   "title": "Letters",
+   "date": "2026-03-12",
+   "lead": "George’s drama; Spart workers; China apologist; YP opportunity; Karl or Groucho?; Inspiring duo",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul O’Keeffe",
+    "Jim Nelson",
+    "Li Huanghao",
+    "Warwick Alderman",
+    "Carl Collins",
+    "Bruno Kretzchmar"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/within-the-circle-of-fire/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/within-the-circle-of-fire/",
+   "title": "Within the circle of fire",
+   "date": "2026-03-12",
+   "lead": "Recep Tayyip Erdoğan faces acute problems on every front. Now there is the US-Israel assault on Iran. How will Turkey respond? Esen Uslu gives his take on regional rivalries and the challenges faced by the left",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/abolish-the-monarchy-system/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/abolish-the-monarchy-system/",
+   "title": "Abolish the monarchy system",
+   "date": "2026-03-12",
+   "lead": "It is not about one bad apple. Nor is it about cultural identity or historical symbolism. No, it is about political power. Republicanism must be central to our socialist project, argues Marcus Strom, editor of Labor Tribune.",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/key-questions-for-uniting-the-left/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/key-questions-for-uniting-the-left/",
+   "title": "Key questions for uniting the left",
+   "date": "2026-03-12",
+   "lead": "Today’s left is in a mess. The worst thing we can do is to repeat solutions that unmistakably failed in the past. Charlotte Bourchier of the Spartacist League of Australia discusses the debates in Communist Unity",
+   "lead_source": "editorial",
+   "authors": [
+    "Charlotte Bourchier"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/great-unrest-to-councils-of-action/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/great-unrest-to-councils-of-action/",
+   "title": "Great Unrest to councils of action",
+   "date": "2026-03-12",
+   "lead": "Marking the centenary of the 1926 General Strike, Jack Conrad looks at the background of imperial decline, Ireland, women’s suffrage, trade union militancy and working class defence of Soviet Russia",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/corbyns-suffocating-regime/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/corbyns-suffocating-regime/",
+   "title": "Corbyn’s suffocating regime",
+   "date": "2026-03-12",
+   "lead": "Everything was factionally choreographed. All of them knew what was going to happen and how they were supposed to vote. That is how The Many fights the left. Appeals for ‘unity’, ‘reconciliation’ or, god help us, ‘away days’ are beyond useless, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/how-not-to-do-democracy/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/how-not-to-do-democracy/",
+   "title": "How not to do democracy",
+   "date": "2026-03-12",
+   "lead": "Abridged report from Grassroots Left CEC members",
+   "lead_source": "editorial",
+   "authors": [
+    "Grassroots Left"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/selling-the-torygraph/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/selling-the-torygraph/",
+   "title": "Selling the Torygraph",
+   "date": "2026-03-12",
+   "lead": "Its readership remains stubbornly of pensionable age. Its journalism has become more and more stupid. With ‘AI transformation’ on the agenda, Paul Demarty expects a further descent into worthless slop",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/online-communist-forum-sunday-march-15-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/online-communist-forum-sunday-march-15-5pm/",
+   "title": "Online Communist Forum, Sunday March 15 5pm",
+   "date": "2026-03-12",
+   "lead": "US-Israeli war against Iran: why we stand for revolutionary defencism. Political",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1576/below-going-rate/": {
+   "url": "https://weeklyworker.co.uk/worker/1576/below-going-rate/",
+   "title": "Below going rate",
+   "date": "2026-03-12",
+   "lead": "As is usual with the second week of each month, we have fallen quite a bit behind the going rate, if we’re going to reach that monthly £2,750 target for the Weekly Worker fighting fund.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/defeat-us-israeli-aggression-defend-the-peoples-of/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/defeat-us-israeli-aggression-defend-the-peoples-of/",
+   "title": "Defeat US-Israeli aggression, defend the peoples of Iran",
+   "date": "2026-03-05",
+   "lead": "Numerous bogus excuses have been concocted for an extraordinarily dangerous war. We reject them all. This is a nakedly imperialist war by America designed to weaken China and ensure the regional hegemony of Zionist Israel. Yassamine Mather calls for revolutionary defencism",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/letters/",
+   "title": "Letters",
+   "date": "2026-03-05",
+   "lead": "War wish fulfilled; Trump vs Iran; Iran solidarity; Still possible; YP nats; All petty?; Navigation; Icemen cometh",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshé Machover",
+    "Jim Nelson",
+    "Grassroots Left",
+    "Dovah",
+    "Republic YP",
+    "John Smithee",
+    "Frank Kavanagh",
+    "Gaby Rubin"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/nur-a-regional-collective/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/nur-a-regional-collective/",
+   "title": "Nur - a regional collective",
+   "date": "2026-03-05",
+   "lead": "Statement issued by Moshé Machover and Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover",
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/labour-on-the-ropes/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/labour-on-the-ropes/",
+   "title": "Labour on the ropes",
+   "date": "2026-03-05",
+   "lead": "After the Green victory in Gorton and Denton, things look grim for Sir Keir Starmer’s Labour government. But class strategy needs to be central, writes Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/german-takes-on-the-general-strike/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/german-takes-on-the-general-strike/",
+   "title": "German takes on the general strike",
+   "date": "2026-03-05",
+   "lead": "Marking the centenary of the 1926 General Strike, Jack Conrad looks at how Belgium’s 1893 suffrage strike and Russia’s 1905 revolution impacted on German social democracy. By 1914 plans were well afoot",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/sinking-into-the-gutter/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/sinking-into-the-gutter/",
+   "title": "Sinking into the gutter",
+   "date": "2026-03-05",
+   "lead": "Labour ran a low-life campaign against the Greens in Gorton and Denton, saying that under them playgrounds would be ‘turned into crack dens’. Eddie Ford takes a rather more principled position",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "drugs": "Drugs"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/not-a-serious-response/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/not-a-serious-response/",
+   "title": "Not a serious response",
+   "date": "2026-03-05",
+   "lead": "Thoughtful, but sharp polemics are useful. Bashing jobs to score points, which ignore the actual arguments of the other side, are not. Vincent David of the Spartacist League dismisses Mike Macnair’s polemic",
+   "lead_source": "editorial",
+   "authors": [
+    "Vincent David"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/definitely-his-party-now/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/definitely-his-party-now/",
+   "title": "Definitely His Party now",
+   "date": "2026-03-05",
+   "lead": "With Gorton and Denton, Jeremy Corbyn jumped on the Green bandwagon. Where he might simply want an election deal, many will go the whole hog and take out membership. Carla Roberts reports on a very expensive CEC election campaign and the suffocating control-freakery",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/when-saturday-comes/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/when-saturday-comes/",
+   "title": "When Saturday comes",
+   "date": "2026-03-05",
+   "lead": "As club owners have ceded control over the terms and conditions under which elite players sell their labour-power, they have tightened their grip over the labour process. Peter Kennedy discerns an ongoing class struggle",
+   "lead_source": "editorial",
+   "authors": [
+    "Peter Kennedy"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/online-communist-forum-sunday-march-8-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/online-communist-forum-sunday-march-8-5pm/",
+   "title": "Online Communist Forum, Sunday March 8 5pm",
+   "date": "2026-03-05",
+   "lead": "The US-Israeli war on Iran: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1575/target-so-close/": {
+   "url": "https://weeklyworker.co.uk/worker/1575/target-so-close/",
+   "title": "Target so close",
+   "date": "2026-03-05",
+   "lead": "Another excellent bit of last- minute help came our way at the end of February, with a tremendous £460 donated in the last couple of days. Many thanks to the comrades who responded to my request last week to play their part as soon as they read that appeal.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
