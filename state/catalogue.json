@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1796543179,
+   "checked": 1796632286,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796589687,
+   "checked": 1796632286,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -2008,6 +2008,112 @@
     },
     "https://weeklyworker.co.uk/worker/1573/essential-role/": {
      "signature": "53b4ed321b8d08d9da608142",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1572/": {
+   "checked": 1796632286,
+   "details_checked": 1796632286,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1572/red-baiting-by-hq/": {
+     "signature": "8a36d3d08f3fab560f5d3ff0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/letters/": {
+     "signature": "ded86becb1c798f873d6fa48",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/spreading-panic-and-confusion/": {
+     "signature": "8c6ce516444c9ad39670872f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/not-red-on-the-inside/": {
+     "signature": "aa1a0caab8467932561ab0a0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/et-tu-bezos/": {
+     "signature": "2d1459c1f55cb4f697eb3cac",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/from-stagnation-to-stagflation/": {
+     "signature": "e66567d681a6e5d28919d36a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/heading-to-dreamland/": {
+     "signature": "8f3d63815e53bd2fbaac4bbd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/not-nationalism-but-regionalism/": {
+     "signature": "c4a6f50b7b3b4b885396c3a1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/whats-up-doc/": {
+     "signature": "981dbe0ec1f59c8e7903aa31",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/online-communist-forum-sunday-february-15-5pm/": {
+     "signature": "0a9baca3dece2455d3da3575",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1572/up-the-pace/": {
+     "signature": "ef56430da7a874a8c2d23f3b",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1571/": {
+   "checked": 1796632286,
+   "details_checked": 1796632286,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1571/general-strikes-and-insurrection/": {
+     "signature": "428561fa762308b9a373316c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/letters/": {
+     "signature": "49647a417ad4f293c06077e6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/rotten-to-the-very-core/": {
+     "signature": "ead743af2ef804c0ceefd213",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/while-the-vultures-circle/": {
+     "signature": "6399edaecc9a22ebcdcd2fa6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/our-politics-needs-light/": {
+     "signature": "c55855d4773a0a941b224c4f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/more-lies-more-paranoia/": {
+     "signature": "3f1e3447b13bd53171982fe7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/we-will-not-be-silenced/": {
+     "signature": "546ba8dcf1e31de0ffa9e72e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/factions-nameswitching-and-unity/": {
+     "signature": "bc0ee1157e3cae44761fcb85",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/talks-threats-and-bots/": {
+     "signature": "54dc14270e25e520001ed437",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/online-communist-forum-sunday-february-8-5pm/": {
+     "signature": "88147ff9b7d1517f82caf1ad",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1571/no-let-up/": {
+     "signature": "7fcd63cd450d9f2d71f28be9",
      "validators": {}
     }
    },
@@ -8825,6 +8931,367 @@
    "title": "Essential role",
    "date": "2026-02-19",
    "lead": "Despite some very handy donations received over the last week, I’m afraid that we are well below the going rate, when it comes to the Weekly Worker’s monthly £2,750 fighting fund target.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/red-baiting-by-hq/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/red-baiting-by-hq/",
+   "title": "Red-baiting by HQ",
+   "date": "2026-02-12",
+   "lead": "Despite the expulsions and unhinged attacks, Grassroots Left is on course to win a majority. Fearing defeat, the embattled Corbyn clique has gone into panic mode, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/letters/",
+   "title": "Letters",
+   "date": "2026-02-12",
+   "lead": "YP petition; YPS split; YPS nat chums; YP questions; Spart Cannonism; Petty bourgeois?; Marxist polemic; War danger; Cynic Mandelson",
+   "lead_source": "editorial",
+   "authors": [
+    "Grassroots Left",
+    "Tam Dean Burn",
+    "Tánaiste Custance",
+    "Republic YP",
+    "Mike Macnair",
+    "Talal Hangari",
+    "Frank Kavanagh",
+    "Mike Belbin",
+    "Norman Thomas"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/spreading-panic-and-confusion/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/spreading-panic-and-confusion/",
+   "title": "Spreading panic and confusion",
+   "date": "2026-02-12",
+   "lead": "Alex Callinicos is playing a cynical opportunist game when he compares the situation in Minneapolis with fascist terror in Italy. He wants to excuse the Together popular front, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/not-red-on-the-inside/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/not-red-on-the-inside/",
+   "title": "Not red on the inside",
+   "date": "2026-02-12",
+   "lead": "Corbyn’s faction cannot provide clear voting advice. Nor can SPEW. Zarah Sultana urges a Green vote. So does the social-imperialist ACR. The SWP calls for election deals with ‘principled leftwing Greens’. Jack Conrad calls for independent, working class politics",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "economism": "Economism",
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/et-tu-bezos/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/et-tu-bezos/",
+   "title": "Et tu, Bezos?",
+   "date": "2026-02-12",
+   "lead": "The Amazon oligarch’s attacks on his own Washington Post amounts to a betrayal of the vocation of journalism. More of the same should be expected, reckons Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/from-stagnation-to-stagflation/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/from-stagnation-to-stagflation/",
+   "title": "From stagnation to stagflation",
+   "date": "2026-02-12",
+   "lead": "She promises to cut taxes, increase spending on social security and the armed forces. Will the re-election of Sanae Takaichi encourage the corporate sector to invest and thereby boost Japan’s economy? Michael Roberts thinks not",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/heading-to-dreamland/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/heading-to-dreamland/",
+   "title": "Heading to dreamland",
+   "date": "2026-02-12",
+   "lead": "Separatism is taken as common sense by much of what passes for the left in Scotland nowadays. But, argues Peter Kennedy, socialism and nationalism contradict each other",
+   "lead_source": "editorial",
+   "authors": [
+    "Peter Kennedy"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/not-nationalism-but-regionalism/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/not-nationalism-but-regionalism/",
+   "title": "Not nationalism but regionalism",
+   "date": "2026-02-12",
+   "lead": "Having rightly opposed the illusions in nationalism in Your Party Scotland, Peter Kennedy proposes his own recipe for the future",
+   "lead_source": "editorial",
+   "authors": [
+    "Peter Kennedy"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/whats-up-doc/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/whats-up-doc/",
+   "title": "What’s up, doc?",
+   "date": "2026-02-12",
+   "lead": "Doctors are leaving in droves. It is not just that Australia, New Zealand and Canada look more attractive. There is, says James Linney, the push factor too. Labour is proving to be little different from the Tories",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/online-communist-forum-sunday-february-15-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/online-communist-forum-sunday-february-15-5pm/",
+   "title": "Online Communist Forum, Sunday February 15 5pm",
+   "date": "2026-02-12",
+   "lead": "David Pessarine reports on Communist Unity (Australia) and its January 26 general conference. Plenty of time for discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "David Pessarine"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1572/up-the-pace/": {
+   "url": "https://weeklyworker.co.uk/worker/1572/up-the-pace/",
+   "title": "Up the pace!",
+   "date": "2026-02-12",
+   "lead": "Unfortunately, we’re quite a bit behind the going rate, when it comes to February’s fighting fund. As most readers will know, we need to raise £2,750 every month to help support the Weekly Worker, but, as I write, the running total is just £877 after 11 of the 28 days. So now we…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/general-strikes-and-insurrection/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/general-strikes-and-insurrection/",
+   "title": "General strikes and insurrection",
+   "date": "2026-02-05",
+   "lead": "Marking the centenary of the 1926 General Strike, Jack Conrad looks at Russia’s 1905 ‘dress rehearsal’. Following Bloody Sunday, the revolution took the form of mass demonstrations, general strikes, peasant uprisings, the formation of soviets and armed barricade fighting",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/letters/",
+   "title": "Letters",
+   "date": "2026-02-05",
+   "lead": "No convictions; Troubling reports; Scotland debate; YP republicans; Matgamnaites",
+   "lead_source": "editorial",
+   "authors": [
+    "Defend our Juries",
+    "Matt Rubens",
+    "Tam Dean Burn",
+    "Republic Your Party",
+    "Mike Macnair"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/rotten-to-the-very-core/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/rotten-to-the-very-core/",
+   "title": "Rotten to the very core",
+   "date": "2026-02-05",
+   "lead": "Peter Mandelson, Andrew Mountbatten-Windsor and Sarah Ferguson are just the tip of the iceberg. The latest tranche of Jeffrey Epstein material contains more shameful embarrassments for royal houses, governments, tech billionaires and rich and powerful people of all kinds, writes Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "finance-capital": "Finance capital"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/while-the-vultures-circle/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/while-the-vultures-circle/",
+   "title": "While the vultures circle",
+   "date": "2026-02-05",
+   "lead": "Even before the election has taken place, Gorton and Denton is being touted as another humiliating blow for Labour and yet another triumph for Reform. Eddie Ford is not convinced. True, Sir Keir is on the ropes in parliament, but expect tactical voting",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/our-politics-needs-light/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/our-politics-needs-light/",
+   "title": "Our politics needs light",
+   "date": "2026-02-05",
+   "lead": "Corbyn’s clique does not recognise branches, refuses to release membership data, holds fake consultations, insists on secret meetings, demands confidentiality and is unable to issue a clear, unambiguous political statement on Gorton and Denton - all reasons why socialists should support the Grassroots Left, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/more-lies-more-paranoia/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/more-lies-more-paranoia/",
+   "title": "More lies, more paranoia",
+   "date": "2026-02-05",
+   "lead": "Rightwing media outlets continue to denounce the new Chinese embassy building - clearly they take their cue from Donald Trump and his claim that it is “very dangerous” for the UK do business with China. Mike Macnair explores what lies behind the entirely artificial campaign",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/we-will-not-be-silenced/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/we-will-not-be-silenced/",
+   "title": "We will not be silenced",
+   "date": "2026-02-05",
+   "lead": "After Bondi, Zionists are cynically attempting to link the December 14 massacre to the pro-Palestine movement. Labor Tribune editor Marcus Strom reports from Sydney",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/factions-nameswitching-and-unity/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/factions-nameswitching-and-unity/",
+   "title": "Factions, nameswitching and unity",
+   "date": "2026-02-05",
+   "lead": "Communist Unity is the relaunched Revolutionary Communist Organisation, and as a bonus it has the Spartacist Tendency on board as a recognised faction. Mila Volkova reports on conference discussions, alignments and votes",
+   "lead_source": "editorial",
+   "authors": [
+    "Mila Volkova"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "global-left": "Global left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/talks-threats-and-bots/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/talks-threats-and-bots/",
+   "title": "Talks, threats and bots",
+   "date": "2026-02-05",
+   "lead": "War is not inevitable. But it is now a credible option. The US has its tariffs, missiles and armada in place. That is why there are negotiations, argues Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/online-communist-forum-sunday-february-8-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/online-communist-forum-sunday-february-8-5pm/",
+   "title": "Online Communist Forum, Sunday February 8 5pm",
+   "date": "2026-02-05",
+   "lead": "The Mandelson scandal and Sir Keir: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1571/no-let-up/": {
+   "url": "https://weeklyworker.co.uk/worker/1571/no-let-up/",
+   "title": "No let-up",
+   "date": "2026-02-05",
+   "lead": "Well done, comrades - you did it again! Yes, I’m talking about reaching that (occasionally elusive) monthly fighting fund target of £2,750.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
