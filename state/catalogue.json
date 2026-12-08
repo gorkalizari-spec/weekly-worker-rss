@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796589687,
+   "checked": 1796696182,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796632286,
+   "checked": 1796696182,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -2114,6 +2114,108 @@
     },
     "https://weeklyworker.co.uk/worker/1571/no-let-up/": {
      "signature": "7fcd63cd450d9f2d71f28be9",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1570/": {
+   "checked": 1796696182,
+   "details_checked": 1796696182,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1570/dreamscapes-and-nightmares/": {
+     "signature": "ad0e4167376036ca85a28f37",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/letters/": {
+     "signature": "c5b77f31ed9898ac0ce9d9fa",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/high-hopes-turn-to-ashes/": {
+     "signature": "fae80b9d37dcc35571fff089",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/history-repeating-itself/": {
+     "signature": "0fb5abc9dc5b7515f57f2cd2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/classical-marxism-and-general-strikes/": {
+     "signature": "fc533b9568d30d48115d5e16",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/behind-the-bombast/": {
+     "signature": "71529f6b5a45bf3d898ab59d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/freedom-comes-with-thorns/": {
+     "signature": "ba4bb8a80ad4af2f413aba30",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/a-little-flame-snuffed-out/": {
+     "signature": "ce706adbca5df29fa75aa9c7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/all-above-board/": {
+     "signature": "fe1e8479886103b1211504e6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/online-communist-forum-sunday-february-1-5pm/": {
+     "signature": "eb6c1a32064b441ce7c30a35",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1570/lets-make-sure/": {
+     "signature": "d1bccb71dc949dd65d08a290",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1569/": {
+   "checked": 1796696182,
+   "details_checked": 1796696182,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1569/as-you-were/": {
+     "signature": "7079abb90c3dd08621400be5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/letters/": {
+     "signature": "524389cf84d8afbfe4e4278a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/yet-another-witch-hunt/": {
+     "signature": "f122f12ed507af3a8c429270",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/approaches-to-the-general-strike/": {
+     "signature": "03b00561a19a40471fbcdc4a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/march-to-the-right/": {
+     "signature": "587581c639c29cfd76c7e1c8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/confused-and-confusing/": {
+     "signature": "2091ff0b2d0e28d2c336b158",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/at-home-and-abroad/": {
+     "signature": "a7b78f47b4e67405a7f449e0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/a-fog-of-misinformation/": {
+     "signature": "fb0d7d89c8c553edec9513eb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/online-communist-forum-sunday-january-25-5pm/": {
+     "signature": "b233cb3bd6b99cc70034f790",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1569/ten-days-to-go/": {
+     "signature": "6ef8ee4db97a239bf303790a",
      "validators": {}
     }
    },
@@ -9292,6 +9394,347 @@
    "title": "No let-up",
    "date": "2026-02-05",
    "lead": "Well done, comrades - you did it again! Yes, I’m talking about reaching that (occasionally elusive) monthly fighting fund target of £2,750.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/dreamscapes-and-nightmares/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/dreamscapes-and-nightmares/",
+   "title": "Dreamscapes and nightmares",
+   "date": "2026-01-29",
+   "lead": "While Trump acolytes present glitzy AI images at Davos, Israel continues to kill, imprison and dispossess the Palestinian population. Eddie Ford looks at the new form of colonialism",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/letters/",
+   "title": "Letters",
+   "date": "2026-01-29",
+   "lead": "Fighting miners; Depoliticisation; Michael Parenti; Coming collapse; False claim?",
+   "lead_source": "editorial",
+   "authors": [
+    "David John Douglass",
+    "Paul O’Keeffe",
+    "Ewan Tilley",
+    "Ted Reese",
+    "Talal Hangari"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/high-hopes-turn-to-ashes/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/high-hopes-turn-to-ashes/",
+   "title": "High hopes turn to ashes",
+   "date": "2026-01-29",
+   "lead": "Hailed by some on the left as a unique experiment in egalitarian, decentralised, ecologically sustainable self‑administration, Rojava has ended in bitter disappointment. Yassamine Mather investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/history-repeating-itself/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/history-repeating-itself/",
+   "title": "History repeating itself",
+   "date": "2026-01-29",
+   "lead": "Once protected by the US, Kurdish fighters have withdrawn to Kobane and Al Hasakah, but face annihilation. They no longer serve America’s strategic interests. Trump is backing the former terrorist Ahmad al-Sharaa. Esen Uslu pleads for lessons to be learnt",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/classical-marxism-and-general-strikes/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/classical-marxism-and-general-strikes/",
+   "title": "Classical Marxism and general strikes",
+   "date": "2026-01-29",
+   "lead": "Can the working class liberate itself through staging one big strike? That was the idea of Chartist leaders and is still the idea of left groups today. Marking the centenary of the 1926 General Strike, Jack Conrad looks at the Marx-Engels team and the international debates",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/behind-the-bombast/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/behind-the-bombast/",
+   "title": "Behind the bombast",
+   "date": "2026-01-29",
+   "lead": "Growth exploding? Productivity surging? Incomes up? Is the US economy really booming, as Trump claimed in Davos? Michael Roberts paints a rather more nuanced picture",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nature-of-crisis": "Nature of crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/freedom-comes-with-thorns/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/freedom-comes-with-thorns/",
+   "title": "Freedom comes with thorns",
+   "date": "2026-01-29",
+   "lead": "Australia has done it, France has done it too, the Tory frontbench and teaching unions want to do it, the government might do it. They all want to ban under-16s using social media. But should we go along with such kneejerk draconian restrictions? We certainly should not, argues Baris Graham",
+   "lead_source": "editorial",
+   "authors": [
+    "Baris Graham"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "youth": "Youth"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/a-little-flame-snuffed-out/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/a-little-flame-snuffed-out/",
+   "title": "A little flame snuffed out",
+   "date": "2026-01-29",
+   "lead": "Paul B. Smith reviews M Farrar and K McDonnell Big Flame: building movements, new politics Merlin Press 2024, pp356, £30",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul B Smith"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reviews": "Reviews"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/all-above-board/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/all-above-board/",
+   "title": "All above board",
+   "date": "2026-01-29",
+   "lead": "Donald Trump’s ‘Board of Peace’ is a ghoulish confection, but confirms the US intends to completely sideline the old global institutions, writes Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/online-communist-forum-sunday-february-1-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/online-communist-forum-sunday-february-1-5pm/",
+   "title": "Online Communist Forum, Sunday February 1 5pm",
+   "date": "2026-01-29",
+   "lead": "Comrade Remi of Marxist Unity Group: Trump, Minneapolis and ICE - with plenty of time for discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Marxist Unity Group"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1570/lets-make-sure/": {
+   "url": "https://weeklyworker.co.uk/worker/1570/lets-make-sure/",
+   "title": "Let’s make sure",
+   "date": "2026-01-29",
+   "lead": "What an excellent week in terms of the Weekly Worker fighting fund! No less than £865 came our way, leaving us just £32 short of our monthly £2,750 target, with three days still left in January.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/as-you-were/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/as-you-were/",
+   "title": "As you were",
+   "date": "2026-01-22",
+   "lead": "Despite belatedly dumping the ‘gang of four’ over the 2013 rape scandal, the popular frontist politics remains. So does the lack of openness and obsession with secrecy. Paul Demarty looks at the paradox of change and continuity",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/letters/",
+   "title": "Letters",
+   "date": "2026-01-22",
+   "lead": "Dual membership; Bolshevik Caucus; The Many; Members’ rights; Hypocrisy",
+   "lead_source": "editorial",
+   "authors": [
+    "Tom Conwell",
+    "Barbara Duke",
+    "Rafał B",
+    "Republic Your Party",
+    "Talal Hangari"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/yet-another-witch-hunt/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/yet-another-witch-hunt/",
+   "title": "Yet another witch-hunt",
+   "date": "2026-01-22",
+   "lead": "Corbyn’s The Many list is stuffed full of careerists, acolytes and the slightly deranged. Meanwhile, using all the Labour Party techniques, left candidates are being barred from standing. A bad omen, warns Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/approaches-to-the-general-strike/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/approaches-to-the-general-strike/",
+   "title": "Approaches to the General Strike",
+   "date": "2026-01-22",
+   "lead": "Class was pitted against class. The question of state power was posed. Anyone serious about achieving socialism in Britain must painstakingly and critically study the May 3-12 1926 General Strike. Marking the centenary, Jack Conrad begins a series of articles",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "economism": "Economism",
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/march-to-the-right/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/march-to-the-right/",
+   "title": "March to the right",
+   "date": "2026-01-22",
+   "lead": "Robert Jenrick’s defection, Reform UK’s consistent lead in opinion polls and talk of Nigel Farage being the next prime minister - all pose urgent challenges for the left. Going ever broader, tailing celebrities, joining a Stop Reform coalition will not do, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/confused-and-confusing/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/confused-and-confusing/",
+   "title": "Confused and confusing",
+   "date": "2026-01-22",
+   "lead": "‘Bring back Keynes’ is the motto, but with some extra emphasis on ‘state capacity’. But, whether it be the Washington Consensus or the London Consensus, bourgeois economists remain at a loss, says Michael Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "keynesianism": "Keynesianism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/at-home-and-abroad/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/at-home-and-abroad/",
+   "title": "At home and abroad",
+   "date": "2026-01-22",
+   "lead": "Our first members’ aggregate of the year discussed both developments in Your Party and the mass movement in Iran. We are living in challenging times and the left is programmatically ill-equipped. Mike Monitor reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Monitor"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/a-fog-of-misinformation/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/a-fog-of-misinformation/",
+   "title": "A fog of misinformation",
+   "date": "2026-01-22",
+   "lead": "Shutting down the internet has been hugely costly for ordinary people and allowed lies to flourish as never before. Yassamine Mather exposes the false narratives and finds hope in the largely ignored working class",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/online-communist-forum-sunday-january-25-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/online-communist-forum-sunday-january-25-5pm/",
+   "title": "Online Communist Forum, Sunday January 25 5pm",
+   "date": "2026-01-22",
+   "lead": "Greenland and Nato’s crisis: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1569/ten-days-to-go/": {
+   "url": "https://weeklyworker.co.uk/worker/1569/ten-days-to-go/",
+   "title": "Ten days to go!",
+   "date": "2026-01-22",
+   "lead": "As I write, there are exactly 10 days left to reach our monthly £2,750 fighting fund target. But, thanks to some excellent donations in what was a pretty good week, we are less than one grand away from getting there!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
