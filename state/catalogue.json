@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796696182,
+   "checked": 1796816373,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796755502,
+   "checked": 1796816373,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -2314,6 +2314,104 @@
     },
     "https://weeklyworker.co.uk/worker/1567/success/": {
      "signature": "a4a4072f3d83320e80e2843f",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1566/": {
+   "checked": 1796816373,
+   "details_checked": 1796816373,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1566/notes-on-the-war/": {
+     "signature": "cd318975d4692c101ef5f6c8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/letters/": {
+     "signature": "6bafa3a301002ce69bd3fca8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/heroes-amidst-the-horror/": {
+     "signature": "5e3210461808985644a4d2e6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/release-the-hunger-strikers/": {
+     "signature": "484be071de9ebe03d3dd413b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/opposing-genocide-is-no-crime/": {
+     "signature": "d70aeb09b4c34fc84bfe22cf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/bbc-must-join-boycott/": {
+     "signature": "cb2b15b98d8a986125cdc5aa",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/against-action-programmes/": {
+     "signature": "e899cb50c17e3c585c7d7a08",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/too-little-too-late/": {
+     "signature": "816cc7c08262b0017a59bb0e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/online-communist-forum-sunday-january-4-5pm/": {
+     "signature": "a42beef2f2dc9d6b1a10ec32",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1566/next-issue-january-8/": {
+     "signature": "eb561c3f2182d4e1245758f1",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1565/": {
+   "checked": 1796816373,
+   "details_checked": 1796816373,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1565/rough-guide-to-personalities-and-platforms/": {
+     "signature": "00a9545dad8557cdfb1f8154",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/letters/": {
+     "signature": "62d247d2551393ff64a0fd03",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/return-of-gutter-racism/": {
+     "signature": "2b8630c2fae2496c9905a02c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/tectonic-shifts-on-right/": {
+     "signature": "f001a6b19a0be729475e1edc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/the-meaning-of-christmas/": {
+     "signature": "c184886eb34c338740d6e50a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/zohran-set-to-scab/": {
+     "signature": "999bf19e9497f793ad4650c7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/silicon-mountain/": {
+     "signature": "a89aece9875caf5d9a5f0708",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/casting-aside-the-veil/": {
+     "signature": "5b38d7b167d53ec67e552f0c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/online-communist-forum-sunday-december-14-5pm/": {
+     "signature": "02395ab53df6a1546c9e6d33",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1565/step-on-the-gas/": {
+     "signature": "bbea32ae299102c6b3aec5b5",
      "validators": {}
     }
    },
@@ -10157,6 +10255,336 @@
    "title": "Success!",
    "date": "2026-01-08",
    "lead": "N o doubt some readers will have noticed a slight lack of confidence on my part when I reported on the state of play regarding the Weekly Worker fighting fund for December in our last issue three weeks ago. I noted that we still needed to raise another £1,200 in the last two…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2025-12-18",
+   "lead": "While Ukraine is on the backfoot diplomatically and militarily, the lines of trenches and strongpoints remain essentially static. Perfect conditions for fraternisation and an unofficial Christmas ceasefire, argues Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/letters/",
+   "title": "Letters",
+   "date": "2025-12-18",
+   "lead": "Irish prisoners; YP OMOV; SUP meets; YP nationalism; YP drift; Comrade Delta; Rival strikes; Salisbury con",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins",
+    "Dovah",
+    "Tina Becker",
+    "Tam Dean Burn",
+    "Paul Cooper",
+    "Paul O’Keeffe",
+    "Toby Abse",
+    "Andrew Northall"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/heroes-amidst-the-horror/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/heroes-amidst-the-horror/",
+   "title": "Heroes amidst the horror",
+   "date": "2025-12-18",
+   "lead": "Shock and trauma in the Jewish community is real and will be lasting. However, Zionists are cynically attempting to use the Bondi massacre to discredit the mass pro-Palestine movement. Marcus Strom reports from Sydney",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/release-the-hunger-strikers/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/release-the-hunger-strikers/",
+   "title": "Release the hunger strikers",
+   "date": "2025-12-18",
+   "lead": "Palestine Action has been proscribed as a terrorist organisation. Now it is illegal to even chant ‘From the river to the sea’ or call for a ‘global intifada’. Government ministers, says Yassamine Mather, are determined to criminalise the entire solidarity movement",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/opposing-genocide-is-no-crime/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/opposing-genocide-is-no-crime/",
+   "title": "Opposing genocide is no crime",
+   "date": "2025-12-18",
+   "lead": "Britain supports Israeli genocide in Gaza in deeds, if not in words. Disagreeing with that complicity risks arrest under counter-terrorism laws and a draconian prison sentence, writes Tony Greenstein",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/bbc-must-join-boycott/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/bbc-must-join-boycott/",
+   "title": "BBC must join boycott",
+   "date": "2025-12-18",
+   "lead": "Already five counties are refusing to participate. But despite continued Israeli crimes, not Britain. Anne McShane calls for a redoubling of efforts to force a change",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/against-action-programmes/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/against-action-programmes/",
+   "title": "Against action programmes",
+   "date": "2025-12-18",
+   "lead": "We need to build a mass party and we need to fight for democracy in the state and in the workers’ movement too. Mike Macnair rejects the standard ‘left Trotskyist’ arguments",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/too-little-too-late/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/too-little-too-late/",
+   "title": "Too little, too late",
+   "date": "2025-12-18",
+   "lead": "Four central committee members closely associated with the ‘Comrade Delta’ scandal have been removed. Just them? Why now? asks Paul Demarty, and will it finally put this self-inflicted disaster to rest?",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/online-communist-forum-sunday-january-4-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/online-communist-forum-sunday-january-4-5pm/",
+   "title": "Online Communist Forum, Sunday January 4 5pm",
+   "date": "2025-12-18",
+   "lead": "The 1914 Christmas truce and Ukraine: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1566/next-issue-january-8/": {
+   "url": "https://weeklyworker.co.uk/worker/1566/next-issue-january-8/",
+   "title": "Next issue: January 8",
+   "date": "2025-12-18",
+   "lead": "You are reading the last Weekly Worker edition of 2025 - there will, of course, be no issue on either Thursday December 25 or Thursday January 1!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/rough-guide-to-personalities-and-platforms/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/rough-guide-to-personalities-and-platforms/",
+   "title": "Rough guide to personalities and platforms",
+   "date": "2025-12-11",
+   "lead": "Your Party launch conference might not have been allowed to discuss amendments that sought to enshrine the right of members to form platforms and factions - but there are plenty of them already operating and most of them openly. Carla Roberts takes a look",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/letters/",
+   "title": "Letters",
+   "date": "2025-12-11",
+   "lead": "Open letter; OMOV good points; Organise in YP; Sultana hope; No friend; Agreement; Cranks together; Targeting migrants",
+   "lead_source": "editorial",
+   "authors": [
+    "Jackie Walker, Tony Greenstein",
+    "Patrick Ramsey",
+    "Harry O’Donoghue",
+    "Southpawpunch",
+    "Carl Collins",
+    "Ted Reese",
+    "Joachim Ohl",
+    "Thomas Klikauer"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/return-of-gutter-racism/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/return-of-gutter-racism/",
+   "title": "Return of gutter racism",
+   "date": "2025-12-11",
+   "lead": "Nigel Farage will no doubt survive accusations of boyhood racism. This highlights the drift of politics to the right, argues Paul Demarty - and the total failure of liberal anti-racism",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/tectonic-shifts-on-right/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/tectonic-shifts-on-right/",
+   "title": "Tectonic shifts on right",
+   "date": "2025-12-11",
+   "lead": "Though denied, it seems quite possible that Nigel Farage will strike some sort of deal with the Tories, either before or after the next election. Some even talk of a merger, reports Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/the-meaning-of-christmas/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/the-meaning-of-christmas/",
+   "title": "The meaning of Christmas",
+   "date": "2025-12-11",
+   "lead": "A money-making opportunity for sure, but there is politics too. The far right in particular have taken up Christianity with a vengeance. Then there is Jesus, the real, historical Jesus, the revolutionary Palestinian executed by the Roman occupiers. Jack Conrad investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/zohran-set-to-scab/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/zohran-set-to-scab/",
+   "title": "Zohran set to scab",
+   "date": "2025-12-11",
+   "lead": "He does not want to upset the Democratic Party establishment or anger the ruling class. Parker McQueeney reports on the manoeuvrings of New York City’s mayor-elect",
+   "lead_source": "editorial",
+   "authors": [
+    "Parker McQueeney"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "us-left": "US left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/silicon-mountain/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/silicon-mountain/",
+   "title": "Silicon mountain",
+   "date": "2025-12-11",
+   "lead": "Mainstream economists remain divided on whether AI will deliver in the same way that railways did in the 19th century, or the internet did in the late 20th century, but one thing is certain, writes Michael Roberts: the bubble will burst",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/casting-aside-the-veil/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/casting-aside-the-veil/",
+   "title": "Casting aside the veil",
+   "date": "2025-12-11",
+   "lead": "Women are openly flouting laws imposing the hijab. The regime is split on how to respond. Yassamine Mather argues that the fight for women’s liberation must be linked to anti-imperialism and the working class struggle",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "womens-liberation": "Women's liberation"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/online-communist-forum-sunday-december-14-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/online-communist-forum-sunday-december-14-5pm/",
+   "title": "Online Communist Forum. Sunday December 14 5pm",
+   "date": "2025-12-11",
+   "lead": "A week in politics: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1565/step-on-the-gas/": {
+   "url": "https://weeklyworker.co.uk/worker/1565/step-on-the-gas/",
+   "title": "Step on the gas",
+   "date": "2025-12-11",
+   "lead": "As I reported last week, this month we really need not only to achieve our fighting fund target of £2,750, but also to make up a good part of the November £545 deficit.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
