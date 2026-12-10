@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796816373,
+   "checked": 1796943771,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -2502,6 +2502,161 @@
     },
     "https://weeklyworker.co.uk/worker/1563/you-can-do-it/": {
      "signature": "ae9bda8423d82913f45df5bc",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1613/": {
+   "checked": 1796943771,
+   "details_checked": 1796943771,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1613/our-vital-role/": {
+     "signature": "397a5c88d66c66f387b7835a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/online-communist-forum-sunday-december-13-5pm/": {
+     "signature": "ea59b4b49401793f9dcb886e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/cure-the-virus-of-capitalism/": {
+     "signature": "26ea5a67b90c661a461bef55",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/information-needs-to-be-free/": {
+     "signature": "4b8ce6e7878fa35f8fdf8864",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/surviving-all-setbacks-and-defeats/": {
+     "signature": "d60f7c9ca92423859b3fa554",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/the-poverty-of-development/": {
+     "signature": "90d5af00a542473950451811",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/neither-war-nor-peace/": {
+     "signature": "7f4463fc120aeb7cd8553a69",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/greener-shade-of-capital/": {
+     "signature": "f3dde9350ee81139ae9f7f91",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/literatures-plague-of-slop/": {
+     "signature": "fdee23277f33f3fd6cb11a7d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/vox-were-the-big-winners/": {
+     "signature": "fccd4b7baeb74a2575d8a680",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/letters/": {
+     "signature": "1a172faadb48fa10f7f3707e",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1562/": {
+   "checked": 1796943771,
+   "details_checked": 1796943771,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1562/twilight-of-the-beeb/": {
+     "signature": "a2b8f96590f43359c0d984f4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/letters/": {
+     "signature": "40686e94e544d4c3580bcdcd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/politics-of-right-moving-centre/": {
+     "signature": "f495684044098cff7e23878b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/all-out-for-liverpool/": {
+     "signature": "47d900b5f789416ac173303e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/splitting-over-unity/": {
+     "signature": "1668b08c103e20989af34876",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/darkness-and-its-reflections/": {
+     "signature": "8029d54284bce35af1549f28",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/capitals-structural-rot/": {
+     "signature": "7e3121a0eeb4129b0605dbac",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/twenty-years-of-uncertainty/": {
+     "signature": "e6acff642fab07607061a6f9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/online-communist-forum-sunday-november-23-5pm/": {
+     "signature": "13fc5c30df372ef4c349c9f5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1562/we-need-your-help/": {
+     "signature": "4ac717a8bfbfa4a2d6f46fdc",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1561/": {
+   "checked": 1796943771,
+   "details_checked": 1796943771,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1561/the-party-and-the-hangover/": {
+     "signature": "954da0e433fa0f20deaab2ad",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/letters/": {
+     "signature": "26cf147b361fbccfb0c17a4f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/hypocrisy-and-hot-air/": {
+     "signature": "7490d4fe20fb8cccf54a4596",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/heads-roll-at-bbc/": {
+     "signature": "9622a64d2adbf55e2b24d992",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/thesis-and-synthesis/": {
+     "signature": "227f35bac4bd91fc55afb73e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/communism-and-trans-liberation/": {
+     "signature": "0fbdc70af31d690aa581b06c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/avoid-the-quota-trap/": {
+     "signature": "be4c43e02babe4cf428df4e9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/our-joint-key-amendments/": {
+     "signature": "6856604c86dd4f9f34915d2c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/2400-years-jail-threat/": {
+     "signature": "d6e7627ab517ed8a8bd1dc16",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/online-communist-forum-sunday-november-16-5pm/": {
+     "signature": "e991ba6f53a497abaf9d77c3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1561/genuine-debate/": {
+     "signature": "7a3a5a7d3a68061050ce4384",
      "validators": {}
     }
    },
@@ -10987,47 +11142,566 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1613/our-vital-role/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/our-vital-role/",
+   "title": "Our vital role",
+   "date": "2026-12-10",
+   "lead": "With, as I write, nine days of the month gone, the total raised by contributions to the Weekly Worker fighting fund for December now stands at £767. The monthly target is, of course, £2,750, so we need to receive just under another £2,000 in the remaining 22 days.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/online-communist-forum-sunday-december-13-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/online-communist-forum-sunday-december-13-5pm/",
+   "title": "Online Communist Forum, Sunday December 13 5pm",
+   "date": "2026-12-10",
+   "lead": "Gadi Eisenkot: will he make a difference?",
+   "lead_source": "excerpt",
+   "authors": [
+    "Moshe Machover",
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/cure-the-virus-of-capitalism/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/cure-the-virus-of-capitalism/",
+   "title": "Cure the virus of capitalism",
+   "date": "2026-12-10",
+   "lead": "With flu cases soaring, James Linney looks at a health system starved of resources and staggering from crisis to crisis. And then there is online misinformation about vaccines, and companies bombarding people with alternative ‘health’ products",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/information-needs-to-be-free/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/information-needs-to-be-free/",
+   "title": "Information needs to be free",
+   "date": "2026-12-10",
+   "lead": "Automation and the technological integration of society is increasingly at odds with the fragmented, competitive economic system in which it develops, argues Ted Reese. There is only one actual answer, it is communism",
+   "lead_source": "editorial",
+   "authors": [
+    "Ted Reese"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/surviving-all-setbacks-and-defeats/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/surviving-all-setbacks-and-defeats/",
+   "title": "Surviving all setbacks and defeats",
+   "date": "2026-12-10",
+   "lead": "We can still succeed, says Steve Freeman, chair of Lambeth YP. It might take 10 or 20 years, but by taking up Tony Benn’s Commonwealth bill as our point of departure for a republican version of Labourism, then we can develop a new programme which can confidently meet the great challenges of our age",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/the-poverty-of-development/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/the-poverty-of-development/",
+   "title": "The poverty of development",
+   "date": "2026-12-10",
+   "lead": "Michael Roberts examines the latest statistics highlighting the huge discrepancy that continues to exist between the poorest and richest countries. Interestingly, the standout exception is China, which has defied expectations",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/neither-war-nor-peace/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/neither-war-nor-peace/",
+   "title": "Neither war nor peace",
+   "date": "2026-12-10",
+   "lead": "An impromptu national holiday to save on natural gas testifies to the depth of economic problems. But that does not mean imminent collapse, says Yassamine Mather. The regime is reorganising and tightening its grip",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/greener-shade-of-capital/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/greener-shade-of-capital/",
+   "title": "Greener shade of capital",
+   "date": "2026-12-10",
+   "lead": "Zack Polanski is trying to play clever over Nato and Zionism. Verdant is trying to bounce him to the right. Carla Roberts is reminded of the realo-fundi split in the German Greens of the 1980s",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/literatures-plague-of-slop/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/literatures-plague-of-slop/",
+   "title": "Literature’s plague of slop",
+   "date": "2026-12-10",
+   "lead": "‘Prestigious’ literary prizes keep getting handed to AI-generated stories, while fierce arguments rage over the use of AI detection. Paul Demarty investigates the sorry mess",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/vox-were-the-big-winners/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/vox-were-the-big-winners/",
+   "title": "Vox were the big winners",
+   "date": "2026-12-10",
+   "lead": "Not only did PSOE’s ‘combat social democracy’ suffer defeat, so did the streets-and-strikes left. Clearly Feijóo’s new government is part of a general shift to the far right, as seen in America, Italy and now Germany. Paul Davies looks at the oncoming threats, challenges and likely confrontations",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Davies"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "fascism": "Fascism",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1613/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1613/letters/",
+   "title": "Letters",
+   "date": "2026-12-10",
+   "lead": "Hungary by rote; Grievance politics; Animal network; Price increase",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Tony Greenstein",
+    "Steve Andrew, Claire Miller",
+    "Peter Manson"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/twilight-of-the-beeb/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/twilight-of-the-beeb/",
+   "title": "Twilight of the Beeb",
+   "date": "2025-11-20",
+   "lead": "The current crisis of the BBC is the outcome of long-term transformation of the wider British establishment, and its total subordination to the USA, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/letters/",
+   "title": "Letters",
+   "date": "2025-11-20",
+   "lead": "Paucity of inches?; Zarah for leader; Nat separatist; Green time; Trans liberation; Pile of drivel; Ignorant distortion",
+   "lead_source": "editorial",
+   "authors": [
+    "Finn",
+    "Vincent David",
+    "Bob Goupillot",
+    "John Smithee",
+    "Brunhilda Olding",
+    "Andrew Northall",
+    "Gerry Downing"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/politics-of-right-moving-centre/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/politics-of-right-moving-centre/",
+   "title": "Politics of right-moving centre",
+   "date": "2025-11-20",
+   "lead": "Rogier Specht of the Communistisch Platform assesses the recent general election and the first attempts to form a new coalition government. Unfortunately what passes for the ‘left’ is pro-Nato and pro-war. Principled Marxists have a duty to get their act together",
+   "lead_source": "editorial",
+   "authors": [
+    "Rogier Specht"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "european-left": "European left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/all-out-for-liverpool/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/all-out-for-liverpool/",
+   "title": "All out for Liverpool!",
+   "date": "2025-11-20",
+   "lead": "With fractures and splits at the top, conference, as the party’s sovereign body, ought to seize control and elect an emergency leadership. There is every reason to believe that such a bold initiative will be heartily welcomed by branches and members, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/splitting-over-unity/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/splitting-over-unity/",
+   "title": "Splitting over unity",
+   "date": "2025-11-20",
+   "lead": "Despite its own Labourite name, Steve Freeman, of the Republican Labour Education Forum, says there can be no unity with those whom he calls social monarchists … or even those who are committed to Socialist Unity as a label of convenience",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/darkness-and-its-reflections/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/darkness-and-its-reflections/",
+   "title": "Darkness and its reflections",
+   "date": "2025-11-20",
+   "lead": "Jim Moody picks out four of the best films screened at the LFF which are now on release in the UK",
+   "lead_source": "editorial",
+   "authors": [
+    "Jim Moody"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/capitals-structural-rot/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/capitals-structural-rot/",
+   "title": "Capital’s structural rot",
+   "date": "2025-11-20",
+   "lead": "As stock markets reach new highs in a speculative orgy, perhaps the signs are that a massive crash, outdoing 1929, is already underway. The stats for the jobs market, private and government borrowing and housing certainly show that America, the world’s largest economy, is entering recessionary territory. World socialism becomes ever more necessary, writes Ted Reese",
+   "lead_source": "editorial",
+   "authors": [
+    "Ted Reese"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nature-of-crisis": "Nature of crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/twenty-years-of-uncertainty/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/twenty-years-of-uncertainty/",
+   "title": "Twenty years of uncertainty",
+   "date": "2025-11-20",
+   "lead": "Mahmood wants to pull the rug from under Reform UK by adopting its migration agenda, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/online-communist-forum-sunday-november-23-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/online-communist-forum-sunday-november-23-5pm/",
+   "title": "Online Communist Forum, Sunday November 23 5pm",
+   "date": "2025-11-20",
+   "lead": "Liverpool: plans and prospects. Political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1562/we-need-your-help/": {
+   "url": "https://weeklyworker.co.uk/worker/1562/we-need-your-help/",
+   "title": "We need your help",
+   "date": "2025-11-20",
+   "lead": "Despite a number of very useful donations received over the last week, I have to say that, as thing stand at the moment, we are way behind the going rate, if the Weekly Worker is to get anywhere near our £2,750 fighting fund target in November.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/the-party-and-the-hangover/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/the-party-and-the-hangover/",
+   "title": "The party and the hangover",
+   "date": "2025-11-13",
+   "lead": "Zohran Mamdani’s victory in New York’s mayoral election is well-deserved and rightly celebrated. But the American left must insist on accountability, writes Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/letters/",
+   "title": "Letters",
+   "date": "2025-11-13",
+   "lead": "YP Plymouth; Trust the media",
+   "lead_source": "editorial",
+   "authors": [
+    "Rafał B",
+    "Thomas Klikauer"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/hypocrisy-and-hot-air/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/hypocrisy-and-hot-air/",
+   "title": "Hypocrisy and hot air",
+   "date": "2025-11-13",
+   "lead": "No wonder there is anger and frustration. With no official US presence at Cop30, it is inevitable that the 1.5°C target set in Paris will not be met, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/heads-roll-at-bbc/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/heads-roll-at-bbc/",
+   "title": "Heads roll at BBC",
+   "date": "2025-11-13",
+   "lead": "We should not join the rightwing attacks - that almost goes without saying. But the idea that the BBC objectively reports anything is a myth. We need our own, working class, media, says Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/thesis-and-synthesis/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/thesis-and-synthesis/",
+   "title": "Thesis and synthesis",
+   "date": "2025-11-13",
+   "lead": "After a lengthy period of consideration, the November 9 CPGB membership aggregate debated and adopted theses on trans liberation. The other subject for discussion was the forthcoming Your Party founding conference in Liverpool and the danger of a witch-hunt against the organised left. Ian Spencer reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "gender-sexuality": "Gender & sexuality"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/communism-and-trans-liberation/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/communism-and-trans-liberation/",
+   "title": "Communism and trans liberation",
+   "date": "2025-11-13",
+   "lead": "Intersectionalism has been firmly rejected, as has tailing feminism, of both the liberal and conservative varieties. Instead we have a clear working class position. Mike Macnair explains the reasoning. Below, the agreed theses",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "gender-sexuality": "Gender & sexuality"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/avoid-the-quota-trap/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/avoid-the-quota-trap/",
+   "title": "Avoid the quota trap",
+   "date": "2025-11-13",
+   "lead": "Conference will be a pseudo-democratic stitch-up. A rally with star speakers, lots of clapping and the occasional Zoom vote. Carla Roberts reports on those who, no matter what their differences, want to do things differently",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/our-joint-key-amendments/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/our-joint-key-amendments/",
+   "title": "Our joint key amendments",
+   "date": "2025-11-13",
+   "lead": "This is the current version of the Sheffield Demands that were first developed by the steering committee of the Sheffield branch of Your Party. They have since been adopted and developed by a number of organisations and branches",
+   "lead_source": "excerpt",
+   "authors": [
+    "Your Party (Sheffield Branch)"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/2400-years-jail-threat/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/2400-years-jail-threat/",
+   "title": "2,400 years jail threat",
+   "date": "2025-11-13",
+   "lead": "Erdoğan’s governing coalition is deeply split and many predict defeat or a new coalition. Meanwhile, Ekrem İmamoğlu, his closest rival, faces a lifetime in prison. Esen Uslu looks at the shifting political alignments",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/online-communist-forum-sunday-november-16-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/online-communist-forum-sunday-november-16-5pm/",
+   "title": "Online Communist Forum, Sunday November 16 5pm",
+   "date": "2025-11-13",
+   "lead": "Sir Keir in danger? Political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1561/genuine-debate/": {
+   "url": "https://weeklyworker.co.uk/worker/1561/genuine-debate/",
+   "title": "Genuine debate",
+   "date": "2025-11-13",
+   "lead": "As usual, week two in every month is nowhere near the best, when it comes to the Weekly Worker fighting fund. This time we received just £333 towards our £2,750 target for November, taking our running total up to £780. That, of course, means we still need to raise just short of…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
-  "https://weeklyworker.co.uk/worker/1612/online-communist-forum-sunday-december-6-5pm/": {
-   "title": "Online Communist Forum, Sunday December 6 5pm",
+  "https://weeklyworker.co.uk/worker/1613/our-vital-role/": {
+   "title": "Our vital role",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/ussr-a-marxist-post-mortem-internal-contradictions/": {
-   "title": "USSR - A Marxist post-mortem: Internal contradictions",
+  "https://weeklyworker.co.uk/worker/1613/online-communist-forum-sunday-december-13-5pm/": {
+   "title": "Online Communist Forum, Sunday December 13 5pm",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/food-for-thought/": {
-   "title": "Food for thought",
+  "https://weeklyworker.co.uk/worker/1613/cure-the-virus-of-capitalism/": {
+   "title": "Cure the virus of capitalism",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/squeeze-till-the-pips-squeak/": {
-   "title": "Squeeze till the Pips squeak",
+  "https://weeklyworker.co.uk/worker/1613/information-needs-to-be-free/": {
+   "title": "Information needs to be free",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/illusions-in-the-red-autumn/": {
-   "title": "Illusions in the Red Autumn",
+  "https://weeklyworker.co.uk/worker/1613/surviving-all-setbacks-and-defeats/": {
+   "title": "Surviving all setbacks and defeats",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/embrace-the-future-but-carefully/": {
-   "title": "Embrace the future, but carefully",
+  "https://weeklyworker.co.uk/worker/1613/the-poverty-of-development/": {
+   "title": "The poverty of development",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/down-the-slippery-slope/": {
-   "title": "Down the slippery slope",
+  "https://weeklyworker.co.uk/worker/1613/neither-war-nor-peace/": {
+   "title": "Neither war nor peace",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/one-year-on/": {
-   "title": "One year on",
+  "https://weeklyworker.co.uk/worker/1613/greener-shade-of-capital/": {
+   "title": "Greener shade of capital",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/alternative-for-britain/": {
-   "title": "Alternative for Britain?",
+  "https://weeklyworker.co.uk/worker/1613/literatures-plague-of-slop/": {
+   "title": "Literature’s plague of slop",
    "lead": ""
   },
-  "https://weeklyworker.co.uk/worker/1612/american-gangster-satire/": {
-   "title": "American gangster satire",
+  "https://weeklyworker.co.uk/worker/1613/vox-were-the-big-winners/": {
+   "title": "Vox were the big winners",
    "lead": ""
   }
  },
@@ -12761,6 +13435,7 @@
   }
  },
  "known": [
+  "https://weeklyworker.co.uk/worker/1613/",
   "https://weeklyworker.co.uk/worker/1612/",
   "https://weeklyworker.co.uk/worker/1611/",
   "https://weeklyworker.co.uk/worker/1610/",
