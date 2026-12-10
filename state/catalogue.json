@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1796755502,
+   "checked": 1796872741,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796816373,
+   "checked": 1796872741,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -2412,6 +2412,96 @@
     },
     "https://weeklyworker.co.uk/worker/1565/step-on-the-gas/": {
      "signature": "bbea32ae299102c6b3aec5b5",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1564/": {
+   "checked": 1796872741,
+   "details_checked": 1796872741,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1564/a-triumph-for-citizen-sultana/": {
+     "signature": "80dbd7a003ed9e86090693a6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1564/letters/": {
+     "signature": "e74a7c84f26104bdacdf946f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1564/a-party-divided/": {
+     "signature": "1113192be8aa48fe241acd12",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1564/two-rebel-speeches/": {
+     "signature": "f57b00b423fe8f3a16255879",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1564/socialism-or-barbarism/": {
+     "signature": "554e015ce2b2ee6f3337e4cb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1564/ideas-unity-action/": {
+     "signature": "7f578e38233567a15c94dc94",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1564/no-trust-in-judges/": {
+     "signature": "e6fe62c8991b5a679ab2930f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1564/online-communist-forum-sunday-december-7-5pm/": {
+     "signature": "c60e7b7b8609f21b0eaa0832",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1564/end-year-with-a-bang/": {
+     "signature": "ad37c63df9cc9ee20657a0b7",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1563/": {
+   "checked": 1796872741,
+   "details_checked": 1796872741,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1563/neither-king-nor-empress/": {
+     "signature": "14cd330b479e44608b2903b0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1563/letters/": {
+     "signature": "2aad7d3afdcc2853550b3030",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1563/assert-sovereignty-of-members/": {
+     "signature": "bbe5d90d7eeb2c28417d306e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1563/kissing-the-ring/": {
+     "signature": "ab444cff7f108a7f5d59e89a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1563/an-attack-on-us-all/": {
+     "signature": "74f6ba6ecadaf9d559c591d1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1563/wood-for-the-trees/": {
+     "signature": "c384f35830671e005db7fd4b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1563/what-a-cop-out/": {
+     "signature": "9d4200d4e13c8a377e19d3d1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1563/no-ocf-this-sunday-because-of-liverpool-yp-confere/": {
+     "signature": "98e119459cbe431813889ecc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1563/you-can-do-it/": {
+     "signature": "ae9bda8423d82913f45df5bc",
      "validators": {}
     }
    },
@@ -10585,6 +10675,308 @@
    "title": "Step on the gas",
    "date": "2025-12-11",
    "lead": "As I reported last week, this month we really need not only to achieve our fighting fund target of £2,750, but also to make up a good part of the November £545 deficit.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/a-triumph-for-citizen-sultana/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/a-triumph-for-citizen-sultana/",
+   "title": "A triumph for citizen Sultana",
+   "date": "2025-12-04",
+   "lead": "Corbyn’s clique began the witch-hunt on day one, got its organisational strategy and standing orders passed and remains firmly in control of the levers of power. However, the left is clearly winning the battle for hearts and minds. Jack Conrad gives the view from inside the ACC hall",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/letters/",
+   "title": "Letters",
+   "date": "2025-12-04",
+   "lead": "YP stitch-up; YP gains; For YP exclusions; Remember Fidel; Censorship fight; RIP Phil",
+   "lead_source": "editorial",
+   "authors": [
+    "Pat Taylor",
+    "Dovah",
+    "Andrew Northall",
+    "David Yaffe",
+    "Norman Thomas",
+    "Maciej Zurowski"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/a-party-divided/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/a-party-divided/",
+   "title": "A party divided",
+   "date": "2025-12-04",
+   "lead": "No wonder Jeremy Corbyn personally thanked Karie Murphy in his conference speech: she delivered a masterclass in manipulation, says Carla Roberts. But it was Zarah Sultana who reigned supreme - her defiance should inspire members to fight back in the branches too",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/two-rebel-speeches/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/two-rebel-speeches/",
+   "title": "Two rebel speeches",
+   "date": "2025-12-04",
+   "lead": "M y name’s Claire, I’m from Dartford Your Party. I’m also a member of Socialist Alternative.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Claire Laker-Mansfield",
+    "Tam Dean Burn"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/socialism-or-barbarism/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/socialism-or-barbarism/",
+   "title": "Socialism or barbarism",
+   "date": "2025-12-04",
+   "lead": "She called herself anti-Zionist, condemned the witch-hunt, demanded the abolition of the monarchy, denounced the evils of capitalism and set conference alight. This is the Zarah Sultana speech in full",
+   "lead_source": "editorial",
+   "authors": [
+    "Zarah Sultana"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/ideas-unity-action/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/ideas-unity-action/",
+   "title": "Ideas, unity, action",
+   "date": "2025-12-04",
+   "lead": "Yassamine Mather reports on the fringe meetings organised by the Socialist Unity Platform. The aim was not to paper over differences but to present them, explore them and debate them. Needless to say, this was not just a top table event. Each session involved plenty of contributions from the floor",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/no-trust-in-judges/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/no-trust-in-judges/",
+   "title": "No trust in judges",
+   "date": "2025-12-04",
+   "lead": "Government attacks on trial by jury must be resisted by all democrats and socialists. We should not only fight to extend trial by jury: we should also demand the election of judges, says Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/online-communist-forum-sunday-december-7-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/online-communist-forum-sunday-december-7-5pm/",
+   "title": "Online Communist Forum, Sunday December 7 5pm",
+   "date": "2025-12-04",
+   "lead": "Report from YP Liverpool founding conference ... with plenty of time for discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1564/end-year-with-a-bang/": {
+   "url": "https://weeklyworker.co.uk/worker/1564/end-year-with-a-bang/",
+   "title": "End year with a bang!",
+   "date": "2025-12-04",
+   "lead": "W hat a contrast between the last four days of November and the first three of December! Let’s start with November, when we still needed an awesome £755 to reach our monthly £2,750 fighting fund target after last week’s issue.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/neither-king-nor-empress/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/neither-king-nor-empress/",
+   "title": "Neither king nor empress",
+   "date": "2025-11-27",
+   "lead": "Do not take sides in a power struggle between MPs. Stop the organised left being banned and proscribed. Vote for an emergency, a temporary collective leadership. Fight for a party republic. Jack Conrad outlines the communist case",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/letters/",
+   "title": "Letters",
+   "date": "2025-11-27",
+   "lead": "Trans theses; Myopic YP vision; Sortition YP costs; London YP; Durham YP; Glasgow YP; My headline; My appellation; Superb article; Jim’ll sneer at it; Veganuary",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair",
+    "Vincent David",
+    "Dovah",
+    "Alex Green",
+    "Ian Spencer",
+    "Tam Dean Burn",
+    "Steve Freeman",
+    "Bob Goupillot",
+    "Daniel Lazare",
+    "Jim",
+    "Tom Taylor"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/assert-sovereignty-of-members/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/assert-sovereignty-of-members/",
+   "title": "Assert sovereignty of members",
+   "date": "2025-11-27",
+   "lead": "Instead of a Bonapartist regime, witch-hunts and cynical manipulation, Carla Roberts calls for a collective leadership elected by democratically chosen delegates. But everything relies of the left giving a lead and voting for an emergency resolution and a temporary national committee",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/kissing-the-ring/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/kissing-the-ring/",
+   "title": "Kissing the ring",
+   "date": "2025-11-27",
+   "lead": "Zohran Mamdani’s amiable presser with Donald Trump caught many by surprise. But the left must end its dependence on such unaccountable career politicians, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "us-left": "US left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/an-attack-on-us-all/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/an-attack-on-us-all/",
+   "title": "An attack on us all",
+   "date": "2025-11-27",
+   "lead": "Marco Rubio and the US state department have designated four European anti-fascist groups as terrorist. The designation came into effect on November 20. Toby Abse sees the thin end of a wedge targeting the whole of the left",
+   "lead_source": "editorial",
+   "authors": [
+    "Toby Abse"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/wood-for-the-trees/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/wood-for-the-trees/",
+   "title": "Wood for the trees",
+   "date": "2025-11-27",
+   "lead": "Fantasies about a Jewish empire have nothing to do with anti-Zionism, argues Tony Greenstein. In fact they can only help Zionism by echoing anti-Semitic Jewish conspiracy theories",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/what-a-cop-out/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/what-a-cop-out/",
+   "title": "What a cop-out",
+   "date": "2025-11-27",
+   "lead": "You could not make it up, says Eddie Ford. Cop30 did not even mention coming off fossil fuels in its final text. Nor, despite being held in Belém, the gateway to the Amazon, was there a commitment to halting deforestation",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/no-ocf-this-sunday-because-of-liverpool-yp-confere/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/no-ocf-this-sunday-because-of-liverpool-yp-confere/",
+   "title": "No OCF this Sunday because of Liverpool YP conference",
+   "date": "2025-11-27",
+   "lead": "Next Sunday, December 7: report from the Communist Platform delegation followed by discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1563/you-can-do-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1563/you-can-do-it/",
+   "title": "You can do it!",
+   "date": "2025-11-27",
+   "lead": "A s expected, the Weekly Worker fighting fund running total for November shot up this week - that’s because of the regular donations that come our way this time of the month.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
