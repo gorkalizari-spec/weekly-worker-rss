@@ -1357,11 +1357,43 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1796872741,
+   "checked": 1797002496,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
    "items": {
+    "https://weeklyworker.co.uk/worker/1612/american-gangster-satire/": {
+     "signature": "735bbf2a35e9898b3edf39cc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/letters/": {
+     "signature": "9cdeca600ad51f6041a20193",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/alternative-for-britain/": {
+     "signature": "0300f7c2f32b3a4e4de8ffe7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/one-year-on/": {
+     "signature": "cae8d09dce28b17edfc6406b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/down-the-slippery-slope/": {
+     "signature": "0dddbdb702aa76233885a0da",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/embrace-the-future-but-carefully/": {
+     "signature": "4a31cb967a63f64d98c4a37c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/illusions-in-the-red-autumn/": {
+     "signature": "a1ff41b667418b1b3ec8add2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1612/squeeze-till-the-pips-squeak/": {
+     "signature": "818847fd7301fa54dc9675fb",
+     "validators": {}
+    },
     "https://weeklyworker.co.uk/worker/1612/online-communist-forum-sunday-december-6-5pm/": {
      "signature": "da030df21f1756415c50331b",
      "validators": {}
@@ -1372,38 +1404,6 @@
     },
     "https://weeklyworker.co.uk/worker/1612/food-for-thought/": {
      "signature": "3c64fb9eee66f973ca488a0e",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1612/squeeze-till-the-pips-squeak/": {
-     "signature": "818847fd7301fa54dc9675fb",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1612/illusions-in-the-red-autumn/": {
-     "signature": "a1ff41b667418b1b3ec8add2",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1612/embrace-the-future-but-carefully/": {
-     "signature": "4a31cb967a63f64d98c4a37c",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1612/down-the-slippery-slope/": {
-     "signature": "0dddbdb702aa76233885a0da",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1612/one-year-on/": {
-     "signature": "cae8d09dce28b17edfc6406b",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1612/alternative-for-britain/": {
-     "signature": "0300f7c2f32b3a4e4de8ffe7",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1612/american-gangster-satire/": {
-     "signature": "735bbf2a35e9898b3edf39cc",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1612/letters/": {
-     "signature": "9cdeca600ad51f6041a20193",
      "validators": {}
     }
    },
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1796943771,
+   "checked": 1797002496,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -2657,6 +2657,96 @@
     },
     "https://weeklyworker.co.uk/worker/1561/genuine-debate/": {
      "signature": "7a3a5a7d3a68061050ce4384",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1560/": {
+   "checked": 1797002496,
+   "details_checked": 1797002496,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1560/was-always-time-to-talk-about-a-republic/": {
+     "signature": "379bf4489be6ba2b3bcd6dc1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1560/letters/": {
+     "signature": "7ebef690c0378e1cad907d9e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1560/duelling-editorials/": {
+     "signature": "388fba31055b9c4a8efcad0f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1560/call-for-a-political-statement-boycott/": {
+     "signature": "b635e167ca3a51a45bcc13a9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1560/doing-things-differently/": {
+     "signature": "dafebfefb74d2cd6e6a6f771",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1560/misleadership-control-freakery/": {
+     "signature": "cbdd3e4a14a93a2cfe859f5e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1560/unity-for-what/": {
+     "signature": "dd1544d5bbe9b117323a1ba4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1560/online-communist-forum-sunday-november-9-5pm/": {
+     "signature": "e0a51b1ea9cb2517fc57d918",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1560/thanks-one-and-all/": {
+     "signature": "dd0473756d72676fa3be2b28",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1559/": {
+   "checked": 1797002496,
+   "details_checked": 1797002496,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1559/not-just-one-rotten-apple/": {
+     "signature": "f26d4876a92a735fcbced198",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1559/letters/": {
+     "signature": "7ca18c8b01aabf4d6012ab54",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1559/where-next-for-global-capital/": {
+     "signature": "1070f8bf356ab85f73b1190c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1559/notes-on-america/": {
+     "signature": "400fff7d33fe5f00176a2371",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1559/false-party-concepts/": {
+     "signature": "9c02e41b19e9e68922e6c8e4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1559/dialectic-of-transition/": {
+     "signature": "14c6b66ef9c56a8f088b4394",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1559/geopolitical-balancing-act/": {
+     "signature": "e5c96ee0a9f7aa258abf9732",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1559/online-communist-forum-sunday-november-2-5pm/": {
+     "signature": "f07c393829ff0fca0d307091",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1559/you-can-do-it/": {
+     "signature": "835dcbec88c196b560608898",
      "validators": {}
     }
    },
@@ -11651,6 +11741,307 @@
    "title": "Genuine debate",
    "date": "2025-11-13",
    "lead": "As usual, week two in every month is nowhere near the best, when it comes to the Weekly Worker fighting fund. This time we received just £333 towards our £2,750 target for November, taking our running total up to £780. That, of course, means we still need to raise just short of…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/was-always-time-to-talk-about-a-republic/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/was-always-time-to-talk-about-a-republic/",
+   "title": "Was always time to talk about a republic",
+   "date": "2025-11-06",
+   "lead": "Scandal alone is not enough to do away with the House of Windsor. We need determined political activity to put an end to the monarchy and establish the democratic republic, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/letters/",
+   "title": "Letters",
+   "date": "2025-11-06",
+   "lead": "Rights for all; YP dog’s breakfast; Defend YP’s Sultana; YP democracy; YP Manchester; YP South London; Learning Play; More ‘terrorists’?",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Alan Storey",
+    "Vincent David",
+    "Dovah",
+    "CJ",
+    "Roxanne Baker and Hans-Peter Breitman",
+    "Tam Dean Burn",
+    "Shut the System"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/duelling-editorials/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/duelling-editorials/",
+   "title": "Duelling editorials",
+   "date": "2025-11-06",
+   "lead": "After the February 1917 revolution overthrowing the tsar, the question facing every political party in the soviet system, as well as the mass soviet constituency as a whole, was straightforward: how can we best achieve our revolutionary goals? Lars T Lih hones in on the polemical battle between Mensheviks and Bolsheviks before the return of Irakli Tsereteli and Vladimir Lenin to Russia",
+   "lead_source": "editorial",
+   "authors": [
+    "Lars T Lih"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/call-for-a-political-statement-boycott/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/call-for-a-political-statement-boycott/",
+   "title": "Call for a Political Statement boycott",
+   "date": "2025-11-06",
+   "lead": "Citing Tony Benn and his 1992 Commonwealth Bill, Steve Freeman of the Republican Labour Education Forum calls for dividing the working class movement in Britain along national lines, and a common organisation with the petty bourgeois Irish nationalists of Sinn Féin",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/doing-things-differently/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/doing-things-differently/",
+   "title": "Doing things differently",
+   "date": "2025-11-06",
+   "lead": "South Yorkshire Your Party regional assembly was a model of transparency, open debate, participation, democracy and control from below. Tina Becker, a member of the Sheffield proto-branch steering group, reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Tina Becker"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/misleadership-control-freakery/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/misleadership-control-freakery/",
+   "title": "Misleadership control-freakery",
+   "date": "2025-11-06",
+   "lead": "Legal threats, secrecy, tightly controlled regional assemblies and sheer incompetence has repelled many. However, the left seems to be getting its act together, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/unity-for-what/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/unity-for-what/",
+   "title": "Unity for what?",
+   "date": "2025-11-06",
+   "lead": "Catherine Connolly’s 63.4% election landslide is undoubtedly a symbolic blow against the mainstream establishment and a victory for the coalition of socialist, centre-left parties and progressives who ran her campaign. However, Anne McShane questions the goal of a coalition government being pursued by People Before Profit",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "european-left": "European left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/online-communist-forum-sunday-november-9-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/online-communist-forum-sunday-november-9-5pm/",
+   "title": "Online Communist Forum, Sunday November 9 5pm",
+   "date": "2025-11-06",
+   "lead": "Potatoes in a sack? The Irish peasantry and class struggle",
+   "lead_source": "excerpt",
+   "authors": [
+    "Marc Mulholland"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1560/thanks-one-and-all/": {
+   "url": "https://weeklyworker.co.uk/worker/1560/thanks-one-and-all/",
+   "title": "Thanks, one and all",
+   "date": "2025-11-06",
+   "lead": "Well done, everybody! Once again the support and dedication of Weekly Worker readers has ensured that we reached our monthly fighting fund target of £2,750 - albeit on the last day of October!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/not-just-one-rotten-apple/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/not-just-one-rotten-apple/",
+   "title": "Not just one rotten apple",
+   "date": "2025-10-30",
+   "lead": "Disgraced Prince Andrew’s antics are bad enough - the real scandal is the continued existence of the monarchy. Roll on the red republic, says Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/letters/",
+   "title": "Letters",
+   "date": "2025-10-30",
+   "lead": "Pro-Hamas CPGB?; Hamas resistance; Elected monarch; YP first step; YP Sheffield; YP Milton Keynes; YP differences; YP Wales; Majority rule; Phil Railston; Look other way",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare",
+    "Tom Cormack",
+    "Martin Greenfield",
+    "Vincent David",
+    "Tina Becker",
+    "Will McMahon",
+    "Andy Gee",
+    "Bob Davies",
+    "Elijah Traven",
+    "Ralph A Tebbutt",
+    "Louis Shawcross"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/where-next-for-global-capital/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/where-next-for-global-capital/",
+   "title": "Where next for global capital?",
+   "date": "2025-10-30",
+   "lead": "Creative destruction is meant to cleanse the system of obsolete technology and failing and unprofitable capital. In their place new innovatory firms would prosper, boosting the productivity of labour and delivering more value. There is, though, as Michael Roberts notes, a problem",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nature-of-crisis": "Nature of crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/notes-on-america/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/notes-on-america/",
+   "title": "Notes on America",
+   "date": "2025-10-30",
+   "lead": "Second-term Trump has been radically different from first-term Trump. And now there are the on-again, off-again musings about a third term. Either way, argues Jack Conrad, the mould of American politics has been broken",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/false-party-concepts/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/false-party-concepts/",
+   "title": "False party concepts",
+   "date": "2025-10-30",
+   "lead": "Left organisations which stand for managerialist organisational conceptions function as actual outworks of the fortifications of capitalist rule. Mike Macnair criticises the Cliffite SWP and the Grantite RCP",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/dialectic-of-transition/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/dialectic-of-transition/",
+   "title": "Dialectic of transition",
+   "date": "2025-10-30",
+   "lead": "A Marxist political economy that assumes endless capital accumulation and crisis, until at some point the system breaks down in a final crisis, makes the mistake of conflating capital with capitalism, argues Peter Kennedy",
+   "lead_source": "editorial",
+   "authors": [
+    "Peter Kennedy"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/geopolitical-balancing-act/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/geopolitical-balancing-act/",
+   "title": "Geopolitical balancing act",
+   "date": "2025-10-30",
+   "lead": "At a time when there is a lot of talk about artificial intelligence being a bubble that is ready to burst, there are those Gulf states who want to become major players. Yassamine Mather investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/online-communist-forum-sunday-november-2-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/online-communist-forum-sunday-november-2-5pm/",
+   "title": "Online Communist Forum, Sunday November 2 5pm",
+   "date": "2025-10-30",
+   "lead": "US-China co-dependence and deadly rivalry: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1559/you-can-do-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1559/you-can-do-it/",
+   "title": "You can do it",
+   "date": "2025-10-30",
+   "lead": "What a month! While we seemed to be well below the going rate a couple of weeks ago, we’re now on the brink of reaching the Weekly Worker £2,750 fighting fund target for October!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
