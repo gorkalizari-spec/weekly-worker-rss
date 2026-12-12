@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1796943771,
+   "checked": 1797068640,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797002496,
+   "checked": 1797068640,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -2747,6 +2747,108 @@
     },
     "https://weeklyworker.co.uk/worker/1559/you-can-do-it/": {
      "signature": "835dcbec88c196b560608898",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1558/": {
+   "checked": 1797068640,
+   "details_checked": 1797068640,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1558/sir-keir-starmers-ultras/": {
+     "signature": "741d8418580ed517235c74f9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/letters/": {
+     "signature": "fe890cb7936a6697a7f9a240",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/a-study-in-control-freakery/": {
+     "signature": "6edcf4d145d178e11190ed1d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/down-memory-lane/": {
+     "signature": "371140f044d7f0035a8ae1f9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/bleach-new-reality/": {
+     "signature": "395b700236a1da18bb558ccc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/this-son-of-york/": {
+     "signature": "c531f92ec09b72725f3a967e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/about-being-subsidised/": {
+     "signature": "3dbc00a1da3b4168cd2eeb61",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/gold-goes-sky-high/": {
+     "signature": "9320e797708966445b0c2aab",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/survival-is-a-kind-of-victory/": {
+     "signature": "85ab63aafbde2baf223ef050",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/online-communist-forum-sunday-october-26-5pm/": {
+     "signature": "5d903ffb051f4d35b7fdd9ac",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1558/optimism-and-faith/": {
+     "signature": "17cbc4b6f2f3f48fcdbd8499",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1557/": {
+   "checked": 1797068640,
+   "details_checked": 1797068640,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1557/she-gave-us-the-truth/": {
+     "signature": "3820dcb9536dd19fd784758e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/letters/": {
+     "signature": "0c76b077ca321641a72bf64c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/deal-doubts-and-power-dynamics/": {
+     "signature": "989776d5590780ce7fc697c3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/keeping-donald-happy/": {
+     "signature": "d1ee03362df428b3a121d03d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/another-fine-mess/": {
+     "signature": "38020c04086ebf6a465dae27",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/notes-on-the-war/": {
+     "signature": "f5779804d9da009ac172dbae",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/principle-splits-and-unity/": {
+     "signature": "bce60731b22e882ada12b1ab",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/after-the-ai-bubble/": {
+     "signature": "fd10f75076efd2851d6b975c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/online-communist-forum-sunday-october-19-5pm/": {
+     "signature": "1863e7b19881b090b6b337a7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1557/help-us-get-there/": {
+     "signature": "cb891f0f3deeb954af0c203c",
      "validators": {}
     }
    },
@@ -12052,6 +12154,348 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1558/sir-keir-starmers-ultras/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/sir-keir-starmers-ultras/",
+   "title": "Sir Keir Starmer’s ultras",
+   "date": "2025-10-23",
+   "lead": "Why is the British government and the entire political class doing PR for Israeli football hooligans? It is just the perverse consequence of subordination to American interests, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/letters/",
+   "title": "Letters",
+   "date": "2025-10-23",
+   "lead": "Keen SWP; YP Sheffield; Free speech?; No Ukraine split; Dave Arrowsmith; Dictatorship again",
+   "lead_source": "editorial",
+   "authors": [
+    "YP Supporters",
+    "Tina Becker",
+    "Norman Thomas",
+    "John Cozijn",
+    "David Douglass",
+    "Ömer Hanifi Yüzgeç"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/a-study-in-control-freakery/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/a-study-in-control-freakery/",
+   "title": "A study in control freakery",
+   "date": "2025-10-23",
+   "lead": "The four founding documents need at the very least serious revision. However, there are no official channels whereby members and branches can exert an influence, let alone take control, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/down-memory-lane/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/down-memory-lane/",
+   "title": "Down memory lane",
+   "date": "2025-10-23",
+   "lead": "Some are extraordinarily reluctant to face up to the global dynamics ushered in by the 1989-91 collapse. China cannot be substituted for the USSR. Neither can we revive the Spirit of ’45 nor the promises of Keynesianism. Mike Macnair explores the perspectives of the CPB’s EC and the SWP’s CC",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "socialist-workers-party": "Socialist Workers Party",
+    "communist-party-of-britain": "Communist Party of Britain"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/bleach-new-reality/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/bleach-new-reality/",
+   "title": "Bleach new reality",
+   "date": "2025-10-23",
+   "lead": "We are on the brink of catastrophic climate tipping points, like the bleaching of coral reefs and Amazon forest dieback, writes Eddie Ford. Meanwhile, the political class puts economic growth front and centre",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/this-son-of-york/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/this-son-of-york/",
+   "title": "This son of York",
+   "date": "2025-10-23",
+   "lead": "Jack Conrad remembers an old India hand, a former WRP member, a printer, a layout artist and a dedicated communist partisan. Phil Railston (Kent), September 2 1942-October 17 2025",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "cpgb-news": "CPGB News"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/about-being-subsidised/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/about-being-subsidised/",
+   "title": "About being subsidised",
+   "date": "2025-10-23",
+   "lead": "American socialists debated how to finance their press. With the spam and adverts clogging left websites and podcasts, this has some considerable contemporary relevance. Then there are the state hand-outs to the Morning Star. Much better to rely on loyal readers. This article comes from the August 3 1913 edition of The New York Call",
+   "lead_source": "editorial",
+   "authors": [
+    "New York Call"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/gold-goes-sky-high/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/gold-goes-sky-high/",
+   "title": "Gold goes sky high",
+   "date": "2025-10-23",
+   "lead": "Under classical capitalism, gold served as the universal commodity. But those days have long gone. So what lies behind the surge in the price of gold? Michael Roberts investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/survival-is-a-kind-of-victory/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/survival-is-a-kind-of-victory/",
+   "title": "Survival is a kind of victory",
+   "date": "2025-10-23",
+   "lead": "As Hamas moves to reassert control in Gaza, where does the Trump ‘peace deal’ leave it? There can be no question that it has been severely weakened militarily, but now it has gained a reprieve, argues Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/online-communist-forum-sunday-october-26-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/online-communist-forum-sunday-october-26-5pm/",
+   "title": "Online Communist Forum, Sunday October 26 5pm",
+   "date": "2025-10-23",
+   "lead": "The ‘No kings’ protests and the growing threat of autocracy in the USA",
+   "lead_source": "excerpt",
+   "authors": [
+    "Marxist Unity Group"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1558/optimism-and-faith/": {
+   "url": "https://weeklyworker.co.uk/worker/1558/optimism-and-faith/",
+   "title": "Optimism and faith",
+   "date": "2025-10-23",
+   "lead": "Clearly my optimism and faith in our readers and supporters is completely justified. While last week we were clearly way behind the going rate when it came to raising the £2,750 we need each and every month, this week it’s quite the opposite!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/she-gave-us-the-truth/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/she-gave-us-the-truth/",
+   "title": "She gave us the truth",
+   "date": "2025-10-16",
+   "lead": "Scientist, animal rights activist and an extraordinary revolutionary. Above all, though, Jane Goodall showed us what chimpanzees can teach us about human nature. She should be an inspiration for us all, says Chris Knight",
+   "lead_source": "editorial",
+   "authors": [
+    "Chris Knight"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/letters/",
+   "title": "Letters",
+   "date": "2025-10-16",
+   "lead": "Rosenberg reply; Radical recipe?; Marx’s ‘mistake’; Stuck record",
+   "lead_source": "editorial",
+   "authors": [
+    "Gaby Rubin",
+    "Alan Faith",
+    "Tony Clark",
+    "Andrew Northall"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/deal-doubts-and-power-dynamics/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/deal-doubts-and-power-dynamics/",
+   "title": "Deal, doubts and power dynamics",
+   "date": "2025-10-16",
+   "lead": "Infamous words come to mind: the Gaza deal is full of ‘known unknowns’ and even more ‘unknown unknowns’. Yassamine Mather looks behind the photo-ops, handshakes and bonhomie at Sharm El-Sheikh",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/keeping-donald-happy/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/keeping-donald-happy/",
+   "title": "Keeping Donald happy",
+   "date": "2025-10-16",
+   "lead": "In the name of peace she threatens to bring war. María Machado stands in a long and shameful line. Once again, the Nobel Peace Prize has been awarded for services rendered to imperialism, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/another-fine-mess/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/another-fine-mess/",
+   "title": "Another fine mess",
+   "date": "2025-10-16",
+   "lead": "At the top there is secrecy and there is bungling. Comrades need to get organised on a serious and principled basis, says Carla Roberts. Chasing unity for unity’s sake can only but result in fudge and confusion",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2025-10-16",
+   "lead": "Donald Trump threatens to supply Tomahawk missiles - a clear escalation, when it comes to war in the rear, says Jack Conrad. Meanwhile, on the front line the stalemate continues and the rainy season has arrived",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/principle-splits-and-unity/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/principle-splits-and-unity/",
+   "title": "Principle, splits and unity",
+   "date": "2025-10-16",
+   "lead": "Alex Green agrees that Nato’s proxy war in Ukraine is a split issue. However, it is not only about opposing our own imperialism. The comrade believes that Russia is an imperialist power and he believes that the CPGB believes it too. He also raises the question of China and calls for serious study and debate. A good idea",
+   "lead_source": "editorial",
+   "authors": [
+    "Alex Green"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/after-the-ai-bubble/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/after-the-ai-bubble/",
+   "title": "After the AI bubble",
+   "date": "2025-10-16",
+   "lead": "Despite the record high stock market ratings, there are more and more signs that the AI stock market boom is unsustainable. Paul Demarty assesses the chances of a major correction",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/online-communist-forum-sunday-october-19-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/online-communist-forum-sunday-october-19-5pm/",
+   "title": "Online Communist Forum, Sunday October 19 5pm",
+   "date": "2025-10-16",
+   "lead": "Assessing Sharm El-Sheikh: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1557/help-us-get-there/": {
+   "url": "https://weeklyworker.co.uk/worker/1557/help-us-get-there/",
+   "title": "Help us get there!",
+   "date": "2025-10-16",
+   "lead": "Well, we’re now halfway through October, but I’m afraid the Weekly Worker is rather short of the halfway mark, when it comes to this month’s fighting fund.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -15491,6 +15935,9 @@
    "spartacist-league-and-descendants": {
     "party-programme": "Party & Programme"
    },
+   "socialist-workers-party": {
+    "party-programme": "Party & Programme"
+   },
    "socialist-resistance": {
     "party-programme": "Party & Programme"
    },
@@ -15625,6 +16072,16 @@
     "children": {},
     "validators": {},
     "checked": "2026-12-04",
+    "in_menu": false
+   },
+   "socialist-workers-party": {
+    "name": "Socialist Workers Party",
+    "parents": {
+     "the-left": "The left"
+    },
+    "children": {},
+    "validators": {},
+    "checked": "2026-12-12",
     "in_menu": false
    },
    "socialist-resistance": {

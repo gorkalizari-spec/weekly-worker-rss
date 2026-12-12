@@ -1,5 +1,5 @@
 {
- "articles": 565,
+ "articles": 586,
  "sections": {
   "party-programme": "Party & Programme",
   "democracy-state": "Democracy & State",
@@ -9,11 +9,9 @@
   "cpgb-news": "CPGB News"
  },
  "discovered_issues": 1530,
- "complete_issues": 55,
+ "complete_issues": 57,
  "annual_indexes_checked": 33,
  "pending_issues": [
-  "https://weeklyworker.co.uk/worker/1558/",
-  "https://weeklyworker.co.uk/worker/1557/",
   "https://weeklyworker.co.uk/worker/1556/",
   "https://weeklyworker.co.uk/worker/1555/",
   "https://weeklyworker.co.uk/worker/1554/",
