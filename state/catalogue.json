@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1797002496,
+   "checked": 1797136755,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797068640,
+   "checked": 1797136755,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -2849,6 +2849,116 @@
     },
     "https://weeklyworker.co.uk/worker/1557/help-us-get-there/": {
      "signature": "cb891f0f3deeb954af0c203c",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1556/": {
+   "checked": 1797136755,
+   "details_checked": 1797136755,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1556/first-phase-will-not-bring-peace/": {
+     "signature": "087d5d1b1e7395e86378b1ad",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/letters/": {
+     "signature": "030d43443e71ba981dcb1497",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/uses-and-abuses-of-murder/": {
+     "signature": "ec15ffd2b2048f46fd2545c6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/red-green-hot-air/": {
+     "signature": "83abc1ec98301184320a2c0e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/rightwing-bidding-war/": {
+     "signature": "9bede2469768b55f52010133",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/opening-the-second-front/": {
+     "signature": "d9ddc2d080af233abb64c771",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/millions-strike-for-gaza/": {
+     "signature": "f7ce74072f4840e279b3373e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/abundant-material-wealth-for-all/": {
+     "signature": "348ec0981f7fb3ebb04fa7c8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/the-road-from-eton-college/": {
+     "signature": "8835a9d00ce038c747600efa",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/who-is-in-control/": {
+     "signature": "b7b2b50fbdaf228be490792b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/online-communist-forum-sunday-october-12-5pm/": {
+     "signature": "edb8caaf194689c8e0fbed85",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1556/do-the-necessary/": {
+     "signature": "83ca161f2e8e573638493680",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1555/": {
+   "checked": 1797136755,
+   "details_checked": 1797136755,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1555/a-pariah-state/": {
+     "signature": "7b790e93a5c36db0dc0139b0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/letters/": {
+     "signature": "b8b655a467b702e6eb42e523",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/neither-king-nor-empress/": {
+     "signature": "3ddf38d6f64727f7c82434aa",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/republicanism-and-the-split/": {
+     "signature": "c321206034d8ed900e8eca31",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/the-road-from-eton-college/": {
+     "signature": "9bc61f1152ec7c8c5676de6f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/probabilities-not-certainties/": {
+     "signature": "8ed324ee5ba0b07a68b92473",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/reds-with-deep-state-connections/": {
+     "signature": "4e83d2ced322626ebd99cc92",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/mccarthyite-secrets-and-lies/": {
+     "signature": "75a985c36c7141e7702f0b8f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/fear-and-loathing-in-liverpool/": {
+     "signature": "256b8eb09148d090c0e91a89",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/online-communist-forum-sunday-october-5-5pm/": {
+     "signature": "b46fe1faed2259f5ee2f88a1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1555/youve-done-it/": {
+     "signature": "44c818f8577eb4590ea83bae",
      "validators": {}
     }
    },
@@ -12486,6 +12596,383 @@
    "title": "Help us get there!",
    "date": "2025-10-16",
    "lead": "Well, we’re now halfway through October, but I’m afraid the Weekly Worker is rather short of the halfway mark, when it comes to this month’s fighting fund.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/first-phase-will-not-bring-peace/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/first-phase-will-not-bring-peace/",
+   "title": "‘First phase’ will not bring peace",
+   "date": "2025-10-09",
+   "lead": "Negotiations between Hamas and Israel in Sharm El-Sheikh are likely to lead to a ceasefire and a prisoner exchange; however, Gaza’s long-term future remains uncertain. Yassamine Mather explains why Donald Trump’s 20-point plan is nothing more than colonialism dressed up as peace",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/letters/",
+   "title": "Letters",
+   "date": "2025-10-09",
+   "lead": "Zionist crimes; Rosenbergs info; YP bans?; Leeds YP; Class dictatorship; Autocratic SUtR",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "C Duran",
+    "Alan Faith",
+    "Lynn Jackson",
+    "Peter Manson",
+    "Alan Theasby"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/uses-and-abuses-of-murder/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/uses-and-abuses-of-murder/",
+   "title": "Uses and abuses of murder",
+   "date": "2025-10-09",
+   "lead": "As Israel’s popularity in the west craters, Sir Keir Starmer and the entire establishment cynically use the attack on Manchester synagogue to abuse and further criminalise protest against genocide, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/red-green-hot-air/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/red-green-hot-air/",
+   "title": "Red-green hot air",
+   "date": "2025-10-09",
+   "lead": "Zack Polanski wants to ‘save Britain’ by making it ‘fair’ and ‘more equal’. But, says Carla Roberts, genuine socialists work to organise the working class to overthrow the capitalist regime",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/rightwing-bidding-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/rightwing-bidding-war/",
+   "title": "Rightwing bidding war",
+   "date": "2025-10-09",
+   "lead": "Kemi Badenoch promises a UK version of America’s ICE, part of a desperate attempt to stem Tory support haemorrhaging to Reform. Not only does this threaten mass deportations, whole areas would be subject to a reign of terror, says Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/opening-the-second-front/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/opening-the-second-front/",
+   "title": "Opening the second front",
+   "date": "2025-10-09",
+   "lead": "Labourism dominates the working class electorate in Australia. Meanwhile, sectarianism dominates the left groups that pass themselves off as Marxist. Brunhilda Olding, a member of the Revolutionary Communist Organisation, welcomes an initiative designed to challenge both labourism and sectarianism",
+   "lead_source": "editorial",
+   "authors": [
+    "Brunhilda Olding"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/millions-strike-for-gaza/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/millions-strike-for-gaza/",
+   "title": "Millions strike for Gaza",
+   "date": "2025-10-09",
+   "lead": "For nearly two years the solidarity movement was fringe, small scale and politically ineffective. Not any longer. Tobias Abse reports on the mass strikes and demonstrations triggered by the Israeli attacks on the Global Sumud Flotilla. Israel is undoubtedly losing the propaganda war",
+   "lead_source": "editorial",
+   "authors": [
+    "Toby Abse"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/abundant-material-wealth-for-all/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/abundant-material-wealth-for-all/",
+   "title": "Abundant material wealth for all",
+   "date": "2025-10-09",
+   "lead": "What sort of manifesto do communists need? One that maximises appeal, inspires with ambition and yet goes with the arc of history, says Ted Reese. We can, he believes, turn ‘Get rich or die trying’ into a communist slogan",
+   "lead_source": "editorial",
+   "authors": [
+    "Ted Reese"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/the-road-from-eton-college/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/the-road-from-eton-college/",
+   "title": "The road from Eton College",
+   "date": "2025-10-09",
+   "lead": "In the final article of his seven-part series, Paul Flewers grapples with a conundrum. Why did George Orwell, a self-proclaimed socialist, collaborate with the British state’s anti-Soviet propaganda machine?",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Flewers"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/who-is-in-control/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/who-is-in-control/",
+   "title": "Who is in control?",
+   "date": "2025-10-09",
+   "lead": "Chris Gray reviews Paul Collier Left behind: a new economics for neglected places Penguin 2025, pp304, £10.99",
+   "lead_source": "editorial",
+   "authors": [
+    "Chris Gray"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/online-communist-forum-sunday-october-12-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/online-communist-forum-sunday-october-12-5pm/",
+   "title": "Online Communist Forum, Sunday October 12 5pm",
+   "date": "2025-10-09",
+   "lead": "Communism and trans liberation: a debate",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1556/do-the-necessary/": {
+   "url": "https://weeklyworker.co.uk/worker/1556/do-the-necessary/",
+   "title": "Do the necessary",
+   "date": "2025-10-09",
+   "lead": "Will our readers and supporters keep up the good work they’ve been doing recently in ensuring the Weekly Worker reaches our monthly £2,750 fighting fund target?",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/a-pariah-state/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/a-pariah-state/",
+   "title": "A pariah state",
+   "date": "2025-10-02",
+   "lead": "Pop singers, classical musicians, actors, film makers, sports people have joined the boycott campaign. World public opinion has decisively turned against the genocidal Israeli regime. Anne McShane gives three cheers",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/letters/",
+   "title": "Letters",
+   "date": "2025-10-02",
+   "lead": "Media answers; Trust Sir Tony?; Orwell’s red elite; SUtR barrier; YP Sparts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins",
+    "Talal Hangari",
+    "Tony Clark",
+    "SUtR barrier",
+    "Spartacist League"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/neither-king-nor-empress/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/neither-king-nor-empress/",
+   "title": "Neither king nor empress",
+   "date": "2025-10-02",
+   "lead": "There is no reason to take sides in what is an unsavoury power struggle between MPs. Meanwhile, Jack Conrad warns of an impending anti-left witch-hunt and calls for the left to unite around programme and principle",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/republicanism-and-the-split/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/republicanism-and-the-split/",
+   "title": "Republicanism and the split",
+   "date": "2025-10-02",
+   "lead": "It is not yet possible to assess whether Corbyn or Sultana are champions of the UK’s social monarchy or the English social republic, says Steve Freeman. Choosing between them is not a matter of age or experience, but politics",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/the-road-from-eton-college/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/the-road-from-eton-college/",
+   "title": "The road from Eton College",
+   "date": "2025-10-02",
+   "lead": "In the sixth of his series of seven articles, Paul Flewers asks why George Orwell’s ‘whips woven of words’ fell so easily into the hands of his political opponents",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Flewers"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/probabilities-not-certainties/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/probabilities-not-certainties/",
+   "title": "Probabilities, not certainties",
+   "date": "2025-10-02",
+   "lead": "Should we refuse to take sides against our own ruling class because we lack absolute theoretical certainty? Should we downgrade the centrality of programme for diplomatic unity? Mike Macnair answers Jaques de Fouw",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/reds-with-deep-state-connections/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/reds-with-deep-state-connections/",
+   "title": "Reds with deep state connections",
+   "date": "2025-10-02",
+   "lead": "Tobias Abse reviews John Foot The Red Brigades: the terrorists who brought Italy to its knees Bloomsbury, 2025, pp450, £25",
+   "lead_source": "editorial",
+   "authors": [
+    "Toby Abse"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "reviews": "Reviews"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/mccarthyite-secrets-and-lies/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/mccarthyite-secrets-and-lies/",
+   "title": "McCarthyite secrets and lies",
+   "date": "2025-10-02",
+   "lead": "Gaby Rubin reviews Julia Bracher (director), The Rosenbergs: atomic spies, PBS America",
+   "lead_source": "editorial",
+   "authors": [
+    "Gaby Rubin"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/fear-and-loathing-in-liverpool/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/fear-and-loathing-in-liverpool/",
+   "title": "Fear and loathing in Liverpool",
+   "date": "2025-10-02",
+   "lead": "Can Sir Keir and his gormless front bench turn things around? Paul Demarty reports on Labour’s conference, Andy Burnham, bashing migrants and the risky strategy of talking up Farage and Reform UK. It could all horribly backfire",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/online-communist-forum-sunday-october-5-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/online-communist-forum-sunday-october-5-5pm/",
+   "title": "Online Communist Forum, Sunday October 5 5pm",
+   "date": "2025-10-02",
+   "lead": "Trump’s 20-point Gaza plan: political report from the CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1555/youve-done-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1555/youve-done-it/",
+   "title": "You’ve done it!",
+   "date": "2025-10-02",
+   "lead": "As I reported last week, we needed just under a thousand pounds in the last five days of the month, if we were to reach that all-important £2,750 fighting fund target for September. And would you believe it? We received £985 (!) from our readers and supporters, taking the final…",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
