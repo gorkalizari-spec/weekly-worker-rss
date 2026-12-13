@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1797068640,
+   "checked": 1797198904,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797136755,
+   "checked": 1797198904,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -2959,6 +2959,100 @@
     },
     "https://weeklyworker.co.uk/worker/1555/youve-done-it/": {
      "signature": "44c818f8577eb4590ea83bae",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1554/": {
+   "checked": 1797198904,
+   "details_checked": 1797198904,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1554/the-road-from-eton-college/": {
+     "signature": "d69c3f85108f699903f5a98c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1554/letters/": {
+     "signature": "69bf9276c5cf21bb3ae58b52",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1554/all-the-kings-men/": {
+     "signature": "51630c45ff91d8916a2f3727",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1554/saint-charlie-and-trumps-crusade/": {
+     "signature": "3485d9eb9afea70c349ba30d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1554/paved-with-good-intentions/": {
+     "signature": "731dfad189e2586f0e1d626c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1554/civil-war-continues/": {
+     "signature": "5714d2b44842e6ff7507f150",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1554/destruction-of-reason/": {
+     "signature": "8cbeb0e3eb3369c292f0b7c0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1554/online-communist-forum-sunday-september-28-5pm/": {
+     "signature": "6fb07ff775d74dad869f4d0a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1554/urgent-help/": {
+     "signature": "e507debbc3c1b132bf9ff986",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1553/": {
+   "checked": 1797198904,
+   "details_checked": 1797198904,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1553/no-popular-front-with-greens/": {
+     "signature": "667ff965bda6415a658ff298",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/letters/": {
+     "signature": "f15cb754a633303b9ebc9a65",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/nationalist-tsunami/": {
+     "signature": "d0c1cdad5c72243097eb5b5f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/endless-embarrassments/": {
+     "signature": "9fe7669e94b85f8e52862b16",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/straight-from-momentum-playbook/": {
+     "signature": "685b10c4763e2a338e06777b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/the-road-from-eton-college/": {
+     "signature": "5e36700f30e33a843b0c05e4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/working-within-your-party/": {
+     "signature": "2ea569c07baac20a9cbeb63b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/death-of-a-sycophant/": {
+     "signature": "2449ec1d1af004c809982f76",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/online-communist-forum-sunday-september-21-5pm/": {
+     "signature": "f038e6cb82f22f568a911759",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1553/extra-extra-extra/": {
+     "signature": "9643abd98697f2e3140d7f96",
      "validators": {}
     }
    },
@@ -12973,6 +13067,321 @@
    "title": "You’ve done it!",
    "date": "2025-10-02",
    "lead": "As I reported last week, we needed just under a thousand pounds in the last five days of the month, if we were to reach that all-important £2,750 fighting fund target for September. And would you believe it? We received £985 (!) from our readers and supporters, taking the final…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/the-road-from-eton-college/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/the-road-from-eton-college/",
+   "title": "The road from Eton College",
+   "date": "2025-09-25",
+   "lead": "Seventy-five years after George Orwell’s death Paul Flewers examines how 1984 caused deep unease on the left and how it was seized by the right as a means of fighting the cold war. This is the fifth in a series of seven articles",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Flewers"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/letters/",
+   "title": "Letters",
+   "date": "2025-09-25",
+   "lead": "Tony Cliff’s lie; Gaza Italia; YP ad hoc; YP steps; YP network; YP SWP; Carbon economism; Energy fascism; Local role; Boat murder",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Birchall",
+    "Maciej Zurowski",
+    "Paul Cooper",
+    "Alan Faith",
+    "Tina Becker",
+    "Linda Beiden",
+    "Kyle Griffiths",
+    "Tony Clark",
+    "John Smithee",
+    "Jim Nelson"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/all-the-kings-men/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/all-the-kings-men/",
+   "title": "All the king’s men",
+   "date": "2025-09-25",
+   "lead": "Behind all the talk of the ‘special relationship’, there is radical subordination. What about Trump, the man? Not only was his already huge ego fed, flattered and further inflated: there are the mid-terms and maybe even a third term, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/saint-charlie-and-trumps-crusade/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/saint-charlie-and-trumps-crusade/",
+   "title": "Saint Charlie and Trump’s crusade",
+   "date": "2025-09-25",
+   "lead": "America’s right is unleashing a wave of repression which began with its own version of ‘cancel culture’, but inevitably now includes the left. Paul Demarty calls for organisational preparedness and an uncompromising defence of free speech",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/paved-with-good-intentions/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/paved-with-good-intentions/",
+   "title": "Paved with good intentions",
+   "date": "2025-09-25",
+   "lead": "Informed by a pamphlet written by the Pacific Collective (Marxist-Leninist), Jaques de Fouw explains how to build communist unity through a watered down minimal programme and opening up to opportunist groups",
+   "lead_source": "editorial",
+   "authors": [
+    "Jaques de Fouw"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/civil-war-continues/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/civil-war-continues/",
+   "title": "Civil war continues",
+   "date": "2025-09-25",
+   "lead": "Stay well clear of efforts to ‘save’ Your Party’s launch conference by a self-appointed clique intent on staging their own coup, says Carla Roberts. Instead rely on members, branches, STV elections and democracy",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/destruction-of-reason/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/destruction-of-reason/",
+   "title": "Destruction of reason",
+   "date": "2025-09-25",
+   "lead": "Trump’s announcement that paracetamol causes autism is just the latest in a long line of smoke-and-mirror operations.The intention is, argues Ian Spencer, to distract from the real issues",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/online-communist-forum-sunday-september-28-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/online-communist-forum-sunday-september-28-5pm/",
+   "title": "Online Communist Forum, Sunday September 28 5pm",
+   "date": "2025-09-25",
+   "lead": "Palestine Never Never Land recognised; Israel enraged",
+   "lead_source": "excerpt",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1554/urgent-help/": {
+   "url": "https://weeklyworker.co.uk/worker/1554/urgent-help/",
+   "title": "Urgent help",
+   "date": "2025-09-25",
+   "lead": "To all readers and supporters of the Weekly Worker: we urgently need your help to raise the necessary money to reach our £2,750 monthly target for September. At the moment - with only six days left to get there - our running total stands at just £1,791. In other words, we still…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/no-popular-front-with-greens/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/no-popular-front-with-greens/",
+   "title": "No popular front with Greens",
+   "date": "2025-09-18",
+   "lead": "Though the Green Party has no ‘socialist ideology’, SPEW calls for it to affiliate to Your Party. The SWP calls for election deals and voting for ‘principled leftwing Greens’. Jack Conrad calls for independent, class politics",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/letters/",
+   "title": "Letters",
+   "date": "2025-09-18",
+   "lead": "Robinson danger; Robinson win; Productive YP; Basic YP tasks; YP democracy?; YP resolution",
+   "lead_source": "editorial",
+   "authors": [
+    "Pol O Caoimh",
+    "Eibhlin McColgan",
+    "Bob Davies",
+    "Brian Green",
+    "Justin Constantinou",
+    "Tina Becker"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/nationalist-tsunami/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/nationalist-tsunami/",
+   "title": "Nationalist tsunami",
+   "date": "2025-09-18",
+   "lead": "Big numbers attended Tommy Robinson’s Unite the Kingdom protest. Part display of xenophobic hatred, part elegy for an imagined past, part call to arms. The left needs to rethink its strategy, argues Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/endless-embarrassments/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/endless-embarrassments/",
+   "title": "Endless embarrassments",
+   "date": "2025-09-18",
+   "lead": "Angela Rayner, Peter Mandelson and Boris Johnson are not isolated cases. We live under a regime of institutional corruption. Mike Macnair looks for the roots of successive scandals",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/straight-from-momentum-playbook/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/straight-from-momentum-playbook/",
+   "title": "Straight from Momentum playbook",
+   "date": "2025-09-18",
+   "lead": "Branches are to be ignored and the mass of members treated to token regional meetings and pointless break‑out sessions. Carla Roberts examines the plans for November’s founding conference",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/the-road-from-eton-college/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/the-road-from-eton-college/",
+   "title": "The road from Eton College",
+   "date": "2025-09-18",
+   "lead": "Seventy-five years after George Orwell’s death, Paul Flewers, in the fourth part of his series, focuses on the establishment’s ideological misuse of Animal farm",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Flewers"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/working-within-your-party/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/working-within-your-party/",
+   "title": "Working within Your Party",
+   "date": "2025-09-18",
+   "lead": "The strategy of ‘seizing the initiative’ by proposing hypothetical actions in the hope that others will agree is a common mistake on the far left. It leads to multiple competing initiatives. Farzad Kamangar reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Farzad Kamangar"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/death-of-a-sycophant/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/death-of-a-sycophant/",
+   "title": "Death of a sycophant",
+   "date": "2025-09-18",
+   "lead": "Charlie Kirk’s assassination is another glimpse into a particularly American pathology. Paul Demarty expects nothing good to come of it",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/online-communist-forum-sunday-september-21-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/online-communist-forum-sunday-september-21-5pm/",
+   "title": "Online Communist Forum, Sunday September 21 5pm",
+   "date": "2025-09-18",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1553/extra-extra-extra/": {
+   "url": "https://weeklyworker.co.uk/worker/1553/extra-extra-extra/",
+   "title": "Extra, extra, extra",
+   "date": "2025-09-18",
+   "lead": "We’re still quite a bit below the going rate, when it comes to this week’s Weekly Worker fighting fund, so I really hope that more comrades will play their part, so we can reach our monthly £2,750 target for September.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
