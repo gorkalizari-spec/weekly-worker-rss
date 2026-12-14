@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1797136755,
+   "checked": 1797258472,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797198904,
+   "checked": 1797258472,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3053,6 +3053,104 @@
     },
     "https://weeklyworker.co.uk/worker/1553/extra-extra-extra/": {
      "signature": "9643abd98697f2e3140d7f96",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1552/": {
+   "checked": 1797258472,
+   "details_checked": 1797258472,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1552/notes-on-the-war/": {
+     "signature": "9c1a82cb0ca3dc3ecff9de40",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/letters/": {
+     "signature": "0e0401823a421d1511a84bfd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/we-will-not-be-silenced/": {
+     "signature": "00f14d07552131055984be7b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/reject-this-dogs-dinner/": {
+     "signature": "145757009a22c5dc2f05b86a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/tailing-the-tailists/": {
+     "signature": "c23516d9cb4e3606a9d46638",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/nigel-prepares-for-power/": {
+     "signature": "4f2b06c3a7f1b2b76896e678",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/the-road-from-eton-college/": {
+     "signature": "952923e73f054fa3b0162812",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/from-freebies-to-stamp-duty/": {
+     "signature": "326881c283c63b1126da8463",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/online-communist-forum-sunday-september-14-5pm/": {
+     "signature": "b63c81c2420c3be3e74fb6c6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1552/to-the-rescue/": {
+     "signature": "f612196a080ccdda5913a8c4",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1551/": {
+   "checked": 1797258472,
+   "details_checked": 1797258472,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1551/say-it-loud-say-it-proud/": {
+     "signature": "9eecdfd067d59cf09e9553a0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/letters/": {
+     "signature": "fac8048a5f18e45b8b6278b1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/dont-put-off-democracy/": {
+     "signature": "9993a75dcf0370f312666950",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/trying-to-capture-the-flag/": {
+     "signature": "06adb45792e3686e4c84ce3b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/artificial-intelligence-human-flourishing/": {
+     "signature": "869594a1ed70c35b6ac8d9a3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/global-hard-truths/": {
+     "signature": "f1c6fdef11cedae9a53f4a75",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/the-road-from-eton-college/": {
+     "signature": "dbe712553ff1d883cb941c4e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/drill-kemi-drill/": {
+     "signature": "2a4e5ed5249277cab33ab858",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/online-communist-forum-sunday-september-7-5pm/": {
+     "signature": "bf6fd2e73e7c2ae2f1daf846",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1551/you-did-it/": {
+     "signature": "5b867054da6ebb2e7f1f2d9c",
      "validators": {}
     }
    },
@@ -13382,6 +13480,339 @@
    "title": "Extra, extra, extra",
    "date": "2025-09-18",
    "lead": "We’re still quite a bit below the going rate, when it comes to this week’s Weekly Worker fighting fund, so I really hope that more comrades will play their part, so we can reach our monthly £2,750 target for September.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2025-09-11",
+   "lead": "After eight months of diplomatic efforts there has been no deal with Russia. So now, especially with Russian drones over Poland, it is back to an intensification of sanctions and phasing into World War III. Meanwhile, there is a tincture of good news: the social-imperialists are riven with divisions. Jack Conrad reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/letters/",
+   "title": "Letters",
+   "date": "2025-09-11",
+   "lead": "End is nigh; Non-functional?; YP pro-sortition; YP anti-sortition; Elect YP delegates; YP Glasgow; YP and SPEW; YP Majority; CPGB clarification",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein",
+    "Harry H",
+    "Edmund Griffiths",
+    "Griffin Mahon",
+    "Paul Cooper",
+    "Scott Evans",
+    "Andy Hannah",
+    "Matt Hutch",
+    "Farzad Kamangar"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/we-will-not-be-silenced/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/we-will-not-be-silenced/",
+   "title": "We will not be silenced",
+   "date": "2025-09-11",
+   "lead": "Both the 30th national demonstration against the genocide in Gaza and the protest against the proscription of Palestine Action were peaceful and disciplined, writes Ian Spencer, yet the police arrested 890 people under terrorism legislation",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/reject-this-dogs-dinner/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/reject-this-dogs-dinner/",
+   "title": "Reject this dog’s dinner",
+   "date": "2025-09-11",
+   "lead": "Team Corbyn is postponing the launch conference. When it eventually happens, participants will be chosen by lot, things will be run under tight control and serious debate will not get a look-in, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/tailing-the-tailists/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/tailing-the-tailists/",
+   "title": "Tailing the tailists",
+   "date": "2025-09-11",
+   "lead": "We are for the existence of factions where there are substantive differences. They can aid political clarity and the educational quality of debates. But what Carla Roberts proposes is that the CPGB should follow the standard far-left path. This is liquidationist, argues Mike Macnair",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/nigel-prepares-for-power/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/nigel-prepares-for-power/",
+   "title": "Nigel prepares for power",
+   "date": "2025-09-11",
+   "lead": "Reform’s so-called conference saw its big beasts play the hits and rile up the base. But Paul Demarty wonders how long they can keep their lead over the historically established Tory and Labour mainstream",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/the-road-from-eton-college/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/the-road-from-eton-college/",
+   "title": "The road from Eton College",
+   "date": "2025-09-11",
+   "lead": "Seventy-five years after Orwell’s death, Paul Flewers turns to his ideas on collectivism and socialism in the third of a series of articles",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Flewers"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/from-freebies-to-stamp-duty/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/from-freebies-to-stamp-duty/",
+   "title": "From freebies to stamp duty",
+   "date": "2025-09-11",
+   "lead": "The deputy leader was found guilty of violating the ministerial code, but the subsequent government reshuffle will fail in trying to out-compete Nigel Farage on anti-migrant rhetoric, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "multiculturalism": "Multiculturalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/online-communist-forum-sunday-september-14-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/online-communist-forum-sunday-september-14-5pm/",
+   "title": "Online Communist Forum, Sunday September 14 5pm",
+   "date": "2025-09-11",
+   "lead": "Drones over Poland and phasing into World War III - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1552/to-the-rescue/": {
+   "url": "https://weeklyworker.co.uk/worker/1552/to-the-rescue/",
+   "title": "To the rescue?",
+   "date": "2025-09-11",
+   "lead": "With the fantastic success we’ve seen over recent months in raising good money towards the Weekly Worker fighting fund, last week stands out as a bit of a contrast.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/say-it-loud-say-it-proud/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/say-it-loud-say-it-proud/",
+   "title": "Say it loud, say it proud",
+   "date": "2025-09-04",
+   "lead": "Why does Jeremy Corbyn refuse to say he is anti-Zionist? Jack Conrad urges Your Party to draw a clear red line. Israel is an expansionist project, a racist project, a genocidal project",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/letters/",
+   "title": "Letters",
+   "date": "2025-09-04",
+   "lead": "Spart fusion; Spart legacy; YP inaccuracies; YP nature; YP grassroots; YP left reformist; YP Bennites; YP time waste; YP broad front",
+   "lead_source": "editorial",
+   "authors": [
+    "Gabriel Perrault",
+    "C Duran",
+    "Carla Roberts",
+    "Rod Wells",
+    "Finlay Crawford",
+    "Tony Greenstein",
+    "Steve Freeman",
+    "Bruno Kretzschmar",
+    "Elijah Traven"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/dont-put-off-democracy/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/dont-put-off-democracy/",
+   "title": "Don’t put off democracy",
+   "date": "2025-09-04",
+   "lead": "Max Shanly and Jack Conrad debated the pros and cons of sortition for the founding conference of Your Party. Should we seek to mirror the average? Or raise the average through electing delegates? Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/trying-to-capture-the-flag/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/trying-to-capture-the-flag/",
+   "title": "Trying to capture the flag",
+   "date": "2025-09-04",
+   "lead": "Groups of rightwing men want to plaster their towns with the Union Jack and St George’s Cross flags. Should the left respond, asks Harley Filben, by inventing its own version of patriotism?",
+   "lead_source": "editorial",
+   "authors": [
+    "Harley Filben"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/artificial-intelligence-human-flourishing/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/artificial-intelligence-human-flourishing/",
+   "title": "Artificial intelligence, human flourishing",
+   "date": "2025-09-04",
+   "lead": "AI is, we are told, an investment bubble waiting to burst, but what role, if any, should AI play in socialist society? And what role does it play in today’s world? Paul Demarty explores the complex issues",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/global-hard-truths/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/global-hard-truths/",
+   "title": "Global hard truths",
+   "date": "2025-09-04",
+   "lead": "Where does the Islamic Republic sit in the international pecking order? Will the alliance with China and Russia save the regime? Yassamine Mather investigates. Meanwhile, there are moves on the left",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/the-road-from-eton-college/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/the-road-from-eton-college/",
+   "title": "The road from Eton College",
+   "date": "2025-09-04",
+   "lead": "Seventy-five years after Orwell’s death, Paul Flewers continues his series by turning to his take on socialism, totalitarianism and the significance of Spain’s Civil War",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Flewers"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/drill-kemi-drill/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/drill-kemi-drill/",
+   "title": "Drill, Kemi, drill",
+   "date": "2025-09-04",
+   "lead": "Global warming could possibly switch off the Gulf Stream in our lifetime, making the UK a pretty miserable place to live. Yet the Tory leader wants us to ignore this and max out oil and gas production, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/online-communist-forum-sunday-september-7-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/online-communist-forum-sunday-september-7-5pm/",
+   "title": "Online Communist Forum, Sunday September 7 5pm",
+   "date": "2025-09-04",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1551/you-did-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1551/you-did-it/",
+   "title": "You did it!",
+   "date": "2025-09-04",
+   "lead": "Let’s start with some excellent news: in the last four days of August we went soaring past the Weekly Worker’s £2,750 fighting fund target!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
