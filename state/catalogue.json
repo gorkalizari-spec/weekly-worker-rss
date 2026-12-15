@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1797198904,
+   "checked": 1797343682,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797258472,
+   "checked": 1797343682,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3151,6 +3151,112 @@
     },
     "https://weeklyworker.co.uk/worker/1551/you-did-it/": {
      "signature": "5b867054da6ebb2e7f1f2d9c",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1550/": {
+   "checked": 1797343682,
+   "details_checked": 1797343682,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1550/put-politics-in-command/": {
+     "signature": "b9c658afc8114fd363b6add3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/letters/": {
+     "signature": "a2c63cde0985afd1ab0b0611",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/corporates-are-complicit/": {
+     "signature": "1b8d035a7cf9cc635ad6fd6e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/declaration-of-the-obvious/": {
+     "signature": "b1833b0ddae5dfc209181747",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/political-clarity-vital/": {
+     "signature": "edf2feaf18d15e98fc92fe4d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/make-the-party-now/": {
+     "signature": "42204b2506dc9a23bbb9951a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/class-composition-in-a-snapshot/": {
+     "signature": "ec39611406d48ebf303f20c2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/the-road-from-eton-college/": {
+     "signature": "af5ef732f78b84b5e2165d77",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/documentary-gem/": {
+     "signature": "0190a340e06c7b3fe1c7c54c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/intangibles-rely-on-tangibles/": {
+     "signature": "68be43c289021253060d1af7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/online-communist-forum-sunday-august-31-5pm/": {
+     "signature": "792103f13bb94a966c19ba3d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1550/four-days-to-go/": {
+     "signature": "e6c050f858c01ce74bc6bcb5",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1549/": {
+   "checked": 1797343682,
+   "details_checked": 1797343682,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1549/make-your-party-now/": {
+     "signature": "86d4009259e513697537ba05",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/letters/": {
+     "signature": "05781e117aebb49c906e1911",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/whose-party-is-it-anyway/": {
+     "signature": "bbb8bd2ab5ce1fe5c03431be",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/taking-off-despite-the-leadership/": {
+     "signature": "1451b656f6ce06d905e57842",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/class-composition-in-a-snapshot/": {
+     "signature": "b858f5a2e04ad91aaeeddbbc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/fighting-spirit-renewed/": {
+     "signature": "3a0e366a941d59d2a764b958",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/abomination-of-imperialist-war/": {
+     "signature": "e6b409787e8ef90fd2a615a3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/an-opposition-that-serves/": {
+     "signature": "6edb35a9b2e71e75c665e92d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/online-communist-forum-sunday-august-24-5pm/": {
+     "signature": "2f73145a9bc2215dfbdc9acf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1549/back-with-new-tasks/": {
+     "signature": "adf63671ecae0c37cbe6ce8d",
      "validators": {}
     }
    },
@@ -13813,6 +13919,366 @@
    "title": "You did it!",
    "date": "2025-09-04",
    "lead": "Let’s start with some excellent news: in the last four days of August we went soaring past the Weekly Worker’s £2,750 fighting fund target!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/put-politics-in-command/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/put-politics-in-command/",
+   "title": "Put politics in command",
+   "date": "2025-08-28",
+   "lead": "Comrades in Jeremy Corbyn’s Your Party, especially branch activists, are busy debating various forms of representation. All have their advocates and supporters, not least sortition. Jack Conrad is neither an advocate nor a supporter",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/letters/",
+   "title": "Letters",
+   "date": "2025-08-28",
+   "lead": "Spart leopard; What name?; Don’t vote!; Your Partying; CWO message; Inheritance tax; Fly the flag",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair",
+    "Paul Cooper",
+    "Tina Becker",
+    "Geoff Barr",
+    "Communist Workers’ Organisation",
+    "John Smithee",
+    "Hannah Phipps"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/corporates-are-complicit/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/corporates-are-complicit/",
+   "title": "Corporates are complicit",
+   "date": "2025-08-28",
+   "lead": "Firms such as BCG and Microsoft are up to their necks in Israel’s genocidal crimes, writes Eddie Ford. Unsurprisingly workers are expressing their outrage",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/declaration-of-the-obvious/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/declaration-of-the-obvious/",
+   "title": "Declaration of the obvious",
+   "date": "2025-08-28",
+   "lead": "After nearly two years of inflicting industrial-scale violence, the Zionist state now stands officially accused of presiding over a genocidal famine, writes Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/political-clarity-vital/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/political-clarity-vital/",
+   "title": "Political clarity vital",
+   "date": "2025-08-28",
+   "lead": "Engage in Your Party to fight for the type of organisation our class really needs. Farzad Kamangar reports on our discussion, disputes and factional differences",
+   "lead_source": "editorial",
+   "authors": [
+    "Farzad Kamangar"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/make-the-party-now/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/make-the-party-now/",
+   "title": "Make the party now!",
+   "date": "2025-08-28",
+   "lead": "Resolution unanimously agreed at the August 24 aggregate of CPGB members and invited supporters",
+   "lead_source": "editorial",
+   "authors": [
+    "Communist Party of Great Britain"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/class-composition-in-a-snapshot/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/class-composition-in-a-snapshot/",
+   "title": "Class composition in a snapshot",
+   "date": "2025-08-28",
+   "lead": "Britain is a very large offshore financial centre with a moderately sized productive economy attached to it. What does this mean for class and class consciousness? Mike Macnair completes his two-part study",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "finance-capital": "Finance capital"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/the-road-from-eton-college/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/the-road-from-eton-college/",
+   "title": "The road from Eton College",
+   "date": "2025-08-28",
+   "lead": "Seventy-five years after his death and eighty years after the first publication of Animal farm, Paul Flewers introduces his seven-part exploration of George Orwell’s life, works and politics",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Flewers"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/documentary-gem/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/documentary-gem/",
+   "title": "Documentary gem",
+   "date": "2025-08-28",
+   "lead": "Bob Davies reviews Carlos Underwood (director) No-one is illegal; every day tomorrow limited release",
+   "lead_source": "editorial",
+   "authors": [
+    "Bob Davies"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "reviews": "Reviews"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/intangibles-rely-on-tangibles/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/intangibles-rely-on-tangibles/",
+   "title": "Intangibles rely on tangibles",
+   "date": "2025-08-28",
+   "lead": "Do we live in a capitalist world without capital, where intellectual property is more important than steel, cement and copper cables? Michael Roberts is not convinced",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/online-communist-forum-sunday-august-31-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/online-communist-forum-sunday-august-31-5pm/",
+   "title": "Online Communist Forum, Sunday August 31 5pm",
+   "date": "2025-08-28",
+   "lead": "Your Party - what should the left be saying and doing about the first steps to the promised foundation conference in November?",
+   "lead_source": "excerpt",
+   "authors": [
+    "Jack Conrad",
+    "Max Shanly"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1550/four-days-to-go/": {
+   "url": "https://weeklyworker.co.uk/worker/1550/four-days-to-go/",
+   "title": "Four days to go!",
+   "date": "2025-08-28",
+   "lead": "Even though just 11 comrades contributed to the Weekly Worker fighting fund over the last seven days, their commitment and generosity saw our August running total rise by £604 to £2,412.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/make-your-party-now/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/make-your-party-now/",
+   "title": "Make Your Party now!",
+   "date": "2025-08-21",
+   "lead": "The mass movement in solidarity with Palestine is taking party form. Now what matters, says Jack Conrad, is getting the structures, above all the politics, right. Reject Labourism, reject federalism",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/letters/",
+   "title": "Letters",
+   "date": "2025-08-21",
+   "lead": "Marxist unity; Spart unity; Stainless banner; SPGB confusion; SPGB time; Your Party joiner",
+   "lead_source": "editorial",
+   "authors": [
+    "Parker McQueeney",
+    "David Passerine",
+    "Mike Macnair",
+    "Robin Cox",
+    "Howard Moss",
+    "John Smithee"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/whose-party-is-it-anyway/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/whose-party-is-it-anyway/",
+   "title": "Whose party is it anyway?",
+   "date": "2025-08-21",
+   "lead": "While Your Party remains in gestation, it can be all things to all people. But sooner or later lines will have to be drawn. Paul Demarty argues for open contestation between programmes, not individuals",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/taking-off-despite-the-leadership/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/taking-off-despite-the-leadership/",
+   "title": "Taking off … despite the leadership",
+   "date": "2025-08-21",
+   "lead": "Contrary to what Zarah Sultana thinks, her OMOV proposals would make Your Party less, not more, democratic than even today’s Labour Party, warns Carla Roberts. Plus: the first reports from branches",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/class-composition-in-a-snapshot/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/class-composition-in-a-snapshot/",
+   "title": "Class composition in a snapshot",
+   "date": "2025-08-21",
+   "lead": "We must get beyond abstract dogmas and mere impressionism. Not that official statistics give us easy answers. In his opening article Mike Macnair outlines the different classes in the 2020s",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/fighting-spirit-renewed/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/fighting-spirit-renewed/",
+   "title": "Fighting spirit renewed",
+   "date": "2025-08-21",
+   "lead": "This year was dominated by the themes of communist unity and the likely opportunities following the launch of Corbyn’s Your Party. Ian Spencer reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/abomination-of-imperialist-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/abomination-of-imperialist-war/",
+   "title": "Abomination of imperialist war",
+   "date": "2025-08-21",
+   "lead": "Séamus Ó Muadaigh reviews Mark O’Connor (director) Amongst the wolves (currently streaming on Prime Video)",
+   "lead_source": "editorial",
+   "authors": [
+    "Séamus Ó Muadaigh"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "reviews": "Reviews"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/an-opposition-that-serves/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/an-opposition-that-serves/",
+   "title": "An opposition that serves",
+   "date": "2025-08-21",
+   "lead": "Iran’s Reform Front ignores the ongoing war and genocide in Gaza, the threats posed by the US and Israel and effectively buys into western propaganda over the nuclear question, argues Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/online-communist-forum-sunday-august-24-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/online-communist-forum-sunday-august-24-5pm/",
+   "title": "Online Communist Forum, Sunday August 24 5pm",
+   "date": "2025-08-21",
+   "lead": "Report from the MUG delegation - the August 8-10 DSA convention in Chicago",
+   "lead_source": "excerpt",
+   "authors": [
+    "Marxist Unity Group"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1549/back-with-new-tasks/": {
+   "url": "https://weeklyworker.co.uk/worker/1549/back-with-new-tasks/",
+   "title": "Back with new tasks",
+   "date": "2025-08-21",
+   "lead": "Let me start with some very good news following the Weekly Worker’s three-week summer break. Thanks to some excellent donations at the end of last month, we shot past the £2,750 target for July by £680! Well done, everybody - just what we needed to help contain our ever-growing…",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
