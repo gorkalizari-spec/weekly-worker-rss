@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1797343682,
+   "checked": 1797455577,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797410464,
+   "checked": 1797455577,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3359,6 +3359,104 @@
     },
     "https://weeklyworker.co.uk/worker/1547/open-debate/": {
      "signature": "55a30fcafe000c0f40a90c27",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1546/": {
+   "checked": 1797455577,
+   "details_checked": 1797455577,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1546/still-waiting-for-jeremy/": {
+     "signature": "e578c7fea875bbd6650b9f1f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/letters/": {
+     "signature": "438fae7c1e68c36e8078af29",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/tony-blair-and-the-banality-of-evil/": {
+     "signature": "9b4cb87e77f2a39eb598785d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/defend-right-to-protest/": {
+     "signature": "c8c4f35eb88e7fe94cf99f12",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/get-back-to-the-talking/": {
+     "signature": "4b4bdfe71d8ad8834a873dda",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/civility-and-its-discontents/": {
+     "signature": "d823b2f3b64db37f1b2a6892",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/profitably-poisoned-cabins/": {
+     "signature": "d970afc4ddbd67c4e6e7abf8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/development-or-debt/": {
+     "signature": "9215ee7a8434aac032347f4b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/cashing-in-on-obesity-crisis/": {
+     "signature": "55e572e153142d6788f642ff",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/online-communist-forum-sunday-july-13-5pm/": {
+     "signature": "db6ac578f64e2399eb0aea8e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1546/standing-orders/": {
+     "signature": "85209a78a8ff50a0e2dadf49",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1545/": {
+   "checked": 1797455577,
+   "details_checked": 1797455577,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1545/well-done-kneecap-and-bob-vylan/": {
+     "signature": "8b67245bc9e7c246fabe5ce8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1545/letters/": {
+     "signature": "eada276e5a442b85ea4b21b4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1545/another-fine-mess/": {
+     "signature": "2c4c0e7365544e9176f28464",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1545/rising-middle-classes/": {
+     "signature": "d581bb4a7e5b95c5677f571c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1545/looking-back-at-the-12-day-war/": {
+     "signature": "1bb2f5eaa2a6bdce6a889609",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1545/one-step-back/": {
+     "signature": "997af7f15d77f39cdafa21f2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1545/after-mamdanis-victory/": {
+     "signature": "ea38f547ab67f33367b784fc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1545/online-communist-forum-sunday-july-6-5pm/": {
+     "signature": "6860a83eea6487c6773ba92b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1545/success/": {
+     "signature": "76db8e9a525dacdf9f3f05f3",
      "validators": {}
     }
    },
@@ -14725,6 +14823,337 @@
    "title": "Open debate",
    "date": "2025-07-17",
    "lead": "Thanks to all those who contributed to the Weekly Worker fighting fund this week - you’ve done a pretty good job. A useful £589 came our way, taking the running total for July up to £1,313.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/still-waiting-for-jeremy/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/still-waiting-for-jeremy/",
+   "title": "Still waiting for Jeremy",
+   "date": "2025-07-10",
+   "lead": "Factional differences in the Corbyn movement have been fought out in secret and then leaked to the bourgeois press. Both sides show not the least understanding of the transparency, democracy and programme that our class urgently needs, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/letters/",
+   "title": "Letters",
+   "date": "2025-07-10",
+   "lead": "Fascist attack; Transition truths; Transition nuance; Irrelevant?; Programme; Liquidate!; Bring it on!; Starmer out; Responsible",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul O’Keeffe",
+    "Andrew Northall",
+    "Mike Macnair",
+    "Jim Nelson",
+    "Martin Greenfield",
+    "Elise van der Doelen",
+    "Bruno Kretzschmar",
+    "Tony Clark",
+    "Louis Shawcross"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/tony-blair-and-the-banality-of-evil/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/tony-blair-and-the-banality-of-evil/",
+   "title": "Tony Blair and the banality of evil",
+   "date": "2025-07-10",
+   "lead": "BCG and the Tony Blair Institute have modelled plans for Israel to relocate Palestinians out of Gaza, a second Nakba, a war crime, for which all involved ought to be publicly tried and, if found guilty, suitably punished, says Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/defend-right-to-protest/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/defend-right-to-protest/",
+   "title": "Defend right to protest",
+   "date": "2025-07-10",
+   "lead": "Proscribing Palestine Action marks yet another attempt to silence those raising the alarm over the ongoing genocide in Gaza. Those MPs voting against an increasingly authoritarian government are to be congratulated, argues Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/get-back-to-the-talking/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/get-back-to-the-talking/",
+   "title": "Get back to the talking",
+   "date": "2025-07-10",
+   "lead": "Being in a majority is nicer than being in a minority, but without minorities accepting being in a minority, there can be no hope of meaningful communist unity. Scott Evans reports on the June 30 TAS meeting",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/civility-and-its-discontents/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/civility-and-its-discontents/",
+   "title": "Civility and its discontents",
+   "date": "2025-07-10",
+   "lead": "Lessons from Martin Luther and the Hobbesian demand for speech controls. Can we build a workable communist movement without ruthless truthfulness, even at the cost of giving offence? Paul Demarty thinks no",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/profitably-poisoned-cabins/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/profitably-poisoned-cabins/",
+   "title": "Profitably poisoned cabins",
+   "date": "2025-07-10",
+   "lead": "Jim Moody reviews Tristan Loraine and Sandra Skibsted (directors) This is your captain speaking (screened at 2025 Raindance Film Festival). Distribution awaited",
+   "lead_source": "editorial",
+   "authors": [
+    "Jim Moody"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "reviews": "Reviews"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/development-or-debt/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/development-or-debt/",
+   "title": "Development or debt",
+   "date": "2025-07-10",
+   "lead": "Trump did not bother sending anyone to the Seville development conference. Meanwhile, says Michael Roberts, the gap between rich and poor countries remains unchanged, and with aid cuts and growing debts billions face poverty, ill health and an avoidable death",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/cashing-in-on-obesity-crisis/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/cashing-in-on-obesity-crisis/",
+   "title": "Cashing in on obesity crisis",
+   "date": "2025-07-10",
+   "lead": "Weight loss drugs feature regularly in the media. They work in the short term, but what about the long term? And what about the side effects? James Linney looks at the background and provides the answers",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/online-communist-forum-sunday-july-13-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/online-communist-forum-sunday-july-13-5pm/",
+   "title": "Online Communist Forum, Sunday July 13 5pm",
+   "date": "2025-07-10",
+   "lead": "Wars in the Middle East and their global context",
+   "lead_source": "excerpt",
+   "authors": [
+    "Mohsen Shahmanesh"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1546/standing-orders/": {
+   "url": "https://weeklyworker.co.uk/worker/1546/standing-orders/",
+   "title": "Standing orders!",
+   "date": "2025-07-10",
+   "lead": "Thanks very much to all the comrades who contributed to the Weekly Worker fighting fund over the last seven days. I reported last week that we already had £286 after just two days, but now the £438 that came our way over the last week takes our running total for July up to £724…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/well-done-kneecap-and-bob-vylan/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/well-done-kneecap-and-bob-vylan/",
+   "title": "Well done Kneecap and Bob Vylan",
+   "date": "2025-07-03",
+   "lead": "Stand for solidarity, stand for unrestricted free speech. Anne McShane denounces the witch-hunting of brave artists who have dared use their music to protest against Israeli genocide in Gaza",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/letters/",
+   "title": "Letters",
+   "date": "2025-07-03",
+   "lead": "Green left; Not party time; Kautsky crisis; Socialism ASAP; Haste makes chaos; First phase links; Spart defence",
+   "lead_source": "editorial",
+   "authors": [
+    "Ansell Eade",
+    "Tony Greenstein",
+    "Gary Levi",
+    "Robin Cox",
+    "Moshé Machover",
+    "Usuf Zamir",
+    "Vincent David"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/another-fine-mess/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/another-fine-mess/",
+   "title": "Another fine mess",
+   "date": "2025-07-03",
+   "lead": "One year in and the Labour government is unpopular, divided and looking incompetent. Strange, given the huge majority and the careful selection process. Ian Spencer wonders who will get the blame",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/rising-middle-classes/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/rising-middle-classes/",
+   "title": "Rising middle classes?",
+   "date": "2025-07-03",
+   "lead": "Mike Macnair reviews Dan Evans A nation of shopkeepers: the unstoppable rise of the petty bourgeoisie Repeater Books, 325pp, £10.99",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/looking-back-at-the-12-day-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/looking-back-at-the-12-day-war/",
+   "title": "Looking back at the 12-day war",
+   "date": "2025-07-03",
+   "lead": "People rallied in defence of the country, not the regime. They complain about the lack of preparation, the incompetence and the shortages. Meanwhile, says Yassamine Mather, the foreign media remains clueless",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/one-step-back/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/one-step-back/",
+   "title": "One step back",
+   "date": "2025-07-03",
+   "lead": "Marx provided many lessons of how to draft programmes. However, they were not only about building unity around concrete aims: they were also about drawing clear lines of demarcation, says Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/after-mamdanis-victory/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/after-mamdanis-victory/",
+   "title": "After Mamdani’s victory",
+   "date": "2025-07-03",
+   "lead": "We should celebrate the triumph of a DSA member in New York City’s Democratic primary, argues Paul Demarty. But what this once again poses is the question of party control over representatives",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/online-communist-forum-sunday-july-6-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/online-communist-forum-sunday-july-6-5pm/",
+   "title": "Online Communist Forum, Sunday July 6 5pm",
+   "date": "2025-07-03",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1545/success/": {
+   "url": "https://weeklyworker.co.uk/worker/1545/success/",
+   "title": "Success!",
+   "date": "2025-07-03",
+   "lead": "Congratulations to all those comrades who helped us out at the end of June by collectively contributing no less than £715 in just four days! Brilliant!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
