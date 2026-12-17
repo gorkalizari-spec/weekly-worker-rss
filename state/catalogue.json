@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1797455577,
+   "checked": 1797545660,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797513876,
+   "checked": 1797545660,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3657,6 +3657,116 @@
     },
     "https://weeklyworker.co.uk/worker/1541/very-close-indeed/": {
      "signature": "789106b0784786946d3ccb52",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1614/": {
+   "checked": 1797545660,
+   "details_checked": 1797545660,
+   "complete": true,
+   "validators": {},
+   "items": {},
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1540/": {
+   "checked": 1797545660,
+   "details_checked": 1797545660,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1540/dark-forces-of-extraction/": {
+     "signature": "d5c8b845e832ad5347ecab74",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/letters/": {
+     "signature": "592b809e046f8f6b75bf0eb2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/patching-up-capitalism/": {
+     "signature": "93b325c8245cedcd56aae568",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/questions-of-communism/": {
+     "signature": "82029ed01cfdef9ad26aca57",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/not-a-bright-idea/": {
+     "signature": "713032b703d37260b95377ea",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/no-quick-return/": {
+     "signature": "ed987b35910005cd653eda64",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/trans-rights-and-open-polemic/": {
+     "signature": "d7d8cf057adf21eaca605785",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/kurdish-entanglements/": {
+     "signature": "167cc280e17772b09cd923ef",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/online-communist-forum-sunday-june-1-5pm/": {
+     "signature": "af4f28bb4a3ebdbc4ba216c8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1540/dont-let-us-down/": {
+     "signature": "56ac2be95c3c86b9abad49d1",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1539/": {
+   "checked": 1797545660,
+   "details_checked": 1797545660,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1539/silence-of-the-beeb/": {
+     "signature": "ebee3bd7f7515f5580c460da",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/letters/": {
+     "signature": "517fd1a21bc974d86b501186",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/death-by-degrees/": {
+     "signature": "afa00c14c85150f95b2da458",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/centuries-of-stalinism/": {
+     "signature": "b5d29eba28f33e42b28784d3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/red-lines-and-regional-gambits/": {
+     "signature": "f985fc389cc7c8013e6768a4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/everyone-wants-to-join/": {
+     "signature": "609e6dddb4fbc6e4ae0c5529",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/electoral-front-goes-national/": {
+     "signature": "8429e747b7b433a1b51554fe",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/gangs-of-glasgow/": {
+     "signature": "74c856c45b4b934a5ca18c69",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/starmer-among-strangers/": {
+     "signature": "f917a6b35729540cc6750720",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/online-communist-forum-sunday-may-25-5pm/": {
+     "signature": "7cc585558fa6e24a5de06494",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1539/unique-role/": {
+     "signature": "343cdc3ff6be75d9091cec68",
      "validators": {}
     }
    },
@@ -16045,6 +16155,348 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1540/dark-forces-of-extraction/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/dark-forces-of-extraction/",
+   "title": "Dark forces of extraction",
+   "date": "2025-05-29",
+   "lead": "Who are Scattered Spider and how do they do what they do? Paul Demarty investigates the recent spate of ransomware-attacks on top companies and the extreme fragility of global IT systems",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/letters/",
+   "title": "Letters",
+   "date": "2025-05-29",
+   "lead": "Monarch threat; Trans pedagogue; Reform supporter; Reform conscious; Hope at last!",
+   "lead_source": "editorial",
+   "authors": [
+    "Talal Hangari",
+    "Devon Laing",
+    "John Smithee",
+    "Carl Collins",
+    "Jim Nelson"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/patching-up-capitalism/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/patching-up-capitalism/",
+   "title": "Patching up capitalism",
+   "date": "2025-05-29",
+   "lead": "Rose-tinted images of the past were interspersed with absurd recipes for the future - Michael Roberts reports on a day spent with the ‘eminent’ members of the Progressive Economy Forum",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/questions-of-communism/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/questions-of-communism/",
+   "title": "Questions of communism",
+   "date": "2025-05-29",
+   "lead": "What is the relationship between socialism and communism? Can socialism be built in a single country? Mike Macnair continues his exploration of the transition from capitalism",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/not-a-bright-idea/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/not-a-bright-idea/",
+   "title": "Not a bright idea",
+   "date": "2025-05-29",
+   "lead": "An unwillingness - or inability - to deal with the root causes of the climate crisis has resulted in a frantic search for technological fixes. However, argues Jack Conrad, that comes with all manner of dangers",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/no-quick-return/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/no-quick-return/",
+   "title": "No quick return",
+   "date": "2025-05-29",
+   "lead": "Billionaires, the rich, the upper sections of the middle classes, are disproportionately responsible for the degradation of the ecosystem. However, even if we put an end to capitalism tomorrow it would still take generations to restore the damage already done, argues Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/trans-rights-and-open-polemic/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/trans-rights-and-open-polemic/",
+   "title": "Trans rights and open polemic",
+   "date": "2025-05-29",
+   "lead": "We are obliged to fight opportunism in all its varieties. To avoid that fight is a form of opportunism in itself. Ian Spencer reports on the May 25 aggregate",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "gender-sexuality": "Gender & sexuality"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/kurdish-entanglements/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/kurdish-entanglements/",
+   "title": "Kurdish entanglements",
+   "date": "2025-05-29",
+   "lead": "Laying down arms and dissolving the PKK has been hailed by some optimists as a ‘victory’. Yassamine Mather strongly disagrees and instead sees the defeat of the Kurdish people both in Turkey and Syria",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/online-communist-forum-sunday-june-1-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/online-communist-forum-sunday-june-1-5pm/",
+   "title": "Online Communist Forum, Sunday June 1 5pm",
+   "date": "2025-05-29",
+   "lead": "Israel is genocidal and the US and UK are complicit - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1540/dont-let-us-down/": {
+   "url": "https://weeklyworker.co.uk/worker/1540/dont-let-us-down/",
+   "title": "Don’t let us down",
+   "date": "2025-05-29",
+   "lead": "With just three days remaining in May, we’re still £200 short of our £2,750 monthly fighting fund target. In other words, please help us out if you can, as soon as you read this!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/silence-of-the-beeb/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/silence-of-the-beeb/",
+   "title": "Silence of the Beeb",
+   "date": "2025-05-22",
+   "lead": "Israel is using food as a weapon of war. Despite recent token gestures, the Gazan population faces starvation. David Lammy huffs and puffs but allows the export of arms to continue. As for Donald Trump, says Ian Spencer, he is more interested in real-estate deals",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/letters/",
+   "title": "Letters",
+   "date": "2025-05-22",
+   "lead": "Transition debate; Stalin praise; Kneecap; Long game",
+   "lead_source": "editorial",
+   "authors": [
+    "Billy Clark",
+    "Andrew Northall",
+    "Elijah Traven",
+    "John Smithee"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/death-by-degrees/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/death-by-degrees/",
+   "title": "Death by degrees",
+   "date": "2025-05-22",
+   "lead": "It is not just Netanyahu and his far right coalition government. Ethnic cleansing and genocide are built into the DNA of the Zionist project. And, of course, the British state is fully complicit, explains Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/centuries-of-stalinism/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/centuries-of-stalinism/",
+   "title": "Centuries of Stalinism?",
+   "date": "2025-05-22",
+   "lead": "What is the nature of the transition from capitalism to communism? In the first of a series, Mike Macnair begins with the ideas of the 1950s Fourth International and how ‘official communists’ see things today",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy",
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/red-lines-and-regional-gambits/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/red-lines-and-regional-gambits/",
+   "title": "Red lines and regional gambits",
+   "date": "2025-05-22",
+   "lead": "Trump’s visit to the Middle East garnered all manner of mega-sized business deals. However, unspoken, in the background, there were two looming issues, Gaza and the US-Iran nuclear talks. Yassamine Mather looks at the likelihood of an agreement",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/everyone-wants-to-join/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/everyone-wants-to-join/",
+   "title": "Everyone wants to join",
+   "date": "2025-05-22",
+   "lead": "While Corbyn and his trusted aides prepare to launch yet another soft left party, the SWP acts as foot soldiers … including for born-again Green leftie, Zack Polanski. Carla Roberts reports from Sheffield",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "socialist-workers-party": "Socialist Workers Party",
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/electoral-front-goes-national/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/electoral-front-goes-national/",
+   "title": "Electoral front goes national",
+   "date": "2025-05-22",
+   "lead": "Victorian Socialists are establishing franchises across the country. Marcus Strom looks at the background, the manoeuvring, the programmatic poverty - but welcomes the formation of the Communist Platform",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "global-left": "Global left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/gangs-of-glasgow/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/gangs-of-glasgow/",
+   "title": "Gangs of Glasgow",
+   "date": "2025-05-22",
+   "lead": "What lies behind the current upsurge in violence? Scott Evans looks at the history, the drugs trade - and commends the policy of harm-reduction and professional supervision when it comes to drug use",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "drugs": "Drugs"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/starmer-among-strangers/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/starmer-among-strangers/",
+   "title": "Starmer among strangers",
+   "date": "2025-05-22",
+   "lead": "Conceivably, Sir Keir’s anti-migrant bile might be a cynical manoeuvre. The real target could well be not Reform, but the beleaguered Tories. Setting up a straight Labour-Reform fight at the next general election would, so the calculation goes, see a sure Labour victory. Paul Demarty investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/online-communist-forum-sunday-may-25-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/online-communist-forum-sunday-may-25-5pm/",
+   "title": "Online Communist Forum, Sunday May 25 5pm",
+   "date": "2025-05-22",
+   "lead": "Thinking about the transition from capitalism to communism",
+   "lead_source": "excerpt",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1539/unique-role/": {
+   "url": "https://weeklyworker.co.uk/worker/1539/unique-role/",
+   "title": "Unique role",
+   "date": "2025-05-22",
+   "lead": "After exactly three weeks, we have raised £1,792 towards the Weekly Worker fighting fund target for May of £2,750. Yes, we still have 10 days to go, as I write, but bringing home the £958 we need before the end of the month is not something to be taken for granted.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -17819,6 +18271,7 @@
   }
  },
  "known": [
+  "https://weeklyworker.co.uk/worker/1614/",
   "https://weeklyworker.co.uk/worker/1613/",
   "https://weeklyworker.co.uk/worker/1612/",
   "https://weeklyworker.co.uk/worker/1611/",
