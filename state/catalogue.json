@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1797410464,
+   "checked": 1797513876,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797487511,
+   "checked": 1797513876,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3555,6 +3555,108 @@
     },
     "https://weeklyworker.co.uk/worker/1543/make-up-leeway/": {
      "signature": "ca863ea3f29cc67f63859988",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1542/": {
+   "checked": 1797513876,
+   "details_checked": 1797513876,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1542/learning-some-elementary-russian/": {
+     "signature": "baf97a30f566b17171e3e88f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/letters/": {
+     "signature": "85afd88a65eac4eb5500ebc1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/a-city-occupied/": {
+     "signature": "198ca70703ff3196522696a1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/turning-back-the-clock/": {
+     "signature": "0867b30944157482a0edab3d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/bancor-and-trade-imbalances/": {
+     "signature": "8367d384d835b5ed88598cd0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/socialisms-have-prevented-communism/": {
+     "signature": "bf5045d813f952623018caf5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/pro-palestine-symbolism/": {
+     "signature": "e1b40948ad6527352170a8eb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/full-pay-restoration/": {
+     "signature": "499b11aa6b36f26fd2f44543",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/online-communist-forum-sunday-june-15-5pm/": {
+     "signature": "a9cdc7758c2f8c5a9770b386",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1542/step-on-the-gas/": {
+     "signature": "fe135a9d906a3fcb56b92f26",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1541/": {
+   "checked": 1797513876,
+   "details_checked": 1797513876,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1541/capitalism-as-a-star-fort/": {
+     "signature": "3fa9c989a5cab3e87703511b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/letters/": {
+     "signature": "5eda9e3e4cddcb538bcf1515",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/putting-things-on-hold/": {
+     "signature": "311b32a6fc729b644a377842",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/collaboration-yes-opportunism-no/": {
+     "signature": "8e71d4744f777fa490c2122d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/philosophy-in-the-ordinary-world/": {
+     "signature": "755a7f9e916be3378600eece",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/defeat-or-victory/": {
+     "signature": "ceed35e0a218d67a7a07ed0d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/food-used-as-bait/": {
+     "signature": "9e44c78332c9a3373c271eb8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/soviet-strategy-and-class-collaboration/": {
+     "signature": "ce8aae513d85fb5910a17492",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/have-the-localists-won/": {
+     "signature": "cc01df20fd7106f085268047",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/online-communist-forum-sunday-june-8-5pm/": {
+     "signature": "1b650b28ceb5ccd0685d5750",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1541/very-close-indeed/": {
+     "signature": "789106b0784786946d3ccb52",
      "validators": {}
     }
    },
@@ -15588,6 +15690,351 @@
    "title": "Make up leeway",
    "date": "2025-06-19",
    "lead": "Unfortunately we are still quite a way behind with the Weekly Worker fighting fund for June. The target is, of course, £2,750 per month, but, as things stand, we’ve received just £1,123 - well under halfway there with almost two thirds of the month gone.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/learning-some-elementary-russian/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/learning-some-elementary-russian/",
+   "title": "Learning some elementary Russian",
+   "date": "2025-06-12",
+   "lead": "Worthwhile unity can only be forged around a democratically agreed programme. But that necessarily involves minorities accepting majority votes. Demanding that majorities discard their programme and compromise on their principles is a non-starter, says Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/letters/",
+   "title": "Letters",
+   "date": "2025-06-12",
+   "lead": "Elaboration; Critical points; Draft theses; RCP’s growth?; CPBer’s advice; Slander?; Apostles’ creed",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather",
+    "Martin Greenfield",
+    "Mike Macnair",
+    "John Kelly",
+    "Andrew Northall",
+    "Bruno Kretzschmar",
+    "David Douglass"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/a-city-occupied/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/a-city-occupied/",
+   "title": "A city occupied",
+   "date": "2025-06-12",
+   "lead": "Donald Trump’s escalation of repression in Los Angeles serves to distract from recent embarrassments, but also displays the violence at the heart of the constitutional order, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/turning-back-the-clock/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/turning-back-the-clock/",
+   "title": "Turning back the clock",
+   "date": "2025-06-12",
+   "lead": "No-one has the right not to be offended. The conviction of Hamit Coskun for burning the Koran is to revive the blasphemy laws by the back door. Not something the left should support, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/bancor-and-trade-imbalances/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/bancor-and-trade-imbalances/",
+   "title": "Bancor and trade imbalances",
+   "date": "2025-06-12",
+   "lead": "Can massive surpluses and massive deficits be ironed out by the simple device of yet another international bureaucracy? Michael Roberts pours scorn on the idea",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nature-of-crisis": "Nature of crisis",
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/socialisms-have-prevented-communism/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/socialisms-have-prevented-communism/",
+   "title": "Socialisms have prevented communism",
+   "date": "2025-06-12",
+   "lead": "Peter Kennedy, a member of Talking About Socialism, responds to Mike Macnair. Obviously what he writes represents his own take on the contemporary situation and historic issues",
+   "lead_source": "editorial",
+   "authors": [
+    "Peter Kennedy"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/pro-palestine-symbolism/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/pro-palestine-symbolism/",
+   "title": "Pro-Palestine symbolism",
+   "date": "2025-06-12",
+   "lead": "Rival demonstrations brought large numbers on to the streets of Cork. Some want to drape themselves in the Irish tricolour, others raise the red flag of internationalism. Anne McShane reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "europe": "Europe",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/full-pay-restoration/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/full-pay-restoration/",
+   "title": "Full pay restoration",
+   "date": "2025-06-12",
+   "lead": "Will resident doctors vote for another round of pay strikes? Richard Galen looks at the complex issues involved in the upcoming membership ballot",
+   "lead_source": "editorial",
+   "authors": [
+    "Richard Galen"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/online-communist-forum-sunday-june-15-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/online-communist-forum-sunday-june-15-5pm/",
+   "title": "Online Communist Forum, Sunday June 15 5pm",
+   "date": "2025-06-12",
+   "lead": "Britain continues to facilitate Israel’s death machine - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1542/step-on-the-gas/": {
+   "url": "https://weeklyworker.co.uk/worker/1542/step-on-the-gas/",
+   "title": "Step on the gas",
+   "date": "2025-06-12",
+   "lead": "Readers will recall that we narrowly failed (by just £3!) to reach our new £1,750 fighting fund target in May, but, to be honest, the way things stand at the moment, we’re way behind the going rate for June.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/capitalism-as-a-star-fort/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/capitalism-as-a-star-fort/",
+   "title": "Capitalism as a star fort",
+   "date": "2025-06-05",
+   "lead": "The system might be in decline, but it has a whole complex of defence works available to it. Mike Macnair completes his three-part series on the transition from capitalism to communism",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/letters/",
+   "title": "Letters",
+   "date": "2025-06-05",
+   "lead": "Trans anger; Trans identity; Trans error; Reform outrage",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair",
+    "Martin Greenfield",
+    "Sean Carter",
+    "Dave Douglass"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/putting-things-on-hold/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/putting-things-on-hold/",
+   "title": "Putting things on hold",
+   "date": "2025-06-05",
+   "lead": "Talking About Socialism has written this letter to the CPGB and the pro-talks faction of Prometheus, suspending our talks",
+   "lead_source": "editorial",
+   "authors": [
+    "Edmund Potts",
+    "Nick Wrack"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/collaboration-yes-opportunism-no/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/collaboration-yes-opportunism-no/",
+   "title": "Collaboration, yes; opportunism, no",
+   "date": "2025-06-05",
+   "lead": "Programme is central. We have taken many years fashioning, discussing and fine-tuning. It would be the crassest opportunism to abandon what we have achieved. Jack Conrad replies for the CPGB",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/philosophy-in-the-ordinary-world/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/philosophy-in-the-ordinary-world/",
+   "title": "Philosophy in the ordinary world",
+   "date": "2025-06-05",
+   "lead": "Alasdair MacIntyre died on May 21 2025. Though journeying from Calvinism to Marxism and then, finally, to Catholicism, he retained a gut commitment to the working class. Paul Demarty offers a critical appreciation of an extraordinary mind that opened so many doors",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/defeat-or-victory/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/defeat-or-victory/",
+   "title": "Defeat or victory?",
+   "date": "2025-06-05",
+   "lead": "Erdoğan is not interested in democracy or Kurdish national rights. Arguably, the PKK’s guerrilla war served his interests. Esen Uslu puts the case for class politics and exploiting legal opportunities. However, if you talk of ‘defeat’, must you support the resumption of armed struggle?",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/food-used-as-bait/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/food-used-as-bait/",
+   "title": "Food used as bait",
+   "date": "2025-06-05",
+   "lead": "Israel is starving the Gazan population to ready them for mass expulsion, warns Eddie Ford. After that it will be the West Bank and then the Arab-Palestinian population in ‘Israel proper’",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/soviet-strategy-and-class-collaboration/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/soviet-strategy-and-class-collaboration/",
+   "title": "Soviet strategy and class collaboration",
+   "date": "2025-06-05",
+   "lead": "Having declared capitalist collapse imminent, there was a 180-degree about turn. Yassamine Mather looks at the origins and defeats resulting from the popular front",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/have-the-localists-won/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/have-the-localists-won/",
+   "title": "Have the ‘localists’ won?",
+   "date": "2025-06-05",
+   "lead": "Jeremy Corbyn’s project puts on display an embarrassing apolitical hotchpotch of moralistic waffle, but not everyone has given up on the fight for a ‘proper party’. Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/online-communist-forum-sunday-june-8-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/online-communist-forum-sunday-june-8-5pm/",
+   "title": "Online Communist Forum, Sunday June 8 5pm",
+   "date": "2025-06-05",
+   "lead": "Party and programme: lessons of Bolshevism - followed by discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1541/very-close-indeed/": {
+   "url": "https://weeklyworker.co.uk/worker/1541/very-close-indeed/",
+   "title": "Very close indeed!",
+   "date": "2025-06-05",
+   "lead": "Would you believe it? In May we fell short of the Weekly Worker fighting fund monthly target of £2,750 - by exactly £3. Not quite a success, but not really a failure either!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
