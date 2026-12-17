@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1796872741,
+   "checked": 1797487511,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797455577,
+   "checked": 1797487511,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3457,6 +3457,104 @@
     },
     "https://weeklyworker.co.uk/worker/1545/success/": {
      "signature": "76db8e9a525dacdf9f3f05f3",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1544/": {
+   "checked": 1797487511,
+   "details_checked": 1797487511,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1544/carnival-of-the-oppressed/": {
+     "signature": "32968a7c7ec273cdcb52f2cc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/letters/": {
+     "signature": "f4d4ba23a70260cfda666e7e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/privileged-information-leaks/": {
+     "signature": "d639242738aac9ebd068ef69",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/completely-different-foundations/": {
+     "signature": "582c87540758c6da889843bb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/scientists-warn-of-peril/": {
+     "signature": "878224511823998b0618705e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/order-of-the-day/": {
+     "signature": "f57cc73c144ce25f4a1cbf7a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/war-genocide-and-ceasefire/": {
+     "signature": "688055632feb2d9b77514d54",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/besieged-battered-and-badly-led/": {
+     "signature": "d4ae5a29d5729ea39c4cdfc1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/nowhere-else-to-go/": {
+     "signature": "4c1bb80c6f50c5fcbaf8b6ea",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/online-communist-forum-sunday-june-29-5pm/": {
+     "signature": "f412c07aa4af101228ae3e2d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1544/it-can-be-done/": {
+     "signature": "4827306ec2724c7e7129bd69",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1543/": {
+   "checked": 1797487511,
+   "details_checked": 1797487511,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1543/devouring-the-prey-and-drinking-the-blood-of-the-s/": {
+     "signature": "fbfcbbaf89d9c37d359771cf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1543/letters/": {
+     "signature": "10ce120686d79354762acb48",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1543/cheap-pageantry-for-birthday-boy/": {
+     "signature": "8dbba5d297c2034cffac4740",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1543/game-set-and-match/": {
+     "signature": "a14809f95a58d1a2d00d45b2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1543/peering-into-the-darkness/": {
+     "signature": "2d5538726ae3653f6f46b5ad",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1543/zionisms-dual-war-aims/": {
+     "signature": "842e6b2a7bf6bf08383b418d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1543/build-working-class-resistance/": {
+     "signature": "8e72181b974f51e17ad13765",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1543/online-communist-forum-sunday-june-22-5pm/": {
+     "signature": "5fb155d61c0ec77df56bbaee",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1543/make-up-leeway/": {
+     "signature": "ca863ea3f29cc67f63859988",
      "validators": {}
     }
    },
@@ -15154,6 +15252,342 @@
    "title": "Success!",
    "date": "2025-07-03",
    "lead": "Congratulations to all those comrades who helped us out at the end of June by collectively contributing no less than £715 in just four days! Brilliant!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/carnival-of-the-oppressed/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/carnival-of-the-oppressed/",
+   "title": "Carnival of the oppressed",
+   "date": "2025-06-26",
+   "lead": "Midsummer day’s 350,000-strong Palestine demonstration in London was a defiant, disciplined protest against genocide, war and an increasingly repressive British state, writes Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/letters/",
+   "title": "Letters",
+   "date": "2025-06-26",
+   "lead": "Broad frontism; Embargo; Ditch Labour; Fantasy lunch; SPGB reforms; MacIntyre claims; Well is dry; Buy my book",
+   "lead_source": "editorial",
+   "authors": [
+    "Baris Graham",
+    "John Wake",
+    "John Price",
+    "Elijah Traven",
+    "Adam Buick",
+    "Paul Demarty",
+    "Carl Collins",
+    "David J Douglass"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/privileged-information-leaks/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/privileged-information-leaks/",
+   "title": "Privileged information leaks",
+   "date": "2025-06-26",
+   "lead": "Everything is happening in secret. But secrets have a habit of being told. Meanwhile, yet another deadline has come and gone, reports Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "socialist-workers-party": "Socialist Workers Party"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/completely-different-foundations/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/completely-different-foundations/",
+   "title": "Completely different foundations",
+   "date": "2025-06-26",
+   "lead": "As with now, the economic significance and politics of the middle classes was being hotly debated among socialists back in the 1890s. Some claimed their growth as disproving Marxism. Others could only see proletarianisation. Ben Lewis has translated a highly pertinent passage from Karl Kautsky’s Anti-Bernstein (1899), which offers still valuable insights. Mike Macnair provides the introduction",
+   "lead_source": "editorial",
+   "authors": [
+    "Ben Lewis",
+    "Karl Kautsky",
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/scientists-warn-of-peril/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/scientists-warn-of-peril/",
+   "title": "Scientists warn of peril",
+   "date": "2025-06-26",
+   "lead": "Heat can be a bigger killer than floods and storms. Within three years we could pass the symbolic 1.5°C limit, but we do not need technological fixes that might well make things worse, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/order-of-the-day/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/order-of-the-day/",
+   "title": "Order of the day",
+   "date": "2025-06-26",
+   "lead": "There is much common ground on the revolutionary left in Turkey when it comes to Israel’s attack on Iran. However, Esen Uslu shows that there are distinguishing fault lines too",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/war-genocide-and-ceasefire/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/war-genocide-and-ceasefire/",
+   "title": "War, genocide and ceasefire",
+   "date": "2025-06-26",
+   "lead": "Iranian left - within the country and without - must facilitate, encourage and take full advantage of any loosening of the ayatollahs' grip, through an immediate programme designed to defend the lives and interests of the broad mass of the population. A statement of the CPGB Provisional Central Committee",
+   "lead_source": "editorial",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/besieged-battered-and-badly-led/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/besieged-battered-and-badly-led/",
+   "title": "Besieged, battered and badly led",
+   "date": "2025-06-26",
+   "lead": "Even before the bombing, Iran was an economic wreck. Years of sanctions and endemic corruption have produced poverty for millions. Michael Roberts describes a failed state",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/nowhere-else-to-go/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/nowhere-else-to-go/",
+   "title": "Nowhere else to go",
+   "date": "2025-06-26",
+   "lead": "Donald Trump’s decision to attack Iran was a predictable betrayal of his pitch to voters. But, asks Paul Demarty, who else are they to vote for? Especially when it comes to elections, memories are short",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/online-communist-forum-sunday-june-29-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/online-communist-forum-sunday-june-29-5pm/",
+   "title": "Online Communist Forum, Sunday June 29 5pm",
+   "date": "2025-06-26",
+   "lead": "‘Daddy’ Trump has Nato kowtowing - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1544/it-can-be-done/": {
+   "url": "https://weeklyworker.co.uk/worker/1544/it-can-be-done/",
+   "title": "It can be done!",
+   "date": "2025-06-26",
+   "lead": "I was beginning to feel a little downhearted in the first few days of this week, because not very much in the shape of donations to the Weekly Worker fighting fund was coming our way.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/devouring-the-prey-and-drinking-the-blood-of-the-s/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/devouring-the-prey-and-drinking-the-blood-of-the-s/",
+   "title": "Devouring the prey and drinking the blood of the slain",
+   "date": "2025-06-19",
+   "lead": "Netanyahu is bent on death, destruction and gore. Donald Trump gave the green light - that much is obvious. Now he has approved attack plans and is demanding ‘unconditional surrender’. Jack Conrad presents the communist alternative to capitalist barbarism and war",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/letters/",
+   "title": "Letters",
+   "date": "2025-06-19",
+   "lead": "Democracy; Humpty Dumpty; Evidence?; New party; Insights; Omission; Apolitical!; Hamas support?",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair",
+    "Sean Carter",
+    "Dr Christopher Kaczor",
+    "Anthony Furia",
+    "Vin Wynne",
+    "Paul O’Keeffe",
+    "Tam Dean Burn",
+    "Nik Barstow"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/cheap-pageantry-for-birthday-boy/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/cheap-pageantry-for-birthday-boy/",
+   "title": "Cheap pageantry for birthday boy",
+   "date": "2025-06-19",
+   "lead": "‘No Kings’ vs ‘Big beautiful parade’. America is not in imminent danger of one-man dictatorship, but the authoritarianism of Trump’s regime is all too evident, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy",
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/game-set-and-match/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/game-set-and-match/",
+   "title": "Game, set and match",
+   "date": "2025-06-19",
+   "lead": "Ditching auto-Labourism results from strategic bankruptcy, not strategic reorientation. Eddie Ford turns his eyes onto the ‘official communists’ and their abrupt change of line",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/peering-into-the-darkness/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/peering-into-the-darkness/",
+   "title": "Peering into the darkness",
+   "date": "2025-06-19",
+   "lead": "Yassamine Mather questions the western nuclear bomb narrative, discounts the chances of managed regime change and insists that Israel’s war is not only against the regime. Millions of ordinary Iranians are in danger and must be defended",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/zionisms-dual-war-aims/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/zionisms-dual-war-aims/",
+   "title": "Zionism’s dual war aims",
+   "date": "2025-06-19",
+   "lead": "Netanyahu has been wanting to attack Iran for years. Now that the war with Iran has begun, he can finish the job in Gaza and the West Bank, warns Moshé Machover",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/build-working-class-resistance/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/build-working-class-resistance/",
+   "title": "Build working class resistance",
+   "date": "2025-06-19",
+   "lead": "Arms shipments to and from Israel are being blocked in many countries - an example that trade unions in Britain can be won to follow. There is no time to lose, says Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/online-communist-forum-sunday-june-22-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/online-communist-forum-sunday-june-22-5pm/",
+   "title": "Online Communist Forum, Sunday June 22 5pm",
+   "date": "2025-06-19",
+   "lead": "Why we defend the peoples of Iran - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1543/make-up-leeway/": {
+   "url": "https://weeklyworker.co.uk/worker/1543/make-up-leeway/",
+   "title": "Make up leeway",
+   "date": "2025-06-19",
+   "lead": "Unfortunately we are still quite a way behind with the Weekly Worker fighting fund for June. The target is, of course, £2,750 per month, but, as things stand, we’ve received just £1,123 - well under halfway there with almost two thirds of the month gone.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
