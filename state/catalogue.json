@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1797513876,
+   "checked": 1797631745,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797598741,
+   "checked": 1797631745,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4004,6 +4004,100 @@
     },
     "https://weeklyworker.co.uk/worker/1535/another-grand-needed/": {
      "signature": "fdfe01e4dfcb2164bfebf1e4",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1534/": {
+   "checked": 1797631745,
+   "details_checked": 1797631745,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1534/life-death-and-resurrection/": {
+     "signature": "b9baacff2353a90343fa7b17",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1534/letters/": {
+     "signature": "268da50fcb1f289651634a12",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1534/white-coats-red-blood/": {
+     "signature": "ff1fdd58ea24c2018299c534",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1534/breaking-with-playing-dead/": {
+     "signature": "1596eec5dd0bedeec00306a8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1534/jaw-jaw-flipside-of-war-war/": {
+     "signature": "901aa35ab48ed0d54ed4f938",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1534/socialism-and-star-power/": {
+     "signature": "9758651a5e72d3fbe57bb595",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1534/online-communist-forum-sunday-april-20-5pm/": {
+     "signature": "4d6e2df665b9d20f1f6d9b89",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1534/below-par/": {
+     "signature": "1147af7da3a935dbdf1cf1a9",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1533/": {
+   "checked": 1797631745,
+   "details_checked": 1797631745,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1533/unity-in-three-parts/": {
+     "signature": "b341841dffbb071c3b88ec21",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/letters/": {
+     "signature": "6a26d38eba14ea279b781654",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/articulate-attack-dog/": {
+     "signature": "2456c98d6a4d52640fe625fa",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/rediscovering-our-words/": {
+     "signature": "124b4f76d7b429a32e09abd8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/recession-threats-loom/": {
+     "signature": "04908a9bb35945bb0cbdbc09",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/capitalism-with-chinese-characteristics/": {
+     "signature": "906f8096915cdcad9bdc1de3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/vanishing-capitalists/": {
+     "signature": "b9c8b07d229ddfbb3118dee7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/striking-a-nerve/": {
+     "signature": "780832ef2a9b7196f7f5f48f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/squaring-the-circle/": {
+     "signature": "a2de84e3b9f9af9fe848194f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/online-communist-forum-sunday-april-13-5pm/": {
+     "signature": "d27cf36f1b0ed097db8e343a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1533/we-need-your-help/": {
+     "signature": "25ac87f724d04c870b8867b9",
      "validators": {}
     }
    },
@@ -17542,6 +17636,319 @@
    "title": "Another grand needed!",
    "date": "2025-04-24",
    "lead": "As expected, the Weekly Worker fighting fund running total for April shot up over the last week - thanks, in particular to two brilliant three-figure transfers from comrades SK and PM.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1534/life-death-and-resurrection/": {
+   "url": "https://weeklyworker.co.uk/worker/1534/life-death-and-resurrection/",
+   "title": "Life, death and resurrection",
+   "date": "2025-04-17",
+   "lead": "Easter Sunday is the most important date in the Christian calendar. After a short life packed full of miracles, their man-god died an agonising death on a Roman cross - only to rise, three days later, from Hades, born again. But, asks Jack Conrad, what about the real, flesh-and-blood Jesus?",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1534/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1534/letters/",
+   "title": "Letters",
+   "date": "2025-04-18",
+   "lead": "Celebrate; No transition; Truth and justice; Mike’s coalition?; Stalinist democrat; Steel and coal",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Russell",
+    "Adam Buick",
+    "Carl Collins",
+    "Andrew Northall",
+    "Tony Clark",
+    "David Douglass"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1534/white-coats-red-blood/": {
+   "url": "https://weeklyworker.co.uk/worker/1534/white-coats-red-blood/",
+   "title": "White coats, red blood",
+   "date": "2025-04-17",
+   "lead": "Mass killing in Gaza is but a prelude to ethnic cleansing. And, aided and abetted by the US and UK, Israeli forces are committing war crimes against Palestinian medical personnel with complete impunity, writes Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1534/breaking-with-playing-dead/": {
+   "url": "https://weeklyworker.co.uk/worker/1534/breaking-with-playing-dead/",
+   "title": "Breaking with playing dead",
+   "date": "2025-04-17",
+   "lead": "How to respond to Trump’s whirlwind of tariffs, chaos and oppression? Democrats have their ‘Hands Off’ protests. Bernie Sanders and Alexandria Ocasio-Cortez their ‘Fight Oligarchy’ tour. Matt Strupp and Ben Lenz of the Marxist Unity Group want independent socialist organisation",
+   "lead_source": "editorial",
+   "authors": [
+    "Ben Lenz",
+    "Matthew Strupp"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1534/jaw-jaw-flipside-of-war-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1534/jaw-jaw-flipside-of-war-war/",
+   "title": "Jaw-jaw flipside of war-war",
+   "date": "2025-04-17",
+   "lead": "US-Iran negotiations appear to have gone well. Leave aside Israel, there has been a positive response across the Middle East. Even the EU, China and Russia are happy. So, asks Yassamine Mather, what could possibly go wrong?",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1534/socialism-and-star-power/": {
+   "url": "https://weeklyworker.co.uk/worker/1534/socialism-and-star-power/",
+   "title": "Socialism and star power",
+   "date": "2025-04-17",
+   "lead": "Owen Jones gets it wrong: the bourgeois media’s idea of leadership offers the left no shortcut to power, argues Paul Demarty. We need a party that is democratic, principled and mass",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1534/online-communist-forum-sunday-april-20-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1534/online-communist-forum-sunday-april-20-5pm/",
+   "title": "Online Communist Forum, Sunday April 20 5pm",
+   "date": "2025-04-17",
+   "lead": "Mike Macnair gives his judgement on the Supreme Court ruling on the legal definition of ‘woman’ - followed by discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "gender-sexuality": "Gender & sexuality"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1534/below-par/": {
+   "url": "https://weeklyworker.co.uk/worker/1534/below-par/",
+   "title": "Below par",
+   "date": "2025-04-17",
+   "lead": "As readers will know, because of rising costs we have been obliged to increase not only our subscription prices, but the monthly target for the Weekly Worker fighting fund.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/unity-in-three-parts/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/unity-in-three-parts/",
+   "title": "Unity in three parts",
+   "date": "2025-04-10",
+   "lead": "When it comes to Forging Communist Unity, acceptance is vital, agreement is not. Thomas West reports on Mike Macnair’s opening to the April 6 CPGB aggregate of members, candidate members and invited visitors",
+   "lead_source": "editorial",
+   "authors": [
+    "Thomas West"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/letters/",
+   "title": "Letters",
+   "date": "2025-04-10",
+   "lead": "Liquidate into RS21; Depressing attack; Trotsky fanboy; Wartime flip; Whose interests?; Zionist Passover",
+   "lead_source": "editorial",
+   "authors": [
+    "Koen de Kooter",
+    "Pete Gregson",
+    "Gerry Downing",
+    "Graham Durham",
+    "Louis Shawcross",
+    "John Davidson"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/articulate-attack-dog/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/articulate-attack-dog/",
+   "title": "Articulate attack dog",
+   "date": "2025-04-10",
+   "lead": "Despite being from a troubled background, JD Vance found the help of some very rich friends. Mike Belbin looks at the ideas, compromises and ambitions of the US vice president",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Belbin"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/rediscovering-our-words/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/rediscovering-our-words/",
+   "title": "Rediscovering our words",
+   "date": "2025-04-10",
+   "lead": "Communist unity needs solid programmatic foundations if it is going to succeed. Towards that end, Jack Conrad says that we need to return to our common language to overcome common misunderstandings",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/recession-threats-loom/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/recession-threats-loom/",
+   "title": "Recession threats loom",
+   "date": "2025-04-10",
+   "lead": "Where is the full-scale US-China trade war taking the world? Michael Roberts looks at the likely outcome when it comes to the headline inflation, output and productivity stats",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/capitalism-with-chinese-characteristics/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/capitalism-with-chinese-characteristics/",
+   "title": "Capitalism with Chinese characteristics",
+   "date": "2025-04-10",
+   "lead": "The US-China trade war has seen both tit-for-tat tariffs and a strategic attempt to shift away from any reliance on the American market. Yassamine Mather gives her take on current dilemmas and the socio‑economic nature of the People’s Republic",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "united-states": "United States",
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/vanishing-capitalists/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/vanishing-capitalists/",
+   "title": "Vanishing capitalists?",
+   "date": "2025-04-10",
+   "lead": "Mike Macnair reviews A Hanton Vassal state: how America runs Britain Swift Press 2024, pp298, £12.99",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/striking-a-nerve/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/striking-a-nerve/",
+   "title": "Striking a nerve",
+   "date": "2025-04-10",
+   "lead": "Jim Moody reviews Philip Barantini (director) Adolescence Netflix, limited season (four episodes)",
+   "lead_source": "editorial",
+   "authors": [
+    "Jim Moody"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/squaring-the-circle/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/squaring-the-circle/",
+   "title": "Squaring the circle",
+   "date": "2025-04-10",
+   "lead": "SWP tops flip-flop between left syndicalism and electoral opportunism, says Paul Demarty - sometimes too quickly for hapless editors to keep up",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/online-communist-forum-sunday-april-13-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/online-communist-forum-sunday-april-13-5pm/",
+   "title": "Online Communist Forum, Sunday April 13 5pm",
+   "date": "2025-04-10",
+   "lead": "Marxist Unity Group in the United States reports on Trump and the recent spate of anti-Trump protests sweeping the country",
+   "lead_source": "excerpt",
+   "authors": [
+    "Marxist Unity Group"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1533/we-need-your-help/": {
+   "url": "https://weeklyworker.co.uk/worker/1533/we-need-your-help/",
+   "title": "We need your help",
+   "date": "2025-04-10",
+   "lead": "Our April fighting fund received a healthy boost this week with the brilliant £100 donation from AC. Excellent stuff, comrade! Other bank transfers/standing orders came our way from BO (£35), CG, DV and NH (£30 each), JD (£20), RD (£12), IS and SM (£10 each).",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
