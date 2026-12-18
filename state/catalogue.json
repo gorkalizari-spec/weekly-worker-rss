@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1797487511,
+   "checked": 1797598741,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797572131,
+   "checked": 1797598741,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -3910,6 +3910,100 @@
     },
     "https://weeklyworker.co.uk/worker/1537/up-your-payment/": {
      "signature": "13f6c0ee7a13d757fc68e9fb",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1536/": {
+   "checked": 1797598741,
+   "details_checked": 1797598741,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1536/communism-and-trans-liberation/": {
+     "signature": "86723c4caef243ce884dabbc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1536/letters/": {
+     "signature": "b52acbe1edbddeabf27f6754",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1536/state-of-the-art-genocide/": {
+     "signature": "da1a7fca16bccbc923e43107",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1536/no-anarcho-capitalist-quick-fix/": {
+     "signature": "3a3f09fdbe360b6fc6aa17a6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1536/following-the-sign-of-the-zigzag/": {
+     "signature": "910130cacbcf5ee3a51c72ab",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1536/weathering-the-tariff-storm/": {
+     "signature": "57c4d6d49e8bd639f35e0916",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1536/one-union-to-another/": {
+     "signature": "a11eb1f8b4ba761327631524",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1536/online-communist-forum-sunday-may-4-5pm/": {
+     "signature": "c9f71afd234da9fc38320e49",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1536/brilliant-stuff/": {
+     "signature": "4bd05f504642f30bbac620f0",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1535/": {
+   "checked": 1797598741,
+   "details_checked": 1797598741,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1535/case-of-judicial-usurpation/": {
+     "signature": "d86ad5fcac4ce95b8ff6ba1b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/letters/": {
+     "signature": "7fd691413ddbdf8a19a1eabd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/whats-the-point/": {
+     "signature": "a962c93fbdad580e87402e27",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/lies-damned-lies-and-viruses/": {
+     "signature": "c895bdb1d5247bc8b661aa7e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/death-of-an-absolute-monarch/": {
+     "signature": "55239edae2a30d6dd45c2646",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/netanyahu-is-rebuffed/": {
+     "signature": "394935e6686c781744b3b1fd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/rise-of-dev-gen-z/": {
+     "signature": "604cd978a16ca961bd7282dc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/maga-versus-harvard/": {
+     "signature": "fdcd430d9b7472e3529f45fb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/online-communist-forum-sunday-april-27-5pm/": {
+     "signature": "847ff2b501789ce9ec1cb267",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1535/another-grand-needed/": {
+     "signature": "fdfe01e4dfcb2164bfebf1e4",
      "validators": {}
     }
    },
@@ -17135,6 +17229,319 @@
    "title": "Up your payment",
    "date": "2025-05-08",
    "lead": "After last month’s brilliant success in shooting through our £2,750 monthly target on the last day of April, I wonder if we can do the same thing in May - only this time giving ourselves a few days to spare!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/communism-and-trans-liberation/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/communism-and-trans-liberation/",
+   "title": "Communism and trans liberation",
+   "date": "2025-05-01",
+   "lead": "Judges at the UK Supreme Court unanimously ruled that a woman is defined by biological sex under equalities law - an integral part of the conservative backlash against trans people. In response Mike Macnair was delegated to produce a set of draft theses",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "gender-sexuality": "Gender & sexuality"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/letters/",
+   "title": "Letters",
+   "date": "2025-05-01",
+   "lead": "Sad state SWP; Irrelevant unity; Backward ideas; Ignorant trope; Genuine solidarity; Sex changing; Hamas out, out …; Defend Wrack",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul O’Keeffe",
+    "Tony Greenstein",
+    "John Smithee",
+    "Mike Macnair",
+    "ACS",
+    "Louis Shawcross",
+    "Jim Nelson",
+    "Sean Carter"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/state-of-the-art-genocide/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/state-of-the-art-genocide/",
+   "title": "State-of-the-art genocide",
+   "date": "2025-05-01",
+   "lead": "The revelation of Microsoft’s complicity in Israel’s Gaza massacre is merely the latest evidence that big tech is entirely dependent on the state, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/no-anarcho-capitalist-quick-fix/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/no-anarcho-capitalist-quick-fix/",
+   "title": "No anarcho-capitalist quick-fix",
+   "date": "2025-05-01",
+   "lead": "Milei came to power promising to transform the Argentinian economy. He has overseen high unemployment, great poverty levels and the granting of more loans. But, says Michael Roberts, the IMF is happy",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "finance-capital": "Finance capital"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/following-the-sign-of-the-zigzag/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/following-the-sign-of-the-zigzag/",
+   "title": "Following the sign of the zigzag",
+   "date": "2025-05-01",
+   "lead": "Peter Taaffe died on April 23 2025. While there can be no doubt about his dedication to what he understood by socialism, there was little or nothing consistent, when it came to his strategic ideas. In many ways, argues Jack Conrad, he embodied all that is wrong with today’s confessional sects",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/weathering-the-tariff-storm/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/weathering-the-tariff-storm/",
+   "title": "Weathering the tariff storm",
+   "date": "2025-05-01",
+   "lead": "Beijing is making great play of the opportunities for its capitalists, as the country attempts to shift away from reliance on the US market. Meanwhile, writes Yassamine Mather, the working class faces absolute exploitation with overtime and excessive hours",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/one-union-to-another/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/one-union-to-another/",
+   "title": "One union to another",
+   "date": "2025-05-01",
+   "lead": "Matt Wrack has been the target of a nasty smear campaign. The obvious problem, as far as his critics are concerned, is that he represents militant trade unionism. However, our movement needs radical democracy, including in its trade unions, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "imperialism-war": "Imperialism & War"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/online-communist-forum-sunday-may-4-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/online-communist-forum-sunday-may-4-5pm/",
+   "title": "Online Communist Forum, Sunday May 4 5pm",
+   "date": "2025-05-01",
+   "lead": "Trump’s first 100 days - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1536/brilliant-stuff/": {
+   "url": "https://weeklyworker.co.uk/worker/1536/brilliant-stuff/",
+   "title": "Brilliant stuff!",
+   "date": "2025-05-01",
+   "lead": "What a fantastic week for the Weekly Worker fighting fund. Last week I reported that we still needed to raise over £1,000 in exactly seven days to reach our £2,750 target for April and - would you believe it? - no less than £1,148 came our way!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/case-of-judicial-usurpation/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/case-of-judicial-usurpation/",
+   "title": "Case of judicial usurpation",
+   "date": "2025-04-24",
+   "lead": "The Supreme Court decision on the legal definition of ‘woman’ poses more questions than it answers, but there can be no doubt that it marks a huge victory for the Tory Party and the rightwing media, says Mike Macnair",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/letters/",
+   "title": "Letters",
+   "date": "2025-04-24",
+   "lead": "Trans women; Irreconcilable; Hamas out; Valued comrade; Great man",
+   "lead_source": "editorial",
+   "authors": [
+    "Amy Wilhelm",
+    "Robin Cox",
+    "Daniel Lazare",
+    "David Douglass",
+    "Gregor Gall"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/whats-the-point/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/whats-the-point/",
+   "title": "What’s the point?",
+   "date": "2025-04-24",
+   "lead": "It was going to be the left electoral alternative. But the SWP soon found itself with no takers. Then the back peddling began, leaving We Demand Change as a completely pointless exercise, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/lies-damned-lies-and-viruses/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/lies-damned-lies-and-viruses/",
+   "title": "Lies, damned lies and viruses",
+   "date": "2025-04-24",
+   "lead": "Trump is determined to use every propaganda weapon against China, so, argues Ian Spencer, it is time, once again, to blame it for the Covid-19 pandemic",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "imperialism-war": "Imperialism & War"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/death-of-an-absolute-monarch/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/death-of-an-absolute-monarch/",
+   "title": "Death of an absolute monarch",
+   "date": "2025-04-24",
+   "lead": "Pope Francis liked to parade his simple life, his identification with the poor and downtrodden. But, shows Jack Conrad, he turned a blind eye to mass killing and presided over a fabulously wealthy and thoroughly compromised institution",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/netanyahu-is-rebuffed/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/netanyahu-is-rebuffed/",
+   "title": "Netanyahu is rebuffed",
+   "date": "2025-04-24",
+   "lead": "Israel wants Iran attacked, degraded and broken. But the latest US-Iran talks make it clear who is in charge, argues Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/rise-of-dev-gen-z/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/rise-of-dev-gen-z/",
+   "title": "Rise of DEV-GEN Z",
+   "date": "2025-04-24",
+   "lead": "University students and high school students have taken the lead. Workers too have moved into action. Esen Uslu reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/maga-versus-harvard/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/maga-versus-harvard/",
+   "title": "MAGA versus Harvard",
+   "date": "2025-04-24",
+   "lead": "With America’s oldest university offering token resistance to the attacks of the Trump administration, Paul Demarty looks at academic freedom and the parlous state of higher education",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/online-communist-forum-sunday-april-27-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/online-communist-forum-sunday-april-27-5pm/",
+   "title": "Online Communist Forum, Sunday April 27 5pm",
+   "date": "2025-04-24",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1535/another-grand-needed/": {
+   "url": "https://weeklyworker.co.uk/worker/1535/another-grand-needed/",
+   "title": "Another grand needed!",
+   "date": "2025-04-24",
+   "lead": "As expected, the Weekly Worker fighting fund running total for April shot up over the last week - thanks, in particular to two brilliant three-figure transfers from comrades SK and PM.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
