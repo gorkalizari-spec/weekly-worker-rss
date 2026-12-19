@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1797598741,
+   "checked": 1797715673,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797683310,
+   "checked": 1797715673,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4290,6 +4290,112 @@
     },
     "https://weeklyworker.co.uk/worker/1529/increase-in-subs/": {
      "signature": "ea6a2b37c0331d1da1db214e",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1528/": {
+   "checked": 1797715673,
+   "details_checked": 1797715673,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1528/theatre-of-cruelty/": {
+     "signature": "1c1afa3621343f469cdf9c4f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/letters/": {
+     "signature": "bd4ac44ca73ccaf2ea311cf3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/searching-for-the-master-key/": {
+     "signature": "b7fd4ff87574321b07a10c74",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/operating-on-a-hunch/": {
+     "signature": "90d55e2c62766e978ec9dfef",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/very-essence-of-marxism/": {
+     "signature": "362136c96ad2eddf4929d95c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/a-very-english-possibilist/": {
+     "signature": "64f877e7b211c333044a0141",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/struggles-in-the-cathedral/": {
+     "signature": "be5ff5d4b4d9d9a4367d3c3b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/ending-armed-resistance/": {
+     "signature": "354f5e21df6cc67979f4a5f9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/abdullah-ocalans-statement/": {
+     "signature": "d33841ed5662df34057c0e4f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/online-communist-forum-sunday-march-9-5pm/": {
+     "signature": "bcaa28e6b3b942be7322efef",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1528/one-more-time/": {
+     "signature": "3063f966e4d598046da661c1",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1527/": {
+   "checked": 1797715673,
+   "details_checked": 1797715673,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1527/sober-realities-and-future-prospects/": {
+     "signature": "68f225311a878e0386419945",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/letters/": {
+     "signature": "8f58b12bcd06f36afeadc30a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/cpgb-perspectives-for-2025/": {
+     "signature": "95e1800d0e3c3c9d8cda9357",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/programmatic-starting-point/": {
+     "signature": "3c628e599b5931b090ad0ae7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/from-powerhouse-to-powderkeg/": {
+     "signature": "b1e6d3f9f0d13a10e9eb4f81",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/rebels-without-a-clue/": {
+     "signature": "6cbb0b3317e6bc3676c3b5d0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/three-rs-and-no-arts/": {
+     "signature": "58b773c633b0c224f3751fc3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/just-a-dash-of-insurrection/": {
+     "signature": "52f839c626216efbe9da41d6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/great-expectations/": {
+     "signature": "818ef3311cf03dea1b4c0b32",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/online-communist-forum-sunday-march-2-5pm/": {
+     "signature": "a223613620dfc149b489f4ea",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1527/urgent-help/": {
+     "signature": "4f2bf0755114a369644229ba",
      "validators": {}
     }
    },
@@ -18775,6 +18881,366 @@
    "title": "Increase in subs!",
    "date": "2025-03-13",
    "lead": "Last week I mentioned that this will be the last month when the Weekly Worker fighting fund target is £2,250. And now we have agreed that the monthly target, beginning in April, will be £2,750 - in other words, an increase of £500.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/theatre-of-cruelty/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/theatre-of-cruelty/",
+   "title": "Theatre of cruelty",
+   "date": "2025-03-06",
+   "lead": "Zelensky’s humiliation in the Oval Office was a cynical setup. But for that we should be grateful, says Eddie Ford, as it lifted the curtain on what normally happens behind closed doors",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/letters/",
+   "title": "Letters",
+   "date": "2025-03-06",
+   "lead": "Insult culture; Phases scheme; Word order; Transitional road; Learn, learn ...",
+   "lead_source": "editorial",
+   "authors": [
+    "Alien John",
+    "Scott Evans",
+    "Moshé Machover",
+    "Robin Cox",
+    "Paul Cooper"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/searching-for-the-master-key/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/searching-for-the-master-key/",
+   "title": "Searching for the master key",
+   "date": "2025-03-06",
+   "lead": "Trump’s administration promises to release files on John F Kennedy, Jeffrey Epstein and others - but so far substance is lacking. Paul Demarty delves into the role of pseudo-disclosures in the American mind",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/operating-on-a-hunch/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/operating-on-a-hunch/",
+   "title": "Operating on a hunch",
+   "date": "2025-03-06",
+   "lead": "The International Socialist tradition is nowadays characterised by an almost pathological fear of adopting a programme. Yet without a comprehensive, fully worked-out programme there is every chance of falling into opportunist incoherence, argues Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/very-essence-of-marxism/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/very-essence-of-marxism/",
+   "title": "Very essence of Marxism",
+   "date": "2025-03-06",
+   "lead": "Mike Macnair reviews Bruno Leipold Citizen Marx: republicanism and the formation of Karl Marx’s social and political thought Princeton University Press, 2024, pp418, £32",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/a-very-english-possibilist/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/a-very-english-possibilist/",
+   "title": "A very English possibilist",
+   "date": "2025-03-06",
+   "lead": "Steve Freeman of the Republican Labour Education Forum dismisses the idea of a mass Communist Party as utterly utopian. Instead he proposes a Commonwealth Party",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/struggles-in-the-cathedral/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/struggles-in-the-cathedral/",
+   "title": "Struggles in the cathedral",
+   "date": "2025-03-06",
+   "lead": "Overproduction in the knowledge economy, zero-hour contracts and a funding crisis. Peter Kennedy puts his faith in ‘transitional demands’ and breaking the labour movement from the chimerical aim of ‘advancing human capital’",
+   "lead_source": "editorial",
+   "authors": [
+    "Peter Kennedy"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/ending-armed-resistance/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/ending-armed-resistance/",
+   "title": "Ending armed resistance",
+   "date": "2025-03-06",
+   "lead": "There is a new phase opening up along with new challenges. Esen Uslu explains the call for the PKK to lay down arms and dissolve itself in favour of ‘normal’ political activity",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/abdullah-ocalans-statement/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/abdullah-ocalans-statement/",
+   "title": "Abdullah Öcalan’s statement",
+   "date": "2025-03-06",
+   "lead": "The PKK was born in the 20th century - the century of the most intense violence in history, two world wars, real socialism and the cold war environment around the world, the denial of the Kurdish reality and the prohibitions on freedoms, especially expression.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Abdullah Öcalan"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/online-communist-forum-sunday-march-9-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/online-communist-forum-sunday-march-9-5pm/",
+   "title": "Online Communist Forum, Sunday March 9 5pm",
+   "date": "2025-03-06",
+   "lead": "Jack Conrad reports on the politics of the week and Yassamine Mather talks about the 100th anniversary of Reza Khan declaring himself king of Persia",
+   "lead_source": "excerpt",
+   "authors": [
+    "Jack Conrad",
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1528/one-more-time/": {
+   "url": "https://weeklyworker.co.uk/worker/1528/one-more-time/",
+   "title": "One more time!",
+   "date": "2025-03-06",
+   "lead": "Would you believe it? We failed to reach our £2,250 fighting fund target for February by exactly £1! But I’m not going to be too upset. After all, with just two days still to go, our running total stood at just £1,796 - in other words, we were £454 short.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/sober-realities-and-future-prospects/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/sober-realities-and-future-prospects/",
+   "title": "Sober realities and future prospects",
+   "date": "2025-02-27",
+   "lead": "Mainstream politics continues to move to the right, and that has dragged the opportunist left ever further to the right too. However there are some positive developments. Paul Cooper reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Cooper"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/letters/",
+   "title": "Letters",
+   "date": "2025-02-27",
+   "lead": "Toxic warrior; Stalinist minority; SPGB minority; Non-political?; War profiteer",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans",
+    "Andrew Northall",
+    "Ansell Eade",
+    "Jim Nelson",
+    "Louis Shawcroft"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/cpgb-perspectives-for-2025/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/cpgb-perspectives-for-2025/",
+   "title": "CPGB perspectives for 2025",
+   "date": "2025-02-27",
+   "lead": "1. We live in the epoch of the transition from global capitalism to global communism. However, nowhere is the working class in a position to take power. That has produced and continues to produce all manner of futile attempts at short cuts, negative anticipations, strange dead-…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/programmatic-starting-point/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/programmatic-starting-point/",
+   "title": "Programmatic starting point",
+   "date": "2025-02-27",
+   "lead": "Without a comprehensive, fully worked-out programme, our party will have no chance of taking coherent form, guarding against opportunism or navigating the road to socialism, argues Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/from-powerhouse-to-powderkeg/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/from-powerhouse-to-powderkeg/",
+   "title": "From powerhouse to powderkeg",
+   "date": "2025-02-27",
+   "lead": "AfD was the big winner but Die Linke got a real boost too. Carla Roberts does not rate the chances of the centre holding for much longer",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/rebels-without-a-clue/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/rebels-without-a-clue/",
+   "title": "Rebels without a clue",
+   "date": "2025-02-27",
+   "lead": "It’s all well and good being a dangerous, dissident rightist - but what if you win? Paul Demarty looks at the strange goings-on at the Alliance for Responsible Citizenship",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism",
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/three-rs-and-no-arts/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/three-rs-and-no-arts/",
+   "title": "Three Rs and no arts",
+   "date": "2025-02-27",
+   "lead": "Rather than being trained to be wage slaves, Eddie Ford argues that we should demand the right to develop ourselves as fully rounded human beings",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/just-a-dash-of-insurrection/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/just-a-dash-of-insurrection/",
+   "title": "Just a dash of insurrection",
+   "date": "2025-02-27",
+   "lead": "Pat Taylor reviews Daniel Fish, Elektra, Duke of York’s Theatre, London, until April 12",
+   "lead_source": "editorial",
+   "authors": [
+    "Pat Taylor"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "womens-liberation": "Women's liberation"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/great-expectations/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/great-expectations/",
+   "title": "Great expectations",
+   "date": "2025-02-27",
+   "lead": "One of the greatest achievements of capitalism is rising average life expectancy in developed countries. This has begun to stall, not because we have reached an upper limit - well, not yet, suggests Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/online-communist-forum-sunday-march-2-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/online-communist-forum-sunday-march-2-5pm/",
+   "title": "Online Communist Forum, Sunday March 2 5pm",
+   "date": "2025-02-27",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1527/urgent-help/": {
+   "url": "https://weeklyworker.co.uk/worker/1527/urgent-help/",
+   "title": "Urgent help",
+   "date": "2025-02-27",
+   "lead": "As expected, the Weekly Worker fighting fund received a big boost this week, following the very poor start to the month.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
