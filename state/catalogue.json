@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1797545660,
+   "checked": 1797683310,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797657965,
+   "checked": 1797683310,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4196,6 +4196,100 @@
     },
     "https://weeklyworker.co.uk/worker/1531/into-the-swing-of-things/": {
      "signature": "6f2cb17ab0304b7f2db50c7e",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1530/": {
+   "checked": 1797683310,
+   "details_checked": 1797683310,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1530/notes-on-america/": {
+     "signature": "092623a663de7e1283120172",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/letters/": {
+     "signature": "237d791e8b517a351ae0823e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/bigger-and-better/": {
+     "signature": "6657b86a97a95d868657607b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/sturgeon-no-more/": {
+     "signature": "28dd38d9e3b4f0e6cab4d46f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/monistic-and-materialist/": {
+     "signature": "342abe174fc03a8f4baad3b2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/the-snowball-effect/": {
+     "signature": "b1b9bbfd5d7c7861ed52508e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/saluting-those-who-went-before/": {
+     "signature": "0763910286a3bbe5b467104d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/divine-right-of-ceos/": {
+     "signature": "7db04ec1c8edc1131a7f0773",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/online-communist-forum-sunday-march-23-5pm/": {
+     "signature": "3c261f01aa6f38f4f61d690c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1530/we-need-your-help/": {
+     "signature": "cbbd6b5e5894de197d338907",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1529/": {
+   "checked": 1797683310,
+   "details_checked": 1797683310,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1529/trump-greenlights-ethnic-cleansing/": {
+     "signature": "a90e73512e5649b174dc1865",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1529/letters/": {
+     "signature": "a52ec4c6593cb53c33fa773a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1529/whats-in-a-name/": {
+     "signature": "cbebc558b40ac60529195d77",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1529/getting-down-to-details/": {
+     "signature": "d7d4c27f483c0455995b80d2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1529/still-riding-high/": {
+     "signature": "7301942d6180be0d32752d3a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1529/a-century-of-illusions/": {
+     "signature": "e61ae430ba7c783d32a58515",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1529/big-trouble-in-little-england/": {
+     "signature": "478668983a15325aab246232",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1529/online-communist-forum-sunday-march-16-5pm/": {
+     "signature": "bb935c8d5b187245f67482e5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1529/increase-in-subs/": {
+     "signature": "ea6a2b37c0331d1da1db214e",
      "validators": {}
     }
    },
@@ -18372,6 +18466,315 @@
    "title": "Into the swing of things",
    "date": "2025-03-28",
    "lead": "There are now just a few days left before we increase both our subscription charges and the Weekly Worker fighting fund target. Starting on April 1, the monthly subscription for UK readers will be £8 and for those overseas £14, while the monthly fund target will be £2,750.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/notes-on-america/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/notes-on-america/",
+   "title": "Notes on America",
+   "date": "2025-03-20",
+   "lead": "Donald Trump’s administration is contemplating a grand reordering of global finance and trade. Europe will suffer, but, argues Jack Conrad, China is the main target",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/letters/",
+   "title": "Letters",
+   "date": "2025-03-20",
+   "lead": "Censorship; CPGB and SPEW; Two parties; Why ‘official’?",
+   "lead_source": "editorial",
+   "authors": [
+    "Norman Thomas",
+    "Joseph O’Connor Meldau",
+    "Steve Freeman",
+    "Elijah Traven"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/bigger-and-better/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/bigger-and-better/",
+   "title": "Bigger and better",
+   "date": "2025-03-20",
+   "lead": "Carla Roberts looks forward to comradely debate and discussion, not least around the communist fusion process. Book now",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/sturgeon-no-more/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/sturgeon-no-more/",
+   "title": "Sturgeon no more",
+   "date": "2025-03-20",
+   "lead": "Talented, personable, politically astute and, in the end, a complete failure. Scott Evans looks at the rise and fall of Scotland’s former first minister",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/monistic-and-materialist/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/monistic-and-materialist/",
+   "title": "Monistic and materialist",
+   "date": "2025-03-20",
+   "lead": "Michael Roberts reviews MEG Smith and T Hayslip Thinking systematics: critical-dialectical reasoning for a perilous age and a case for socialism Nova Scotia 2024, pp356, £21",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "reviews": "Reviews"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/the-snowball-effect/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/the-snowball-effect/",
+   "title": "The snowball effect",
+   "date": "2025-03-20",
+   "lead": "Mike Macnair details the long and difficult road to the 1875 Gotha congress of the ‘Eisenacher’ SDAP and ‘Lassallean’ ADAV. With unity there was an organisational take-off and an ability to survive harsh state repression",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/saluting-those-who-went-before/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/saluting-those-who-went-before/",
+   "title": "Saluting those who went before",
+   "date": "2025-03-20",
+   "lead": "There were plenty of illusions, but there can be no disguising the courage. Yassamine Mather pays tribute to the women who took up the cause of the working class and fought for revolution",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/divine-right-of-ceos/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/divine-right-of-ceos/",
+   "title": "Divine right of CEOs",
+   "date": "2025-03-20",
+   "lead": "What explains the dominance of the ‘tech right’? Paul Demarty traces the ideological evolution of the Silicon Valley oligarchs from new-age woo to the hard right",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/online-communist-forum-sunday-march-23-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/online-communist-forum-sunday-march-23-5pm/",
+   "title": "Online Communist Forum, Sunday March 23 5pm",
+   "date": "2025-03-20",
+   "lead": "Israel unleashes yet more horror in Gaza: political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1530/we-need-your-help/": {
+   "url": "https://weeklyworker.co.uk/worker/1530/we-need-your-help/",
+   "title": "We need your help",
+   "date": "2025-03-20",
+   "lead": "As regular readers will know, this is the last month when our fighting fund target will be £2,250. A huge increase in our costs has meant that, as well as raising the subscription charge from April, we’re also adding £500 to the Weekly Worker fund target: in other words, up to…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/trump-greenlights-ethnic-cleansing/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/trump-greenlights-ethnic-cleansing/",
+   "title": "Trump greenlights ethnic cleansing",
+   "date": "2025-03-13",
+   "lead": "As Zionists triumphantly talk of Palestine being on the ‘threshold of the gates of hell’ and ‘absolute victory’, Jack Conrad presents the communist strategy for winning the Israeli-Jewish working class",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/letters/",
+   "title": "Letters",
+   "date": "2025-03-13",
+   "lead": "Words, words …; Dictatorship; Lucy Letby; Mighty fallen; Home truths",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad",
+    "Tony Clark",
+    "Kate Klein",
+    "Paul O’Keeffe",
+    "Paul Demarty"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/whats-in-a-name/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/whats-in-a-name/",
+   "title": "What’s in a name?",
+   "date": "2025-03-13",
+   "lead": "Toby Abse reports on Rifondazione Comunista’s desperate attempts to re-enter parliament and the illusions it is fostering in the Bric countries as a source of peace",
+   "lead_source": "editorial",
+   "authors": [
+    "Toby Abse"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "european-left": "European left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/getting-down-to-details/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/getting-down-to-details/",
+   "title": "Getting down to details",
+   "date": "2025-03-13",
+   "lead": "Our first face-to-face meeting took place on March 8. The aim was to find out where we agreed and where we disagreed. Mike Macnair reports on Forging Communist Unity",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/still-riding-high/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/still-riding-high/",
+   "title": "Still riding high",
+   "date": "2025-03-13",
+   "lead": "Despite all the mainstream expectations, China has not sunk into recession. The reason, argues Michael Roberts, is the economic plan, which guides both state and private enterprises. But what can it do about those US tariffs?",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nature-of-crisis": "Nature of crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/a-century-of-illusions/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/a-century-of-illusions/",
+   "title": "A century of illusions",
+   "date": "2025-03-13",
+   "lead": "Royalist fortunes hinge on Donald Trump, but also on promoting the personality cult of Reza Khan. Yassamine Mather looks at the rise and fall of a mountebank",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/big-trouble-in-little-england/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/big-trouble-in-little-england/",
+   "title": "Big trouble in Little England",
+   "date": "2025-03-13",
+   "lead": "Though riding high in the polls, Reform UK has been plunged into recriminations. Paul Demarty assesses the party’s prospects after the Rupert Lowe affair",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/online-communist-forum-sunday-march-16-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/online-communist-forum-sunday-march-16-5pm/",
+   "title": "Online Communist Forum, Sunday March 16 5pm",
+   "date": "2025-03-13",
+   "lead": "Tariff wars - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1529/increase-in-subs/": {
+   "url": "https://weeklyworker.co.uk/worker/1529/increase-in-subs/",
+   "title": "Increase in subs!",
+   "date": "2025-03-13",
+   "lead": "Last week I mentioned that this will be the last month when the Weekly Worker fighting fund target is £2,250. And now we have agreed that the monthly target, beginning in April, will be £2,750 - in other words, an increase of £500.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
