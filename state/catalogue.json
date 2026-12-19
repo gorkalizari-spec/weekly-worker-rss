@@ -2508,53 +2508,53 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797545660,
+   "checked": 1797657965,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
    "items": {
-    "https://weeklyworker.co.uk/worker/1613/our-vital-role/": {
-     "signature": "397a5c88d66c66f387b7835a",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1613/online-communist-forum-sunday-december-13-5pm/": {
-     "signature": "ea59b4b49401793f9dcb886e",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1613/cure-the-virus-of-capitalism/": {
-     "signature": "26ea5a67b90c661a461bef55",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1613/information-needs-to-be-free/": {
-     "signature": "4b8ce6e7878fa35f8fdf8864",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1613/surviving-all-setbacks-and-defeats/": {
-     "signature": "d60f7c9ca92423859b3fa554",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1613/the-poverty-of-development/": {
-     "signature": "90d5af00a542473950451811",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1613/neither-war-nor-peace/": {
-     "signature": "7f4463fc120aeb7cd8553a69",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1613/greener-shade-of-capital/": {
-     "signature": "f3dde9350ee81139ae9f7f91",
-     "validators": {}
-    },
-    "https://weeklyworker.co.uk/worker/1613/literatures-plague-of-slop/": {
-     "signature": "fdee23277f33f3fd6cb11a7d",
-     "validators": {}
-    },
     "https://weeklyworker.co.uk/worker/1613/vox-were-the-big-winners/": {
      "signature": "fccd4b7baeb74a2575d8a680",
      "validators": {}
     },
     "https://weeklyworker.co.uk/worker/1613/letters/": {
      "signature": "1a172faadb48fa10f7f3707e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/literatures-plague-of-slop/": {
+     "signature": "fdee23277f33f3fd6cb11a7d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/greener-shade-of-capital/": {
+     "signature": "f3dde9350ee81139ae9f7f91",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/neither-war-nor-peace/": {
+     "signature": "7f4463fc120aeb7cd8553a69",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/the-poverty-of-development/": {
+     "signature": "90d5af00a542473950451811",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/surviving-all-setbacks-and-defeats/": {
+     "signature": "d60f7c9ca92423859b3fa554",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/information-needs-to-be-free/": {
+     "signature": "4b8ce6e7878fa35f8fdf8864",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/cure-the-virus-of-capitalism/": {
+     "signature": "26ea5a67b90c661a461bef55",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/online-communist-forum-sunday-december-13-5pm/": {
+     "signature": "ea59b4b49401793f9dcb886e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1613/our-vital-role/": {
+     "signature": "397a5c88d66c66f387b7835a",
      "validators": {}
     }
    },
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797631745,
+   "checked": 1797657965,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4098,6 +4098,104 @@
     },
     "https://weeklyworker.co.uk/worker/1533/we-need-your-help/": {
      "signature": "25ac87f724d04c870b8867b9",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1532/": {
+   "checked": 1797657965,
+   "details_checked": 1797657965,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1532/a-sea-of-red-and-white/": {
+     "signature": "f8722be6a28db35fc178c418",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/letters/": {
+     "signature": "94e35ab99a3b9e0f0efc0f1b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/escalation-on-the-cards/": {
+     "signature": "a1719b216aadf923320392ed",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/from-swp-to-iranian-asset/": {
+     "signature": "2f754765d2e1c1c579f8e667",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/no-sign-of-spring/": {
+     "signature": "3ff8d5c5e263dce1d3a41b80",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/minimum-demands-are-maximal/": {
+     "signature": "f2125d92ebb7c6274ed9ad6a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/labourism-without-labour/": {
+     "signature": "3c2ff70d82f7f8a1bda8ab31",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/they-just-stopped/": {
+     "signature": "1572732447826d0fcd17929a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/online-communist-forum-sunday-april-6-5pm/": {
+     "signature": "c6b2d7403917e7f9f9870586",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1532/success/": {
+     "signature": "0e42a22ab0fdaf6e51a0d87d",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1531/": {
+   "checked": 1797657965,
+   "details_checked": 1797657965,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1531/zionism-opens-gates-of-hell/": {
+     "signature": "ed2d7541b3ff818cbd75f704",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/letters/": {
+     "signature": "d1b1ca72e18a33dc4f2a611f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/cancer-of-capitalism/": {
+     "signature": "fc61b8fe22dcd72849c6bc6a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/demise-of-nhs-england/": {
+     "signature": "8cac561ede88cbcdee220eed",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/three-presidential-ploys/": {
+     "signature": "1cb0e026a3c0e52990970b76",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/arms-and-the-greens/": {
+     "signature": "8417ef05363ae5fd2618f16b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/from-welfare-to-warfare/": {
+     "signature": "2344b5e42869cc3f605ae909",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/we-happy-few/": {
+     "signature": "d66b9f254e0f2bacd8c976c6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/online-communist-forum-sunday-march-30-5pm-bst/": {
+     "signature": "833c1fa08e3ee1b6e66aa498",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1531/into-the-swing-of-things/": {
+     "signature": "6f2cb17ab0304b7f2db50c7e",
      "validators": {}
     }
    },
@@ -17949,6 +18047,331 @@
    "title": "We need your help",
    "date": "2025-04-10",
    "lead": "Our April fighting fund received a healthy boost this week with the brilliant £100 donation from AC. Excellent stuff, comrade! Other bank transfers/standing orders came our way from BO (£35), CG, DV and NH (£30 each), JD (£20), RD (£12), IS and SM (£10 each).",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/a-sea-of-red-and-white/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/a-sea-of-red-and-white/",
+   "title": "A sea of red and white",
+   "date": "2025-04-03",
+   "lead": "It was to be a test of strength. As it was, some 2.2 million turned out in Istanbul’s Maltepe Park. Esen Uslu reports on the latest and biggest anti-regime protest yet",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/letters/",
+   "title": "Letters",
+   "date": "2025-04-03",
+   "lead": "SPEW and CPGB; Backward Arabs; Not clear; Stalin fanboy; Dermot’s Korea; State money",
+   "lead_source": "editorial",
+   "authors": [
+    "Joseph O’Connor Meldau",
+    "John Davidson",
+    "Archie Woodrow",
+    "Tony Clark",
+    "Dermot Hudson",
+    "David Lindsay"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/escalation-on-the-cards/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/escalation-on-the-cards/",
+   "title": "Escalation on the cards",
+   "date": "2025-04-03",
+   "lead": "After the exchange of letters, maximum pressure sanctions and the almost comical revelations of ‘Signalgate’, Yassamine Mather warns that Trump might soon give the green light for a punishment war against Iran",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/from-swp-to-iranian-asset/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/from-swp-to-iranian-asset/",
+   "title": "From SWP to Iranian asset",
+   "date": "2025-04-03",
+   "lead": "He calls for Iranian nukes and spouts anti-Semitic nonsense - but we should continue to fight for his right to free speech, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/no-sign-of-spring/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/no-sign-of-spring/",
+   "title": "No sign of spring",
+   "date": "2025-04-03",
+   "lead": "Cuts, cuts and more cuts. Michael Roberts examines Labour’s continuation of the last government’s programme of austerity, with one notable exception - spending on war",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/minimum-demands-are-maximal/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/minimum-demands-are-maximal/",
+   "title": "Minimum demands are maximal",
+   "date": "2025-04-03",
+   "lead": "Let us not understate our radicalism or drive ourselves into sterile propagandism. Mike Macnair reports on the latest meeting of Forging Communist Unity",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/labourism-without-labour/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/labourism-without-labour/",
+   "title": "Labourism without Labour",
+   "date": "2025-04-03",
+   "lead": "Strikes and streets are not the be-all and end-all of class politics, agrees Jack Conrad. But, when it comes to ‘We Demand Change’ and standing in elections, the SWP has nothing that resembles a principled programme",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/they-just-stopped/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/they-just-stopped/",
+   "title": "They just stopped",
+   "date": "2025-04-03",
+   "lead": "Just Stop Oil is shutting up shop, and declaring victory - but the truth is that it has been thoroughly and predictably defeated by the state, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/online-communist-forum-sunday-april-6-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/online-communist-forum-sunday-april-6-5pm/",
+   "title": "Online Communist Forum, Sunday April 6 5pm",
+   "date": "2025-04-03",
+   "lead": "Lawfare in the colours of France - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1532/success/": {
+   "url": "https://weeklyworker.co.uk/worker/1532/success/",
+   "title": "Success!",
+   "date": "2025-04-03",
+   "lead": "Let’s start the month with some very good news! Thanks largely to a brilliant contribution from Turkish activist AU, we went soaring past the Weekly Worker fighting fund target for March.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/zionism-opens-gates-of-hell/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/zionism-opens-gates-of-hell/",
+   "title": "Zionism opens gates of hell",
+   "date": "2025-03-28",
+   "lead": "The Palestinian masses are threatened by genocide and ethnic cleansing, but Israeli settler-colonialism is riven with profound contradictions and can be beaten. Jack Conrad outlines the communist plan",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/letters/",
+   "title": "Letters",
+   "date": "2025-03-28",
+   "lead": "Red-flag Zionism; Fascism undefined; Fascism looming; Die Linke votes; Who killed JFK?",
+   "lead_source": "editorial",
+   "authors": [
+    "Jonathan Scheerder",
+    "Rod Smith",
+    "Gerry Downing",
+    "Tina Becker",
+    "Andrew Northall"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/cancer-of-capitalism/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/cancer-of-capitalism/",
+   "title": "Cancer of capitalism",
+   "date": "2025-03-28",
+   "lead": "James Linney looks at the shocking effects of social inequality on health and life expectancy … and Labour’s austerity cuts can only make things worse",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/demise-of-nhs-england/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/demise-of-nhs-england/",
+   "title": "Demise of NHS England",
+   "date": "2025-03-28",
+   "lead": "The decision to scrap NHS England might look like a bureaucratic reorganisation, writes Ian Spencer, but public provision is about to be butchered by yet more privatisation",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/three-presidential-ploys/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/three-presidential-ploys/",
+   "title": "Three presidential ploys",
+   "date": "2025-03-28",
+   "lead": "While Erdoğan is ever more unpopular, the opposition is divided and the left is weak and demoralised. Esen Uslu reports on the aftermath of Ekrem İmamoğlu’s arrest",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/arms-and-the-greens/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/arms-and-the-greens/",
+   "title": "Arms and the Greens",
+   "date": "2025-03-28",
+   "lead": "Seeking ‘electoral credibility’, Australia’s Green Party has adopted nationalist militarism, writes Marcus Strom. Meanwhile what passes for the left peddles a combination of economism, pacifism and liberalism",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/from-welfare-to-warfare/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/from-welfare-to-warfare/",
+   "title": "From welfare to warfare",
+   "date": "2025-03-28",
+   "lead": "We are returning to ‘military Keynesianism’, but will the ‘war dividend’ result in the end of stagnation and an economic boom? Michael Roberts doubts it",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/we-happy-few/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/we-happy-few/",
+   "title": "We happy few",
+   "date": "2025-03-28",
+   "lead": "The latest ‘world happiness rankings’ are out, with the usual suspects at the top and the bottom. Major change is unlikely so long as imperial power survives, suggests Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "imperialism-war": "Imperialism & War"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/online-communist-forum-sunday-march-30-5pm-bst/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/online-communist-forum-sunday-march-30-5pm-bst/",
+   "title": "Online Communist Forum, Sunday March 30 5pm BST",
+   "date": "2025-03-28",
+   "lead": "Political report from CPGB’s Provisional Central Committee and an update on Forging Communist Unity",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1531/into-the-swing-of-things/": {
+   "url": "https://weeklyworker.co.uk/worker/1531/into-the-swing-of-things/",
+   "title": "Into the swing of things",
+   "date": "2025-03-28",
+   "lead": "There are now just a few days left before we increase both our subscription charges and the Weekly Worker fighting fund target. Starting on April 1, the monthly subscription for UK readers will be £8 and for those overseas £14, while the monthly fund target will be £2,750.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
