@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1797631745,
+   "checked": 1797743756,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797715673,
+   "checked": 1797743756,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4396,6 +4396,108 @@
     },
     "https://weeklyworker.co.uk/worker/1527/urgent-help/": {
      "signature": "4f2bf0755114a369644229ba",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1526/": {
+   "checked": 1797743756,
+   "details_checked": 1797743756,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1526/notes-on-the-war/": {
+     "signature": "c49cac87b262c6a46cdf793a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/letters/": {
+     "signature": "becde8f298ceab391d02457c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/making-europe-great-again/": {
+     "signature": "47c396c4cdf19a4b5cd6e14f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/fake-plastic-bungalows/": {
+     "signature": "4e52f24a3efd75d7cf39ebf5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/recipe-for-looming-crash/": {
+     "signature": "7ccb5068351eae68e1431af1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/dead-end-politics/": {
+     "signature": "9be8383f3cdc3f303d69847c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/speech-controls-yet-again/": {
+     "signature": "3eda3bd37beabe6819ba7f2d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/moshe-and-nick/": {
+     "signature": "2077e9269a9a9d689cfddf04",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/codes-and-latest-buzz-words/": {
+     "signature": "b8685810a9c69dc5ea9da1df",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/online-communist-forum-sunday-february-23-5pm/": {
+     "signature": "2b6cb8581a9e9adcb8dc95b1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1526/help-needed/": {
+     "signature": "1f76111b60ab42a30cb44d8f",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1525/": {
+   "checked": 1797743756,
+   "details_checked": 1797743756,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1525/organise-to-stop-genocide/": {
+     "signature": "25935b101d920f1bc5c15bfe",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/letters/": {
+     "signature": "a5a316dc9f69c7d62ad3e645",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/the-american-sulla/": {
+     "signature": "6289ae61ca922fd71b3e609d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/two-meetings-and-many-possibilities/": {
+     "signature": "b5463bec54a187d73c4e4684",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/additional-letters/": {
+     "signature": "f7dcb08dc60e258f1beb10d0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/problems-and-progress/": {
+     "signature": "c887afdb6d6c3392d0ee263e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/politics-of-the-generation-game/": {
+     "signature": "43dba1ff9d3cd50491f286f5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/flags-on-mars/": {
+     "signature": "ff242477eab0098773d3b59e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/online-communist-forum-sunday-february-16-230pm-no/": {
+     "signature": "32f0b03b16422bbb91bb53b6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1525/play-your-part/": {
+     "signature": "516db08ebeb66266ec3b3b06",
      "validators": {}
     }
    },
@@ -19242,6 +19344,363 @@
    "date": "2025-02-27",
    "lead": "As expected, the Weekly Worker fighting fund received a big boost this week, following the very poor start to the month.",
    "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2025-02-20",
+   "lead": "Three years since the launch of the ‘special military operation’, the post-World War II order is being shredded by America. Trump is a revolutionary counterrevolutionary, says Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/letters/",
+   "title": "Letters",
+   "date": "2025-02-20",
+   "lead": "Promising; Significant; Optimistic; Serious; Disproportionate; Patience needed; Heidi hype; Reformism",
+   "lead_source": "editorial",
+   "authors": [
+    "Bryce Bailey",
+    "Cat Rylance",
+    "Edmund Potts",
+    "Chris Strafford",
+    "Toby Mckenzie-Barnes",
+    "Daniel Brady",
+    "Maciej Zurowski",
+    "Robin Cox"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/making-europe-great-again/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/making-europe-great-again/",
+   "title": "Making Europe Great Again",
+   "date": "2025-02-20",
+   "lead": "Riding high in the polls and brimming with confidence, the far right is being actively promoted by the US state - as JD Vance made clear in Munich, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/fake-plastic-bungalows/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/fake-plastic-bungalows/",
+   "title": "Fake plastic bungalows",
+   "date": "2025-02-20",
+   "lead": "Government plans to solve the housing crisis by building ‘new towns’ are likely to fail - private ownership of this essential human need is the true problem, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/recipe-for-looming-crash/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/recipe-for-looming-crash/",
+   "title": "Recipe for looming crash",
+   "date": "2025-02-20",
+   "lead": "Low or zero growth and rising prices. There’s more than a whiff of stagflation in the air, warns Michael Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/dead-end-politics/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/dead-end-politics/",
+   "title": "Dead-end politics",
+   "date": "2025-02-20",
+   "lead": "Secret conclaves, weird local campaigns, self-appointed gatekeepers and a complete lack of democracy. Carla Roberts takes a look at yet another broad-frontist party in the making",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/speech-controls-yet-again/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/speech-controls-yet-again/",
+   "title": "Speech controls yet again",
+   "date": "2025-02-20",
+   "lead": "There are those who want to keep differences polite, internal and under tight control. That is the approach of the opportunist right. Mike Macnair takes issue with those complaining about the CPGB’s ‘bad culture’",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/moshe-and-nick/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/moshe-and-nick/",
+   "title": "Moshé and Nick",
+   "date": "2025-02-20",
+   "lead": "Question, question, question, that is Marxism. Carla Roberts reports on the latest session in the ‘Building a Communist Party’ series organised by Why Marx?, which addressed the question of sects and sectarianism",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/codes-and-latest-buzz-words/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/codes-and-latest-buzz-words/",
+   "title": "Codes and latest buzz words",
+   "date": "2025-02-20",
+   "lead": "Western countries and China are engaged in a race for domination. Yassamine Mather looks at the risks, as well as the potential of AI",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/online-communist-forum-sunday-february-23-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/online-communist-forum-sunday-february-23-5pm/",
+   "title": "Online Communist Forum, Sunday February 23 5pm",
+   "date": "2025-02-20",
+   "lead": "Tina Becker assesses first results of Germany’s election and Jack Conrad reports on communist fusion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Jack Conrad",
+    "Tina Becker"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1526/help-needed/": {
+   "url": "https://weeklyworker.co.uk/worker/1526/help-needed/",
+   "title": "Help needed!",
+   "date": "2025-02-20",
+   "lead": "After recent weeks when numerous comrades have contributed to the Weekly Worker fighting fund, the last seven days stand in sharp contrast: just seven readers and supporters have come up with donations.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/organise-to-stop-genocide/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/organise-to-stop-genocide/",
+   "title": "Organise to stop genocide",
+   "date": "2025-02-13",
+   "lead": "Take Trump’s plans seriously, says Yassamine Mather. Not the ‘riviera’ stuff, but the clearing out of Palestinians from Gaza. That explains why there has been a welcome across the Zionist spectrum",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/letters/",
+   "title": "Letters",
+   "date": "2025-02-13",
+   "lead": "Direct action; No transition; Marginal force; Broad alliance; Spart critic; Spart fan; Time to jump; Firewall",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Robin Cox",
+    "Archie Woodrow",
+    "Ansell Eade",
+    "Tony Clark",
+    "Elijah Traven",
+    "Martin Greenfield",
+    "Maciej Zurowski"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/the-american-sulla/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/the-american-sulla/",
+   "title": "The American Sulla",
+   "date": "2025-02-13",
+   "lead": "Concessions won during the New Deal and the civil rights era are under attack. The old world order is being shredded. Edith Fischer, a member of the Revolutionary Communist Organisation in Australia, looks at Trump 2.0 and his programme",
+   "lead_source": "editorial",
+   "authors": [
+    "Edith Fischer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/two-meetings-and-many-possibilities/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/two-meetings-and-many-possibilities/",
+   "title": "Two meetings and many possibilities",
+   "date": "2025-02-13",
+   "lead": "No-one thinks we stand on the threshold of mass politics. But there is clearly an audience, especially amongst those wanting to go beyond the confessional sects. Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/additional-letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/additional-letters/",
+   "title": "Additional letters",
+   "date": "2025-02-13",
+   "lead": "Thoughts on the Marxist Unity conference in Salford from Cat Rylance, Edmund Potts, Chris Strafford, Toby Mckenzie-Barnes, Daniel Brady, Bryce Bailey",
+   "lead_source": "editorial",
+   "authors": [
+    "Bryce Bailey",
+    "Cat Rylance",
+    "Chris Cutrone",
+    "Chris Strafford",
+    "Daniel Brady",
+    "Edmund Potts",
+    "Toby Mckenzie-Barnes"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/problems-and-progress/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/problems-and-progress/",
+   "title": "Problems and progress",
+   "date": "2025-02-13",
+   "lead": "We are ready now to get down to programmatic specifics, but there are the ‘partyists’ who are not walking the walk ... yet. Jack Conrad reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/politics-of-the-generation-game/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/politics-of-the-generation-game/",
+   "title": "Politics of the generation game",
+   "date": "2025-02-13",
+   "lead": "How leftwing are the Zoomers? We are told that 47% want “the entire way our society is organised” to be “radically changed through revolution.” Paul Demarty examines generational dynamics",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/flags-on-mars/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/flags-on-mars/",
+   "title": "Flags on Mars",
+   "date": "2025-02-13",
+   "lead": "In his inauguration speech Donald Trump talked of extending America’s “manifest destiny” into space and planting the “Stars and Stripes on the planet Mars”. Jack Conrad says the left would be well advised not to fall for the hype",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/online-communist-forum-sunday-february-16-230pm-no/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/online-communist-forum-sunday-february-16-230pm-no/",
+   "title": "Online Communist Forum, Sunday February 16 2.30pm (note: earlier start)",
+   "date": "2025-02-13",
+   "lead": "Mike Macnair and Roxy Hall discuss Marxism and the goal of trans liberation",
+   "lead_source": "excerpt",
+   "authors": [
+    "Mike Macnair",
+    "Roxy Hall"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1525/play-your-part/": {
+   "url": "https://weeklyworker.co.uk/worker/1525/play-your-part/",
+   "title": "Play your part",
+   "date": "2025-02-13",
+   "lead": "",
+   "lead_source": "none",
    "authors": [
     "Robbie Rix"
    ],
