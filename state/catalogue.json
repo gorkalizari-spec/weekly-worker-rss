@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1797683310,
+   "checked": 1797803073,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797770078,
+   "checked": 1797803073,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4600,6 +4600,104 @@
     },
     "https://weeklyworker.co.uk/worker/1523/breath-of-fresh-air/": {
      "signature": "c2d5cfd4ba3fc93e5c7e338f",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1522/": {
+   "checked": 1797803073,
+   "details_checked": 1797803073,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1522/civilisation-on-the-brink/": {
+     "signature": "a5a4fbb841babd56b5bc758c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/letters/": {
+     "signature": "08bca5afcc9abbd4d44983f0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/arithmetic-of-genocide/": {
+     "signature": "799f8a6d23c17aa8d9c4d867",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/saved-by-the-collective/": {
+     "signature": "37cd4e83ffe09c50026f5889",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/questions-of-war-and-peace/": {
+     "signature": "b897f0d3a126fd956cfb34f2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/war-politics-economics/": {
+     "signature": "6c8fe2b6f4d9e3ba4b20ffa2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/after-the-ceasefire/": {
+     "signature": "5a1bb60b6e6c4ec44ac5d76c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/do-the-evolution/": {
+     "signature": "ab9bb9066ca1c7fa46f281ea",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/online-communist-forum-sunday-january-26-5pm/": {
+     "signature": "f16d4148ef7eade7bdad7137",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1522/best-of-the-lot/": {
+     "signature": "a187d2fa7c872c5257f0e70f",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1521/": {
+   "checked": 1797803073,
+   "details_checked": 1797803073,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1521/decade-of-disaster/": {
+     "signature": "a57c8dbcc762db9003465aa0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/letters/": {
+     "signature": "11f20853d1e27a537bee4b7d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/atmospheric-blow-dryer/": {
+     "signature": "7b44da6666a68466b91693c4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/rise-of-lifeboat-imperialism/": {
+     "signature": "af38b6c0da916e245aa2fd5e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/where-the-tories-left-off/": {
+     "signature": "ab5cb73da6a109c243b05ff4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/anti-partyist-partyism/": {
+     "signature": "847495ec2d47a214d402444d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/second-round-progress/": {
+     "signature": "ce24048a55830d287d27ee00",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/baleful-influence-continues/": {
+     "signature": "d5336a2be99fbf098b20e6ed",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/turmoil-and-divisions/": {
+     "signature": "1b9cb3f6e33a8c01e14423a8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1521/help-needed/": {
+     "signature": "f48e823afd5fcf0a816b1fb1",
      "validators": {}
     }
    },
@@ -20140,6 +20238,338 @@
    "title": "Breath of fresh air",
    "date": "2025-01-30",
    "lead": "This week there’s a mixture of good and bad news, when it comes to our finances. The good news is that we’re on the edge of making our £2,250 fighting fund target for January - more of that below.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/civilisation-on-the-brink/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/civilisation-on-the-brink/",
+   "title": "Civilisation on the brink",
+   "date": "2025-01-23",
+   "lead": "Actuaries issue a stark warning. Between 2070 and 2090 the global economy faces a 50% loss due to ecological shocks. Eddie Ford argues that this has profound consequences for the sort of socialism we envisage",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/letters/",
+   "title": "Letters",
+   "date": "2025-01-23",
+   "lead": "Colonialist; Blame CPGB?; Renegade Lazare; Term limits; US apologist; Returned to prison; Defining China",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshé Machover",
+    "Jim Nelson",
+    "GG",
+    "Scott Evans",
+    "Chris Cutrone",
+    "Palestine Action",
+    "Jack Conrad"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/arithmetic-of-genocide/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/arithmetic-of-genocide/",
+   "title": "Arithmetic of genocide",
+   "date": "2025-01-23",
+   "lead": "While the official numbers killed in Gaza is certainly an underestimate, the state, aided by the BBC, tries to muddy the waters, writes Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/saved-by-the-collective/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/saved-by-the-collective/",
+   "title": "Saved by the collective",
+   "date": "2025-01-23",
+   "lead": "Gavin and Stacey finally came to an end with a feature-length festive finale over Christmas. The sitcom attracted more viewers than Charles Windsor. Mike Belbin discusses a phenomenon",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Belbin"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/questions-of-war-and-peace/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/questions-of-war-and-peace/",
+   "title": "Questions of war and peace",
+   "date": "2025-01-23",
+   "lead": "Once again it has become common to talk about genocide and the danger of nuclear war. How should we respond? Paul Cooper reports on last weekend’s Winter Communist University",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Cooper"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/war-politics-economics/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/war-politics-economics/",
+   "title": "War, politics, economics",
+   "date": "2025-01-23",
+   "lead": "Starting with Carl von Clausewitz and a critical examination of what he actually said. Mike Macnair looks at pre-capitalist and capitalist times and the relationship between war and business",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/after-the-ceasefire/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/after-the-ceasefire/",
+   "title": "After the ceasefire",
+   "date": "2025-01-23",
+   "lead": "Our solution can only be feasible if it is regional and socialist. Nothing else works strategically. Moshé Machover looks at the prospects following the ceasefire deal and in light of the new Trump administration",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/do-the-evolution/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/do-the-evolution/",
+   "title": "Do the evolution",
+   "date": "2025-01-23",
+   "lead": "Going from left to right is a well-trodden path. Paul Demarty traces the development of the ‘last Marxist’ from Spartacism to Trump cheerleader",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/online-communist-forum-sunday-january-26-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/online-communist-forum-sunday-january-26-5pm/",
+   "title": "Online Communist Forum, Sunday January 26 5pm",
+   "date": "2025-01-23",
+   "lead": "The meaning of Trump 2.0 - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1522/best-of-the-lot/": {
+   "url": "https://weeklyworker.co.uk/worker/1522/best-of-the-lot/",
+   "title": "‘Best of the lot’",
+   "date": "2025-01-23",
+   "lead": "Good news! With over a week left to reach the Weekly Worker £2,250 fighting fund target for January, we are just £578 short of what we need, thanks to the £698 that came our way over the last seven days. In other words, our running total now stands at £1,672, with nine days…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/decade-of-disaster/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/decade-of-disaster/",
+   "title": "Decade of disaster",
+   "date": "2025-01-16",
+   "lead": "Last year was the hottest ever recorded and deadly heat looks like our future, writes Eddie Ford - even if we overcome capitalism",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/letters/",
+   "title": "Letters",
+   "date": "2025-01-16",
+   "lead": "Hamas to blame; United front; Disappeared; Key allies?; Symptom; Ombudsman; In the open; Occam’s razor",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare",
+    "Sandy McBurney",
+    "Jim Nelson",
+    "Elijah Traven",
+    "Roger Day",
+    "John Davidson",
+    "Tina Becker",
+    "Andrew Northall"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/atmospheric-blow-dryer/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/atmospheric-blow-dryer/",
+   "title": "Atmospheric blow-dryer",
+   "date": "2025-01-16",
+   "lead": "Danny Hammill argues that the LA wildfires have been made hellishly worse by urban sprawl, budget cuts and, most of all, global warming",
+   "lead_source": "editorial",
+   "authors": [
+    "Danny Hammill"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/rise-of-lifeboat-imperialism/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/rise-of-lifeboat-imperialism/",
+   "title": "Rise of lifeboat imperialism",
+   "date": "2025-01-16",
+   "lead": "What’s the big deal about Greenland? Paul Demarty examines Donald Trump’s promised new wave of American continental colonial expansion",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/where-the-tories-left-off/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/where-the-tories-left-off/",
+   "title": "Where the Tories left off",
+   "date": "2025-01-16",
+   "lead": "The ‘elective reform plan’ clearly indicates that NHS privatisation and general deterioration will continue under this current iteration of government, writes James Linney",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/anti-partyist-partyism/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/anti-partyist-partyism/",
+   "title": "Anti-partyist partyism",
+   "date": "2025-01-16",
+   "lead": "Mike Macnair continues his series of articles on the ‘party question’ by turning to the negative critique and unsupported spin of Lawrence Parker",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/second-round-progress/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/second-round-progress/",
+   "title": "Second-round progress",
+   "date": "2025-01-16",
+   "lead": "Old gripes, past differences and silly diversions should not be allowed to get in our way. Communists are determined to unite - not when it comes to a perfect future, but in the here and now. Jack Conrad reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/baleful-influence-continues/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/baleful-influence-continues/",
+   "title": "Baleful influence continues",
+   "date": "2025-01-16",
+   "lead": "His death has been celebrated by the left. Paul Russell looks at the life, politics and family feuds of Jean-Marie Le Pen",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Russell"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/turmoil-and-divisions/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/turmoil-and-divisions/",
+   "title": "Turmoil and divisions",
+   "date": "2025-01-16",
+   "lead": "Far from HTS bringing stability, things continue to fragment. Yassamine Mather looks at the continued hold of rebel groups and the frustrations of neighbouring Arab states",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1521/help-needed/": {
+   "url": "https://weeklyworker.co.uk/worker/1521/help-needed/",
+   "title": "Help needed!",
+   "date": "2025-01-16",
+   "lead": "After lots of success in recent months, I’m afraid to say that the first Weekly Worker fighting fund of 2025 is not looking too good. After an unusually low batch of weekly donations, the running total for January stands at just £974 towards our monthly target of £2,250 with…",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
