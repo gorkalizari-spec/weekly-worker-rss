@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797657965,
+   "checked": 1797770078,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797743756,
+   "checked": 1797770078,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4498,6 +4498,108 @@
     },
     "https://weeklyworker.co.uk/worker/1525/play-your-part/": {
      "signature": "516db08ebeb66266ec3b3b06",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1524/": {
+   "checked": 1797770078,
+   "details_checked": 1797770078,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1524/going-beyond-strikism/": {
+     "signature": "55f6aa070384fdca9d1a662f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/letters/": {
+     "signature": "83d6408267f01e5909376c31",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/march-to-the-right/": {
+     "signature": "81460e0dada1d32def6c4b51",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/making-sense-of-ai-wars/": {
+     "signature": "c82c09b19c1c66629802f9d2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/firewall-and-hot-air/": {
+     "signature": "c0d5ba2db8ece6243deb12a7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/terror-of-colonialism/": {
+     "signature": "6cd231da7fe8dbfd176d6db1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/venezuelan-lessons/": {
+     "signature": "2ca14250017f801fc8870553",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/weaponising-covid/": {
+     "signature": "280c77d045a76453318d37b1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/online-communist-forum-sunday-february-9-5pm/": {
+     "signature": "931a60834224fad73d129255",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1524/success/": {
+     "signature": "8a45429eed02cabb2ca03fb6",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1523/": {
+   "checked": 1797770078,
+   "details_checked": 1797770078,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1523/coding-good-politics-bad/": {
+     "signature": "bedbe8bca65ee957d7ed77bc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/letters/": {
+     "signature": "b8b786f82c5142dd0deda298",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/third-round-progress/": {
+     "signature": "b13fb5d29fbce360cdba8f75",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/taking-trump-seriously/": {
+     "signature": "8193ea09fb6d57e65802290e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/notes-on-the-war/": {
+     "signature": "0d23a473b0461161c4ec12ac",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/maintaining-global-hegemony/": {
+     "signature": "a00807cf76b2b848c7741b33",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/truth-is-a-malleable-thing/": {
+     "signature": "c5d3ec9b5cd725dd9c50efa6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/two-colourful-educators/": {
+     "signature": "1704aeac1f970d1fb3d8c229",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/sex-drugs-and-davos/": {
+     "signature": "92c7fd533faa53d644eefe3e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/online-communist-forum-sunday-february-2-5pm/": {
+     "signature": "b95453b82ca38b4e07c297b4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1523/breath-of-fresh-air/": {
+     "signature": "c2d5cfd4ba3fc93e5c7e338f",
      "validators": {}
     }
    },
@@ -19701,6 +19803,344 @@
    "date": "2025-02-13",
    "lead": "",
    "lead_source": "none",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/going-beyond-strikism/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/going-beyond-strikism/",
+   "title": "Going beyond strikism",
+   "date": "2025-02-06",
+   "lead": "Too much of left politics is trade union politics. But what is urgently needed, argues Mike Macnair, is the working class posing a political alternative to capitalist rule",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness",
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/letters/",
+   "title": "Letters",
+   "date": "2025-02-06",
+   "lead": "Centrist fudge; Sparts aim right; Stop debating; Right ‘communist’",
+   "lead_source": "editorial",
+   "authors": [
+    "Edith Fischer",
+    "Vincent David",
+    "Tony Greenstein",
+    "Louis Shawcross"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/march-to-the-right/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/march-to-the-right/",
+   "title": "March to the right",
+   "date": "2025-02-06",
+   "lead": "Reform is now polling ahead of both Labour and the Tories. But our prime focus should not be on the far right. No, says Eddie Ford, we need a principled programme and a working class alternative to Labourism",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/making-sense-of-ai-wars/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/making-sense-of-ai-wars/",
+   "title": "Making sense of AI wars",
+   "date": "2025-02-06",
+   "lead": "Has China caught up with the United States in artificial intelligence? That depends on what the race between the two countries is actually about, says Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "imperialism-war": "Imperialism & War"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/firewall-and-hot-air/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/firewall-and-hot-air/",
+   "title": "Firewall and hot air",
+   "date": "2025-02-06",
+   "lead": "Migration is the number one issue. While almost all parties are marching to the right ahead of the February 23 general election, Die Linke’s slight move to the left might well justify a critical vote, argues Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/terror-of-colonialism/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/terror-of-colonialism/",
+   "title": "Terror of colonialism",
+   "date": "2025-02-06",
+   "lead": "George Evans reviews Caroline Elkins Legacy of violence: a history of the British empire Vintage 2022, pp872, £16.99",
+   "lead_source": "editorial",
+   "authors": [
+    "George Evans"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/venezuelan-lessons/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/venezuelan-lessons/",
+   "title": "Venezuelan lessons",
+   "date": "2025-02-06",
+   "lead": "Chris Gray reviews Chris Gilbert Commune or nothing! Venezuela’s communal movement and its socialist project Monthly Review Press 2023, pp216, £18",
+   "lead_source": "editorial",
+   "authors": [
+    "Chris Gray"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/weaponising-covid/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/weaponising-covid/",
+   "title": "Weaponising Covid",
+   "date": "2025-02-06",
+   "lead": "CIA claims that Covid-19 emerged from a Chinese government-run lab have nothing to do with public health and everything to do with an attack on the poorest in the world, maintains Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/online-communist-forum-sunday-february-9-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/online-communist-forum-sunday-february-9-5pm/",
+   "title": "Online Communist Forum, Sunday February 9 5pm",
+   "date": "2025-02-06",
+   "lead": "Making sense of Donald Trump’s nonsensical Gaza plan - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1524/success/": {
+   "url": "https://weeklyworker.co.uk/worker/1524/success/",
+   "title": "Success!",
+   "date": "2025-02-06",
+   "lead": "Good news to start with: we crept past the Weekly Worker’s £2,250 monthly fighting fund target in the last couple of days of January - thank you, comrade DG, who transferred an excellent £50 via PayPal on January 31 (!), MD for his £10 monthly standing order and comrade Hassan,…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/coding-good-politics-bad/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/coding-good-politics-bad/",
+   "title": "Coding good, politics bad",
+   "date": "2025-01-30",
+   "lead": "Stock market prices tumbled with the news that the People’s Republic is rivalling western tech barons. And it is not just hype, says Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/letters/",
+   "title": "Letters",
+   "date": "2025-01-30",
+   "lead": "Agreements; Platypus RIP; Communist allies?",
+   "lead_source": "editorial",
+   "authors": [
+    "Archie Woodrow",
+    "Efraim Nashe",
+    "Elijah Traven"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/third-round-progress/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/third-round-progress/",
+   "title": "Third-round progress",
+   "date": "2025-01-30",
+   "lead": "Preliminary stages have been completed, but it is important, at this point, to challenge those who only talk the talk. Jack Conrad reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/taking-trump-seriously/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/taking-trump-seriously/",
+   "title": "Taking Trump seriously",
+   "date": "2025-01-30",
+   "lead": "How easy will the new US president find it to carry out his agenda? Paul Demarty sees few real limits to Donald Trump’s power",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2025-01-30",
+   "lead": "With Donald Trump’s second term and talk of a negotiated settlement, Volodymyr Zelensky’s political career seems to be rapidly heading towards its failure. Jack Conrad warns that in the immediate term this will likely benefit the far right",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/maintaining-global-hegemony/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/maintaining-global-hegemony/",
+   "title": "Maintaining global hegemony",
+   "date": "2025-01-30",
+   "lead": "China is America’s only serious rival, prompting the ‘Pivot to Asia’ and the growing threat of a hot war. Marcus Strom examines the role of Aukus, particularly in relation to the politics of Australia",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/truth-is-a-malleable-thing/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/truth-is-a-malleable-thing/",
+   "title": "Truth is a malleable thing",
+   "date": "2025-01-30",
+   "lead": "Pat Taylor reviews Erik Kahn Canned goods Southwark Playhouse (ends February 8)",
+   "lead_source": "editorial",
+   "authors": [
+    "Pat Taylor"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/two-colourful-educators/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/two-colourful-educators/",
+   "title": "Two colourful educators",
+   "date": "2025-01-30",
+   "lead": "Celebrating the lives of Kevin Bean and Terry Harrison. Billy Clarke reports from the memorial held at Liverpool’s Casa bar",
+   "lead_source": "editorial",
+   "authors": [
+    "Billy Clark"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/sex-drugs-and-davos/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/sex-drugs-and-davos/",
+   "title": "Sex, drugs and Davos",
+   "date": "2025-01-30",
+   "lead": "In the bars and bedrooms, government tops, business executives and other members of the global elite reveal what they actually think about climate change, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/online-communist-forum-sunday-february-2-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/online-communist-forum-sunday-february-2-5pm/",
+   "title": "Online Communist Forum, Sunday February 2 5pm",
+   "date": "2025-01-30",
+   "lead": "Yassamine Mather reports on DeepSeek, Jack Conrad reports on the politics of the week",
+   "lead_source": "excerpt",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1523/breath-of-fresh-air/": {
+   "url": "https://weeklyworker.co.uk/worker/1523/breath-of-fresh-air/",
+   "title": "Breath of fresh air",
+   "date": "2025-01-30",
+   "lead": "This week there’s a mixture of good and bad news, when it comes to our finances. The good news is that we’re on the edge of making our £2,250 fighting fund target for January - more of that below.",
+   "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
    ],
