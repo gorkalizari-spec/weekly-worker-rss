@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1797743756,
+   "checked": 1797832335,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797803073,
+   "checked": 1797832335,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4698,6 +4698,108 @@
     },
     "https://weeklyworker.co.uk/worker/1521/help-needed/": {
      "signature": "f48e823afd5fcf0a816b1fb1",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1520/": {
+   "checked": 1797832335,
+   "details_checked": 1797832335,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1520/rockets-and-ressentiment/": {
+     "signature": "13cbac354f50835d3e2289e8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/letters/": {
+     "signature": "504f7661aa7c5d9fa6ec5dde",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/hitting-the-jackpot/": {
+     "signature": "6fd8fa0baa2b8255828ad201",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/redrawing-the-map/": {
+     "signature": "07b5ff367a23c0d3298e0038",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/mounting-dangers-and-fears/": {
+     "signature": "0b31ebeb960319cabecf9cb0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/its-good-to-do-more-than-talk/": {
+     "signature": "2f40ae0db58664615806db3c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/forging-communist-unity/": {
+     "signature": "9d5242b85518198b17523b05",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/what-sort-of-partyism/": {
+     "signature": "0f70f35fef83fada4a7e627f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/new-year-new-left-party/": {
+     "signature": "cc1cd9a825b32a2f40ce97e1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/online-communist-forum-sunday-january-12-5pm/": {
+     "signature": "567a6e1dd7b0401146b1ee83",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1520/keep-up-the-good-work/": {
+     "signature": "29741a4f671573855d0ded93",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1519/": {
+   "checked": 1797832335,
+   "details_checked": 1797832335,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1519/slave-to-the-gift-economy/": {
+     "signature": "4fe01d90461e23382f3f8804",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/letters/": {
+     "signature": "a8633caad1799989fbeca5bf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/changing-balance-of-forces/": {
+     "signature": "cf0ba0c0f6c6313455b0d510",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/deserted-by-friends-of-convenience/": {
+     "signature": "928061b43ebe7d5052160c0b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/organisation-not-assassination/": {
+     "signature": "770039a8e414d388a558de58",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/what-sort-of-partyism/": {
+     "signature": "b21822274730547b82493d25",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/the-festive-utopia/": {
+     "signature": "4d2bdea348d6491580544db2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/blowing-in-the-wind/": {
+     "signature": "ca6d7357554542cbd7c8bb4b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/online-communist-forum-sunday-december-15-5pm/": {
+     "signature": "f3c7597d3c0991f723375cfb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1519/see-you-in-2025/": {
+     "signature": "e93e8e346d085cf7f303b82e",
      "validators": {}
     }
    },
@@ -20570,6 +20672,349 @@
    "title": "Help needed!",
    "date": "2025-01-16",
    "lead": "After lots of success in recent months, I’m afraid to say that the first Weekly Worker fighting fund of 2025 is not looking too good. After an unusually low batch of weekly donations, the running total for January stands at just £974 towards our monthly target of £2,250 with…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/rockets-and-ressentiment/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/rockets-and-ressentiment/",
+   "title": "Rockets and ressentiment",
+   "date": "2025-01-09",
+   "lead": "What on earth is he up to? Paul Demarty investigates the life and times of a half-mad billionaire",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/letters/",
+   "title": "Letters",
+   "date": "2025-01-09",
+   "lead": "CPGB-ML; Wealth and profits; Caribbean; Suicide; Mason associates",
+   "lead_source": "editorial",
+   "authors": [
+    "GG",
+    "Louis Shawcross",
+    "Laura Cord",
+    "Paul Demarty",
+    "Fred Woodworker"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/hitting-the-jackpot/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/hitting-the-jackpot/",
+   "title": "Hitting the jackpot?",
+   "date": "2025-01-09",
+   "lead": "Esen Uslu takes down Erdoğan’s fantasy that, after successfully backing HTS, he can determine the future of the region",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/redrawing-the-map/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/redrawing-the-map/",
+   "title": "Redrawing the map",
+   "date": "2025-01-09",
+   "lead": "Putting faith in the ‘axis of resistance’ and Netanyahu’s legal troubles was always woefully misplaced. The Zionist state is backed to the hilt by the global hegemon. Moshé Machover spoke to the January 5 CPGB members’ aggregate",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/mounting-dangers-and-fears/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/mounting-dangers-and-fears/",
+   "title": "Mounting dangers and fears",
+   "date": "2025-01-09",
+   "lead": "The ‘axis of resistance’ has come apart. Israel is brimming with confidence and is just itching to attack. Yassamine Mather looks over the wreckage and criticises the failures of the Iranian left",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/its-good-to-do-more-than-talk/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/its-good-to-do-more-than-talk/",
+   "title": "It’s good to do more than talk",
+   "date": "2025-01-09",
+   "lead": "We need to unite, not when it comes to the long term, but in the here and now and in a disciplined, principled, programmatically anchored organisation. Jack Conrad reports on some recent meetings and developments",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/forging-communist-unity/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/forging-communist-unity/",
+   "title": "Forging communist unity",
+   "date": "2025-01-09",
+   "lead": "A proposal from the TAS steering group issued on January 4 2025",
+   "lead_source": "editorial",
+   "authors": [
+    "Talking About Socialism steering group"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/what-sort-of-partyism/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/what-sort-of-partyism/",
+   "title": "What sort of partyism?",
+   "date": "2025-01-09",
+   "lead": "Archie Woodrow is quite good on identifying the left’s problems, less good when it comes to giving answers. Mike Macnair continues his series of articles on the ‘party discussion’",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "class-and-consciousness": "Class and consciousness"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/new-year-new-left-party/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/new-year-new-left-party/",
+   "title": "New year, new left party?",
+   "date": "2025-01-09",
+   "lead": "Collective is pursuing Corbynism without Corbyn - it all looks very unpromising and very undemocratic … especially if the SWP tries to jump on board, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/online-communist-forum-sunday-january-12-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/online-communist-forum-sunday-january-12-5pm/",
+   "title": "Online Communist Forum, Sunday January 12 5pm",
+   "date": "2025-01-09",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1520/keep-up-the-good-work/": {
+   "url": "https://weeklyworker.co.uk/worker/1520/keep-up-the-good-work/",
+   "title": "Keep up the good work",
+   "date": "2025-01-09",
+   "lead": "Here’s hoping our readers had a good New Year break and we wish you all the very best for 2025! And there’s good news to begin with - the Weekly Worker fighting fund for December broke through our £2,250 monthly target, exceeding it by exactly £100!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/slave-to-the-gift-economy/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/slave-to-the-gift-economy/",
+   "title": "Slave to the gift economy",
+   "date": "2024-12-12",
+   "lead": "What is the meaning of Christmas? Who is Father Christmas? What is the political economy of his Christmas operation? Jack Conrad provides some answers, but, above all, welcomes elvish resistance",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "anthropology": "Anthropology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/letters/",
+   "title": "Letters",
+   "date": "2024-12-12",
+   "lead": "Our own choice; Final goodbye?; Action blockade; Out of steam; Digital flower; Anti-migrant",
+   "lead_source": "editorial",
+   "authors": [
+    "Gaby Rubin",
+    "Andy Hannah",
+    "Palestine Action",
+    "John Kelly",
+    "Lawrence Parker",
+    "Marek Kowalski"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/changing-balance-of-forces/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/changing-balance-of-forces/",
+   "title": "Changing balance of forces",
+   "date": "2024-12-12",
+   "lead": "The new regime in Damascus is being widely celebrated, but continued internal power struggles and regional rivalries are likely to unleash yet more conflict and suffering, says Esen Uslu",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/deserted-by-friends-of-convenience/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/deserted-by-friends-of-convenience/",
+   "title": "Deserted by friends of convenience",
+   "date": "2024-12-12",
+   "lead": "Iran and the Axis of Resistance have suffered yet another defeat. Yassamine Mather looks at the background and assesses the likely consequences of the fall of the House of Assad",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/organisation-not-assassination/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/organisation-not-assassination/",
+   "title": "Organisation, not assassination",
+   "date": "2024-12-12",
+   "lead": "Killing of UnitedHealth boss has been the cause of widespread celebration. However, Australian communist Martin Greenfield argues that CEOs should be made to fear not the bullet, but working class collective power",
+   "lead_source": "editorial",
+   "authors": [
+    "Martin Greenfield"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/what-sort-of-partyism/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/what-sort-of-partyism/",
+   "title": "What sort of Partyism?",
+   "date": "2024-12-12",
+   "lead": "Ideas that party building can be skipped, that programmatic differences ought to be avoided, that there should be bureaucratic restrictions on polemics - all are roads to nowhere. In the second part of his discussion Mike Macnair focuses on a group of RS21 members and Joe Todd’s recent contributions",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/the-festive-utopia/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/the-festive-utopia/",
+   "title": "The festive utopia",
+   "date": "2024-12-12",
+   "lead": "A collision of two worlds: on the one side, the dingy, foggy London in cold midwinter, and on the other, a fantastical world peopled by spirits. Paul Demarty, in an unusually cheerful mood, revisits Charles Dickens’ A Christmas carol",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/blowing-in-the-wind/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/blowing-in-the-wind/",
+   "title": "Blowing in the wind",
+   "date": "2024-12-12",
+   "lead": "One poll has Reform UK ahead of Labour, writes Eddie Ford, with talk of Elon Musk giving $100 million to the party in a bid to make Nigel Farage Britain’s Trump",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/online-communist-forum-sunday-december-15-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/online-communist-forum-sunday-december-15-5pm/",
+   "title": "Online Communist Forum, Sunday December 15 5pm",
+   "date": "2024-12-12",
+   "lead": "The big gainers in the Middle East - a week in politics: political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1519/see-you-in-2025/": {
+   "url": "https://weeklyworker.co.uk/worker/1519/see-you-in-2025/",
+   "title": "See you in 2025",
+   "date": "2024-12-12",
+   "lead": "Just a reminder that this edition of the Weekly Worker is the last one of 2024. We look forward to publishing the next issue on January 9 2025 - let’s hope all our readers have a good break over the new year!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
