@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1797803073,
+   "checked": 1797900413,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797867811,
+   "checked": 1797900413,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4902,6 +4902,100 @@
     },
     "https://weeklyworker.co.uk/worker/1517/finish-the-job/": {
      "signature": "e2494af31a67e22410b7d1f8",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1516/": {
+   "checked": 1797900413,
+   "details_checked": 1797900413,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1516/state-and-secularism/": {
+     "signature": "ffb4ffc29f85284f39ab21d4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1516/letters/": {
+     "signature": "9a0e0b91d54524822ed277e3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1516/an-unpalatable-choice/": {
+     "signature": "316dfe176f96ebf7dd91ddbb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1516/from-glasgow-to-baghche/": {
+     "signature": "c2d31ac4c5f1968ffde8e9e1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1516/what-sort-of-party/": {
+     "signature": "1d1ca68365412c9c97315871",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1516/cabinet-of-curiosities/": {
+     "signature": "05f266e56c5ec289f46e3c5d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1516/online-communist-forum-sunday-november-24-5pm/": {
+     "signature": "e20349c6ad5dd4e1275250b7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1516/towards-that-party/": {
+     "signature": "821a811ea5bb00ae1881c389",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1515/": {
+   "checked": 1797900413,
+   "details_checked": 1797900413,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1515/notes-on-the-war/": {
+     "signature": "d49fdb65d1cd3cf0749b1cd1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/letters/": {
+     "signature": "f6c88a900310cc19afea0149",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/whimpering-out-of-existence/": {
+     "signature": "25b671c762910e7bc8bb2db0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/a-strangely-familiar-failure/": {
+     "signature": "f26500cd1f78e6b91ccf4966",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/uncertain-times/": {
+     "signature": "413db981c211d807970998d1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/trans-liberation-and-marxism/": {
+     "signature": "2ba8782f7622e5cfd1dcc98b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/his-movement-lingers-on/": {
+     "signature": "ac2c3427d4d47880153e5b17",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/late-capitalism-and-inflation/": {
+     "signature": "def1c86d14931162b6bcac03",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/drill-baby-drill/": {
+     "signature": "6049477c42db5f77242e261b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/online-communist-forum-sunday-november-17-5pm/": {
+     "signature": "91368edf336f5b2477af8d86",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1515/back-on-track/": {
+     "signature": "d3368547d2b02e6cbd5e3318",
      "validators": {}
     }
    },
@@ -21459,6 +21553,318 @@
    "title": "Finish the job!",
    "date": "2024-11-28",
    "lead": "Good news once again, comrades. With three days still to go to reach our £2,250 fighting fund target for November, we have now received £2,136! In other words, we need another £114 to get there once again.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1516/state-and-secularism/": {
+   "url": "https://weeklyworker.co.uk/worker/1516/state-and-secularism/",
+   "title": "State and secularism",
+   "date": "2024-11-21",
+   "lead": "Justine Welby is going, but we need to see the back of the Church of England as the state religion too. Jack Conrad takes to task SWP opportunism and makes the case for treating everyone - the religious and the non-religious - equally",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1516/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1516/letters/",
+   "title": "Letters",
+   "date": "2024-11-21",
+   "lead": "Pogrom?; RCP approval?; Legal abuse; Kevin Bean; Aliens await; History homily",
+   "lead_source": "editorial",
+   "authors": [
+    "Jim Nelson",
+    "Jon D White",
+    "Palestine Action",
+    "Steve Freeman",
+    "Tony Clark",
+    "Talal Hangari"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1516/an-unpalatable-choice/": {
+   "url": "https://weeklyworker.co.uk/worker/1516/an-unpalatable-choice/",
+   "title": "An unpalatable choice",
+   "date": "2024-11-21",
+   "lead": "With a February 23 general election agreed, German society is set to move right, reports Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism",
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1516/from-glasgow-to-baghche/": {
+   "url": "https://weeklyworker.co.uk/worker/1516/from-glasgow-to-baghche/",
+   "title": "From Glasgow to Baghche",
+   "date": "2024-11-21",
+   "lead": "Yassamine Mather recalls her time in Kurdistan and the courage and determination, as well as the failings, of the militant Fedai opponents of the Islamic Republic",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "imperialism-war": "Imperialism & War"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1516/what-sort-of-party/": {
+   "url": "https://weeklyworker.co.uk/worker/1516/what-sort-of-party/",
+   "title": "What sort of party?",
+   "date": "2024-11-21",
+   "lead": "Setting up yet another loose network, a broad left alliance or a confessional sect would obviously be pointless. Mike Macnair responds to an invitation to discuss what is the main question before us today",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1516/cabinet-of-curiosities/": {
+   "url": "https://weeklyworker.co.uk/worker/1516/cabinet-of-curiosities/",
+   "title": "Cabinet of curiosities",
+   "date": "2024-11-21",
+   "lead": "Warmongers, kleptocrats, sex pests - but above all cronies. Paul Demarty looks ahead to an already fractious Trump front bench that will, in all probability, churn with remarkable speed",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1516/online-communist-forum-sunday-november-24-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1516/online-communist-forum-sunday-november-24-5pm/",
+   "title": "Online Communist Forum, Sunday November 24 5pm",
+   "date": "2024-11-21",
+   "lead": "Ukraine and the Atacms moment: political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1516/towards-that-party/": {
+   "url": "https://weeklyworker.co.uk/worker/1516/towards-that-party/",
+   "title": "Towards that party",
+   "date": "2024-11-21",
+   "lead": "It’s been quite a good week for the fighting fund, with a handy £739 coming our way, taking our running total for November up to £1,731.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2024-11-14",
+   "lead": "Donald Trump has not been slow in coming forward with his peace plan. Not surprisingly, Volodymyr Zelensky is far from keen, nor are European liberals. However, warns Jack Conrad, there is still the distinct danger of escalation and phasing into World War III",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/letters/",
+   "title": "Letters",
+   "date": "2024-11-14",
+   "lead": "Palestine slogans; Direct actionist; Purgatory?; Trans liberation; Kevin Bean",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad",
+    "Ian Spencer",
+    "Cnafon Williams",
+    "Brunhilda Olding",
+    "Stan Keable"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/whimpering-out-of-existence/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/whimpering-out-of-existence/",
+   "title": "Whimpering out of existence",
+   "date": "2024-11-14",
+   "lead": "The beginning of the end of all those efforts to rally what was the Corbyn movement seems to be in sight. Carla Roberts reports on the factions and the confusion",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour",
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/a-strangely-familiar-failure/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/a-strangely-familiar-failure/",
+   "title": "A strangely familiar failure",
+   "date": "2024-11-14",
+   "lead": "How could the Democrats lose to that man - again? The inquest begins, but do not expect any bold thinking from the decadent consultant class, writes Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/uncertain-times/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/uncertain-times/",
+   "title": "Uncertain times",
+   "date": "2024-11-14",
+   "lead": "Donald Trump’s appointments give us a clue about what to expect, but nothing more. Meanwhile Arab countries are asserting their independence out of fear of their own people, says Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/trans-liberation-and-marxism/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/trans-liberation-and-marxism/",
+   "title": "Trans liberation and Marxism",
+   "date": "2024-11-14",
+   "lead": "Ranging from sci-fi thought experiments to the latest theoretical disputes, Mike Macnair explains why class and building solidarity is vital",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "gender-sexuality": "Gender & sexuality"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/his-movement-lingers-on/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/his-movement-lingers-on/",
+   "title": "His movement lingers on",
+   "date": "2024-11-14",
+   "lead": "Widely presented in the west as a champion of ‘moderate’ Islam, within Turkey he was condemned as a terrorist. Esen Uslu looks at the life and times of Fethullah Gülen",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/late-capitalism-and-inflation/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/late-capitalism-and-inflation/",
+   "title": "Late capitalism and inflation",
+   "date": "2024-11-14",
+   "lead": "Michael Roberts offers an appreciation of Ernest Mandel and takes issue with the idea that soaring prices can benefit the working class",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/drill-baby-drill/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/drill-baby-drill/",
+   "title": "Drill, baby, drill!",
+   "date": "2024-11-14",
+   "lead": "Trump wants to both max out oil production and pull out of the Paris Accords, writes Eddie Ford - bad news for a planet already experiencing record-high temperatures",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/online-communist-forum-sunday-november-17-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/online-communist-forum-sunday-november-17-5pm/",
+   "title": "Online Communist Forum, Sunday November 17 5pm",
+   "date": "2024-11-14",
+   "lead": "Justin Welby and the disestablishment of the C of E - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1515/back-on-track/": {
+   "url": "https://weeklyworker.co.uk/worker/1515/back-on-track/",
+   "title": "Back on track",
+   "date": "2024-11-14",
+   "lead": "We’re just a bit behind the going rate for this month’s fighting fund at the moment. Thanks to the £505 that came our way over the last week, we now have £992 in the kitty towards our November £2,250 target. But, as I write, there are only two days to go before we reach the…",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
