@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1797832335,
+   "checked": 1797949113,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1797900413,
+   "checked": 1797949113,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -4996,6 +4996,108 @@
     },
     "https://weeklyworker.co.uk/worker/1515/back-on-track/": {
      "signature": "d3368547d2b02e6cbd5e3318",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1514/": {
+   "checked": 1797949113,
+   "details_checked": 1797949113,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1514/was-the-economy-stupid/": {
+     "signature": "680eb3b0d5826c8dbdd39702",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/letters/": {
+     "signature": "0003f4dbbf1a6975bf3a773a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/more-than-just-complicity/": {
+     "signature": "cdcd9ad8ab00732c576fa854",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/a-modern-chameleon/": {
+     "signature": "87441a782bafe86e9bc801c8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/threat-to-nuclear-sites-increases/": {
+     "signature": "203871d6a18080b07ca90636",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/notes-on-the-war/": {
+     "signature": "bd4efc990a4f0c8a30270507",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/wars-and-slogans/": {
+     "signature": "5bc6784e1a1f1077d0716476",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/human-wave-of-solidarity/": {
+     "signature": "0f8f1cca65506e5cb88f26f4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/online-communist-forum-sunday-november-10-5pm/": {
+     "signature": "b98506a1c4355daff260728e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1514/not-a-one-off/": {
+     "signature": "311d19f920ea206f3873bcf3",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1513/": {
+   "checked": 1797949113,
+   "details_checked": 1797949113,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1513/racists-against-racism/": {
+     "signature": "921d80f405f7448b5c762222",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/letters/": {
+     "signature": "9c47ae1a42635965f629f9e8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/a-monotheism-sponsored-in-persia/": {
+     "signature": "a1ae9c55bb7ca430985a4e09",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/at-the-very-storm-centre/": {
+     "signature": "1f7a281c03c4d6f9d91415c7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/debating-our-culture/": {
+     "signature": "d042e37fe9ad5167c0726d0a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/crunch-time-for-real/": {
+     "signature": "9054b8147837377486ded240",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/first-stumble-on-a-slippery-road/": {
+     "signature": "886ed826715a323c07229e4a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/recipe-for-fragmentation/": {
+     "signature": "43344dd7b770de4710d55684",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/restraint-for-the-moment/": {
+     "signature": "1a4da0631fc6de0913f8fdd1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/online-communist-forum-sunday-november-3-5pm/": {
+     "signature": "a440bbbe0911ad3c4c136dda",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1513/success/": {
+     "signature": "8a2de0253ac15ddfae754cf9",
      "validators": {}
     }
    },
@@ -21865,6 +21967,354 @@
    "title": "Back on track",
    "date": "2024-11-14",
    "lead": "We’re just a bit behind the going rate for this month’s fighting fund at the moment. Thanks to the £505 that came our way over the last week, we now have £992 in the kitty towards our November £2,250 target. But, as I write, there are only two days to go before we reach the…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/was-the-economy-stupid/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/was-the-economy-stupid/",
+   "title": "Was the economy, stupid",
+   "date": "2024-11-07",
+   "lead": "What effect will the new president’s policies have on the US economy? Will real wages rise? What about profits? Michael Roberts investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "keynesianism": "Keynesianism",
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/letters/",
+   "title": "Letters",
+   "date": "2024-11-07",
+   "lead": "Trans rights; Zionist response; No possibility; Still with SWP; Hellhole Korea",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts",
+    "John Davidson",
+    "Andy Hannah",
+    "Sophie Squire",
+    "Dermot Hudson"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/more-than-just-complicity/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/more-than-just-complicity/",
+   "title": "More than just complicity",
+   "date": "2024-11-07",
+   "lead": "With thousands of protestors once again taking to the streets, the escalation of Israeli warmongering now looks to be a certainty, as does British government backing, warns Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/a-modern-chameleon/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/a-modern-chameleon/",
+   "title": "A modern chameleon",
+   "date": "2024-11-07",
+   "lead": "Kemi Badenoch is fully on board the global helter skelter to the far right and ‘anti-woke’ national chauvinism. She is, argues Paul Demarty, the perfect match for Donald Trump",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/threat-to-nuclear-sites-increases/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/threat-to-nuclear-sites-increases/",
+   "title": "Threat to nuclear sites increases",
+   "date": "2024-11-07",
+   "lead": "Though Trump is only president elect he is already changing the politics of the Middle East. Things have become even more dangerous, says Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2024-11-07",
+   "lead": "With the freezing cold of winter fast approaching, Ukraine is increasingly dependent on nuclear power. Then there is the Storm Shadow ‘red line’, threats of nuclear war and Donald Trump. Jack Conrad comments on recent happenings and developments",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/wars-and-slogans/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/wars-and-slogans/",
+   "title": "Wars and slogans",
+   "date": "2024-11-07",
+   "lead": "Accepting, or adapting to, left-syndicalist excuses not to openly engage with our ideas is not the road to principled unity, argues Mike Macnair",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/human-wave-of-solidarity/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/human-wave-of-solidarity/",
+   "title": "Human wave of solidarity",
+   "date": "2024-11-07",
+   "lead": "As anger erupts against the complacent authorities, writes Eddie Ford, Spain’s devastating floods give us yet another terrifying glimpse of what the future holds",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/online-communist-forum-sunday-november-10-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/online-communist-forum-sunday-november-10-5pm/",
+   "title": "Online Communist Forum, Sunday November 10 5pm",
+   "date": "2024-11-07",
+   "lead": "Trump 2.0 - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1514/not-a-one-off/": {
+   "url": "https://weeklyworker.co.uk/worker/1514/not-a-one-off/",
+   "title": "Not a one-off!",
+   "date": "2024-11-07",
+   "lead": "Readers may remember that last week I reported that no less than £2,855 had been received by the Weekly Worker fighting fund, with one day still to go in October. Well, that last day of the month saw just one donation (£10 from comrade MD), but that was enough to see our final…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/racists-against-racism/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/racists-against-racism/",
+   "title": "Racists against racism",
+   "date": "2024-10-31",
+   "lead": "Marching with Zionists in opposition to racism in general and marching against Zionism over Israeli state racism is a circle that cannot be squared. Beset by internal divisions, the central committee is under increasing pressure, reports Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "racism": "Racism",
+    "fascism": "Fascism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/letters/",
+   "title": "Letters",
+   "date": "2024-10-31",
+   "lead": "Crushing it; Not enough; Too much; Defeat Palestine?; Sly evasion; Mainstay Lih; Remember Tom",
+   "lead_source": "editorial",
+   "authors": [
+    "Maciej Zurowski",
+    "Spartacist League Britain",
+    "Editorial Board, Prometheus",
+    "Gerry Downing",
+    "Don Hoskins",
+    "GG",
+    "John Masters"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/a-monotheism-sponsored-in-persia/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/a-monotheism-sponsored-in-persia/",
+   "title": "A monotheism sponsored in Persia",
+   "date": "2024-10-31",
+   "lead": "Historical research, biblical studies and archaeology reveal a complex picture of royalist nationalism, opposition prophets and class struggles. Jack Conrad investigates the origins of Judaism",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "anthropology": "Anthropology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/at-the-very-storm-centre/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/at-the-very-storm-centre/",
+   "title": "At the very storm centre",
+   "date": "2024-10-31",
+   "lead": "Jack Conrad remembers Kevin Bean: February 14 1955 - October 12 2024",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "cpgb-news": "CPGB News"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/debating-our-culture/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/debating-our-culture/",
+   "title": "Debating our culture",
+   "date": "2024-10-31",
+   "lead": "Our present differences are minor - a scratch - but scratches have to be taken seriously. Failure to do so risks the danger of gangrene. Mike Macnair reports on the debates at the October 27 CPGB aggregate of members and visitors",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "united-states": "United States",
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/crunch-time-for-real/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/crunch-time-for-real/",
+   "title": "Crunch time for real",
+   "date": "2024-10-31",
+   "lead": "Latest UN report shows that we are on course to massively overshoot climate targets. Reaching between 1.9°C and 3.8°C threatens catastrophic consequences for human civilisation, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/first-stumble-on-a-slippery-road/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/first-stumble-on-a-slippery-road/",
+   "title": "First stumble on a slippery road",
+   "date": "2024-10-31",
+   "lead": "Esen Uslu discusses the possibility of a Turkish ‘peace process’ with the PKK and how to assess the suicide attack on the TIA factory in Ankara. With the US election and ongoing kaleidoscopic regional power struggles we should expect the unexpected",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/recipe-for-fragmentation/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/recipe-for-fragmentation/",
+   "title": "Recipe for fragmentation",
+   "date": "2024-10-31",
+   "lead": "Who can challenge the US-led global financial institutions? Definitely not the much hyped Brics bloc, writes Michael Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "imperialism-war": "Imperialism & War"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/restraint-for-the-moment/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/restraint-for-the-moment/",
+   "title": "Restraint for the moment",
+   "date": "2024-10-31",
+   "lead": "Israel’s latest attack on Iran stayed clear of nuclear and oil facilities. In turn Iran’s response has been decidedly muted. One thing is certain, though, writes Yassamine Mather, if Donald Trump is elected on November 5, everything changes",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/online-communist-forum-sunday-november-3-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/online-communist-forum-sunday-november-3-5pm/",
+   "title": "Online Communist Forum, Sunday November 3 5pm",
+   "date": "2024-10-31",
+   "lead": "Mike Macnair and Roxy Hall discuss Marxism and trans liberation",
+   "lead_source": "excerpt",
+   "authors": [
+    "Mike Macnair",
+    "Roxy Hall"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "gender-sexuality": "Gender & sexuality"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1513/success/": {
+   "url": "https://weeklyworker.co.uk/worker/1513/success/",
+   "title": "Success!",
+   "date": "2024-10-31",
+   "lead": "Comrades will be pleased to hear that, with one day still remaining for the Weekly Worker’s October fighting fund, we’ve already gone shooting past our monthly £2,250 target. Believe it or not, we’ve received no less than £2,845 in the first 30 days!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
