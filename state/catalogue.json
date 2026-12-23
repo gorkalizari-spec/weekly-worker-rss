@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1797715673,
+   "checked": 1798034385,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798006407,
+   "checked": 1798034385,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -5294,6 +5294,104 @@
     },
     "https://weeklyworker.co.uk/worker/1509/success/": {
      "signature": "fc39f929645d20a0bded3f4d",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1508/": {
+   "checked": 1798034385,
+   "details_checked": 1798034385,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1508/snouts-in-the-trough/": {
+     "signature": "4cdd2d70d5f9990cee772918",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/letters/": {
+     "signature": "93fcc5282deae0d48655800e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/another-predator-escapes-justice/": {
+     "signature": "522f8de4f3e0e10c78ae2304",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/fetishising-revolutionary-crisis/": {
+     "signature": "ac8218554739f7dd45c546ba",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/hidden-divisions-in-collective/": {
+     "signature": "6377f7de3e4ab41b29307174",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/dark-underbelly-of-the-beast/": {
+     "signature": "856ae8265572e3a0038942d3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/third-war-begins/": {
+     "signature": "da8df1c84bdd4dfc1f233597",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/dont-mention-fake-anti-semitism/": {
+     "signature": "45aae1866f6085b369074da1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/online-communist-forum-sunday-september-29-5pm/": {
+     "signature": "97b25a2db0b1a353d589d9c7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1508/on-the-brink/": {
+     "signature": "648fffdd10b869b5c6f0b14b",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1507/": {
+   "checked": 1798034385,
+   "details_checked": 1798034385,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1507/upping-the-ante/": {
+     "signature": "a6bff1f17a915c17942f19c2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/letters/": {
+     "signature": "8404643c30bfb8985502fa8b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/a-hundred-years-is-enough/": {
+     "signature": "5f5c326f8bd9f4fdfeb4037b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/political-organisation-is-key/": {
+     "signature": "2a281c412dad3be398bb37fa",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/amy-leather-vanishes/": {
+     "signature": "1a93f5d432e754ebe14b5c8c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/best-laid-plans-go-awry/": {
+     "signature": "d10be07ab40fa576c4d9d4d3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/missing-a-trick/": {
+     "signature": "0e3ef1121c8128f68e667404",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/corbyns-maybe-party/": {
+     "signature": "f5f7ee3329c9ddad7b6ad5b1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/online-communist-forum-sunday-september-22-5pm/": {
+     "signature": "cc2407c1ed897f4cb5c8e24c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1507/do-your-bit/": {
+     "signature": "9df1a02c179d5b34b85c9e64",
      "validators": {}
     }
    },
@@ -23168,6 +23266,332 @@
    "title": "Success!",
    "date": "2024-10-03",
    "lead": "Well done, everybody! As I hoped, we not only reached the monthly Weekly Worker £2,250 fighting fund target for September, but smashed right through it!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/snouts-in-the-trough/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/snouts-in-the-trough/",
+   "title": "Snouts in the trough",
+   "date": "2024-09-26",
+   "lead": "Endless freebies, generous donations, lavish hospitality, talk of a ‘nest of vipers’ in No10 - welcome to the new Labour government. Yet again we see how corruption is built into the political system, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/letters/",
+   "title": "Letters",
+   "date": "2024-09-26",
+   "lead": "Auto Trot; Trans rant; Thumbs up?; Tired Stalinism; Fine writers",
+   "lead_source": "editorial",
+   "authors": [
+    "Arthur Bough",
+    "Brünnhilde Olding",
+    "Ben Rosenzweig",
+    "GG",
+    "Elijah Traven"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/another-predator-escapes-justice/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/another-predator-escapes-justice/",
+   "title": "Another predator escapes justice",
+   "date": "2024-09-26",
+   "lead": "Class society puts people at the mercy of sadists like Mohamed al-Fayed, says Paul Demarty. However, a counter-culture of radical egalitarianism can combat the established culture of abuse",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/fetishising-revolutionary-crisis/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/fetishising-revolutionary-crisis/",
+   "title": "Fetishising revolutionary crisis",
+   "date": "2024-09-26",
+   "lead": "Clinging to the general strike, and to the idea of taking the tide at the flood, is at the core of present failures. Mike Macnair argues that Steve Bloom’s call for ‘synthesis’ is badly misconceived",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/hidden-divisions-in-collective/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/hidden-divisions-in-collective/",
+   "title": "Hidden divisions in Collective",
+   "date": "2024-09-26",
+   "lead": "After the ‘private meeting’ of the former Labour leader and a host of other former this and thats, Carla Roberts investigates the disorientation of the soft left and the probable results",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/dark-underbelly-of-the-beast/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/dark-underbelly-of-the-beast/",
+   "title": "Dark underbelly of the beast",
+   "date": "2024-09-26",
+   "lead": "It comes with huge promises and many dangers. Robert James explores how capital seeks to make use of artificial intelligence at the expense of labour",
+   "lead_source": "editorial",
+   "authors": [
+    "Robert James"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/third-war-begins/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/third-war-begins/",
+   "title": "Third war begins",
+   "date": "2024-09-26",
+   "lead": "Despite supposedly working ‘tirelessly’ for peace, the US is doing nothing to hold Israel back. Yassamine Mather warns that the war on Lebanon could conceivably see Iran dragged into the conflict",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/dont-mention-fake-anti-semitism/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/dont-mention-fake-anti-semitism/",
+   "title": "Don’t mention fake anti-Semitism",
+   "date": "2024-09-26",
+   "lead": "Thousands marched in Liverpool to protest against Labour’s complicity with Israel, but, writes Ian Spencer, Lindsey German did not come out of things with flying colours",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/online-communist-forum-sunday-september-29-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/online-communist-forum-sunday-september-29-5pm/",
+   "title": "Online Communist Forum, Sunday September 29 5pm",
+   "date": "2024-09-26",
+   "lead": "Israel’s third Lebanon war has begun - political report from CPGB’s Provisional Central Committee, and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1508/on-the-brink/": {
+   "url": "https://weeklyworker.co.uk/worker/1508/on-the-brink/",
+   "title": "On the brink!",
+   "date": "2024-09-26",
+   "lead": "The good news, as we near the end of the Weekly Worker fighting fund campaign for September, is that we are now within touching distance of our £2,250 monthly target. With, as I write, five days still to go, we have in the kitty £2,122.50 - in other words, we’re just £127.50…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/upping-the-ante/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/upping-the-ante/",
+   "title": "Upping the ante",
+   "date": "2024-09-19",
+   "lead": "Vladimir Putin warns that we are on brink of nuclear war, writes Eddie Ford. Perhaps, not yet, but with the kabuki dance over Storm Shadows the evidence of ‘mission creep’ is unmistakable",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/letters/",
+   "title": "Letters",
+   "date": "2024-09-19",
+   "lead": "Programme; Soft?; Pet experts; One-off ban; Stalinist",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair",
+    "Hannu Reime",
+    "Andrew Northall",
+    "Elijah Traven",
+    "Tony Clark"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/a-hundred-years-is-enough/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/a-hundred-years-is-enough/",
+   "title": "A hundred years is enough",
+   "date": "2024-09-19",
+   "lead": "Three books, all published in 1924, laid the ideological groundwork for a Lenin cult, which is still responsible for the confessional sects and academic historians alike getting the Bolsheviks and the Russian Revolution so wrong. Lars T Lih shows that there was no Hegel moment, no April theses break, no conversion to Trotsky’s theory of permanent revolution. Lenin and the Bolsheviks consistently upheld revolutionary social democracy",
+   "lead_source": "editorial",
+   "authors": [
+    "Lars T Lih"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/political-organisation-is-key/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/political-organisation-is-key/",
+   "title": "Political organisation is key",
+   "date": "2024-09-19",
+   "lead": "Against the background of the escalation of the war in Ukraine, genocide in Gaza and a US election which may influence both, this month’s CPGB aggregate examined the drive to wider international conflict and the left’s political problems. Ian Spencer reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/amy-leather-vanishes/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/amy-leather-vanishes/",
+   "title": "Amy Leather vanishes",
+   "date": "2024-09-19",
+   "lead": "What lies behind the mid-term changes at the top? The central committee limits itself to a single gnomic pronouncement. Meanwhile, Paul Demarty investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/best-laid-plans-go-awry/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/best-laid-plans-go-awry/",
+   "title": "Best laid plans go awry",
+   "date": "2024-09-19",
+   "lead": "People Before Profit’s long held commitment to supporting a ‘left government’ led by Sinn Féin is heading for the rocks. But, argues Anne McShane, aspirations of becoming junior ministers were always about the lure of careerism and narrow personal advantage",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/missing-a-trick/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/missing-a-trick/",
+   "title": "Missing a trick",
+   "date": "2024-09-19",
+   "lead": "Gaby Rubin reviews Paul du Toit (writer/director) The unlikely secret agent Marylebone Theatre",
+   "lead_source": "editorial",
+   "authors": [
+    "Gaby Rubin"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/corbyns-maybe-party/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/corbyns-maybe-party/",
+   "title": "Corbyn’s maybe party",
+   "date": "2024-09-19",
+   "lead": "An eclectic mixture of soft lefts, reformist has-beens, committed localists, inveterate unity-mongers and the plain deluded have been secretly meeting. But, asks Carla Roberts, can we expect anything more than yet another Labour Party mark two?",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/online-communist-forum-sunday-september-22-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/online-communist-forum-sunday-september-22-5pm/",
+   "title": "Online Communist Forum, Sunday September 22 5pm",
+   "date": "2024-09-19",
+   "lead": "Israel’s terror attack on Lebanon - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1507/do-your-bit/": {
+   "url": "https://weeklyworker.co.uk/worker/1507/do-your-bit/",
+   "title": "Do your bit",
+   "date": "2024-09-19",
+   "lead": "Good news - the last week, as expected, saw a marked increase in the total raised for the Weekly Worker fighting fund for this month. £696 came our way - just less than the £705 we had after the first 11 days of September.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
