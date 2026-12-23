@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1797949113,
+   "checked": 1798067526,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798034385,
+   "checked": 1798067526,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -5392,6 +5392,108 @@
     },
     "https://weeklyworker.co.uk/worker/1507/do-your-bit/": {
      "signature": "9df1a02c179d5b34b85c9e64",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1506/": {
+   "checked": 1798067526,
+   "details_checked": 1798067526,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1506/it-will-happen-again/": {
+     "signature": "c32dacd6167ddad5016ee455",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/letters/": {
+     "signature": "cb672ec0470fc3414e731413",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/ethos-of-punishment/": {
+     "signature": "ff2dd34794bbfea90542639a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/campaign-continues-to-build/": {
+     "signature": "654fd41b1903410fb0e024ac",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/fiction-utopian-and-scientific/": {
+     "signature": "f5d74ed25978d442fa29055e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/matters-past-and-present/": {
+     "signature": "68caead13d1b39b9c1d39b13",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/another-useful-innocent/": {
+     "signature": "783778e8888eac640328fa78",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/hip-hoppers-with-a-cause/": {
+     "signature": "31d3039ae2515f43cf444421",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/no-illusions-in-histadrut/": {
+     "signature": "7496e324271c2c37c06b999e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/online-communist-forum-sunday-september-15-5pm/": {
+     "signature": "99a9d27f9391c7d319752537",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1506/supplement-next-week/": {
+     "signature": "28b5b7f89a71e2c398f53f11",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1505/": {
+   "checked": 1798067526,
+   "details_checked": 1798067526,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1505/gambling-on-all-out-war/": {
+     "signature": "41e78fe7baefd5d0e909d774",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/letters/": {
+     "signature": "0afbe15dcb88d1f868f0159f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/by-bomb-bullet-hunger-and-disease/": {
+     "signature": "3abb8b02a8ff616f7891c3a2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/a-total-not-a-partial-ban/": {
+     "signature": "ef8874305c965b72ffe5fb5f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/ancient-myths-as-todays-weapons/": {
+     "signature": "61c25622bbbcff3cd15d4c4b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/government-parties-rejected/": {
+     "signature": "3aff817d3cba8d00fb9556be",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/dont-bank-on-ayatollahs/": {
+     "signature": "083c1580705c0e0c9823ddd2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/revenge-on-the-internet/": {
+     "signature": "7e3b76a95fca727cd255ad71",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/online-communist-forum-sunday-september-8-5pm/": {
+     "signature": "73788e77efd967ff3d365d8e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1505/you-did-it/": {
+     "signature": "263bf05bbb266e5a4eab89c0",
      "validators": {}
     }
    },
@@ -23592,6 +23694,351 @@
    "title": "Do your bit",
    "date": "2024-09-19",
    "lead": "Good news - the last week, as expected, saw a marked increase in the total raised for the Weekly Worker fighting fund for this month. £696 came our way - just less than the £705 we had after the first 11 days of September.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/it-will-happen-again/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/it-will-happen-again/",
+   "title": "It will happen again",
+   "date": "2024-09-12",
+   "lead": "Sir Martin Moore-Bick’s report spreads blame around lavishly, but downplays the responsibility of government policy and institutional corruption, argues Mike Macnair",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/letters/",
+   "title": "Letters",
+   "date": "2024-09-12",
+   "lead": "Stalinist pedant; Hanging Lazare; IDF murder; Dirty war; Deep conspiracy",
+   "lead_source": "editorial",
+   "authors": [
+    "GG",
+    "Bruno Kretzschmar",
+    "International Solidarity Movement",
+    "Gerry Downing",
+    "Tony Clark"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/ethos-of-punishment/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/ethos-of-punishment/",
+   "title": "Ethos of punishment",
+   "date": "2024-09-12",
+   "lead": "Overcrowding is at an all-time high, showing yet again that prison does not work. Eddie Ford argues that we should help damaged people recover, not damage them further",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/campaign-continues-to-build/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/campaign-continues-to-build/",
+   "title": "Campaign continues to build",
+   "date": "2024-09-12",
+   "lead": "Restrictions on protests, attempts to intimidate activists and suspension of export licences testify to the fact that the establishment is under massive pressure from below, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/fiction-utopian-and-scientific/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/fiction-utopian-and-scientific/",
+   "title": "Fiction: utopian and scientific",
+   "date": "2024-09-12",
+   "lead": "We all have our ways of weighing up the probabilities, of orienting our moral sense. In his intriguing talk to Communist University 2024, Paul Demarty examines the changing face of utopian literature and the role it, and science fiction, can play in Marxist politics",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/matters-past-and-present/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/matters-past-and-present/",
+   "title": "Matters past and present",
+   "date": "2024-09-12",
+   "lead": "Historical and theoretical issues are important, but they should not be turned into obstacles. Steve Bloom critically defends Fourth International orthodoxy and, despite that, calls for revolutionary unity in the concluding part of his response to Mike Macnair",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Bloom"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/another-useful-innocent/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/another-useful-innocent/",
+   "title": "Another useful innocent",
+   "date": "2024-09-12",
+   "lead": "Nuclear power should be supported because it is conducive to trade union organisation and because it is a way of dealing with all that weapons-grade plutonium. So argues Leszek Karlik, a member of Poland’s soft-left Razem party",
+   "lead_source": "editorial",
+   "authors": [
+    "Leszek Karlik"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/hip-hoppers-with-a-cause/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/hip-hoppers-with-a-cause/",
+   "title": "Hip-hoppers with a cause",
+   "date": "2024-09-12",
+   "lead": "Billy Clark reviews Rich Peppiatt (director) Kneecap 2024, general release",
+   "lead_source": "editorial",
+   "authors": [
+    "Billy Clark"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/no-illusions-in-histadrut/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/no-illusions-in-histadrut/",
+   "title": "No illusions in Histadrut",
+   "date": "2024-09-12",
+   "lead": "There is no possibility of a united Jewish-Arab working class politics at this historic juncture. Meanwhile, Netanyahu is using every and any excuse to keep the war in Gaza going, writes Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/online-communist-forum-sunday-september-15-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/online-communist-forum-sunday-september-15-5pm/",
+   "title": "Online Communist Forum, Sunday September 15 5pm",
+   "date": "2024-09-12",
+   "lead": "Two candidates debate, six swing states decide - and they call that democracy. Political report from CPGB’s Provisional Central Committee, and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1506/supplement-next-week/": {
+   "url": "https://weeklyworker.co.uk/worker/1506/supplement-next-week/",
+   "title": "Supplement next week",
+   "date": "2024-09-12",
+   "lead": "I’m afraid I have to report on what is always the least productive part of the month for the Weekly Worker fighting fund - the second week, when we receive the least in terms of regular monthly payments, be they by standing order or PayPal.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/gambling-on-all-out-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/gambling-on-all-out-war/",
+   "title": "Gambling on all-out war?",
+   "date": "2024-09-05",
+   "lead": "In the current situation it is virtually impossible to predict how far Israel would be prepared to go in spreading the war, but its strategic aims are clear, argues Moshé Machover",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/letters/",
+   "title": "Letters",
+   "date": "2024-09-05",
+   "lead": "Machover rejected; Lazare goes; Lazare parting; Lazare replies; Being upfront; Climate hysteria; My trauma; Labour vote",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Tony Greenstein",
+    "Elijah Traven",
+    "Daniel Lazare",
+    "Ansell Eade",
+    "David Douglass",
+    "Brynhilda Olding",
+    "David Lindsay"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/by-bomb-bullet-hunger-and-disease/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/by-bomb-bullet-hunger-and-disease/",
+   "title": "By bomb, bullet, hunger and disease",
+   "date": "2024-09-05",
+   "lead": "Israel is trying to drive the Palestinian population to misery, despair and surrender with the overriding aim of ethnic cleansing and, failing that, genocide, writes Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/a-total-not-a-partial-ban/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/a-total-not-a-partial-ban/",
+   "title": "A total, not a partial, ban",
+   "date": "2024-09-05",
+   "lead": "Medics testify in an open letter to Sir Keir Starmer that the IDF is deliberately targeting children, hospitals and healthworkers. They call for ending economic, diplomatic and military support, reports James Linney",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/ancient-myths-as-todays-weapons/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/ancient-myths-as-todays-weapons/",
+   "title": "Ancient myths as today’s weapons",
+   "date": "2024-09-05",
+   "lead": "Prime ministers from David Ben Gurion to Benjamin Netanyahu have quoted biblical stories of a promised land, conquest and imperial glory. Jack Conrad shows that, while this owes little or nothing to actual history, it does serve as standard Zionist ideological cover for colonisation, ethnic cleansing and genocide",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/government-parties-rejected/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/government-parties-rejected/",
+   "title": "Government parties rejected",
+   "date": "2024-09-05",
+   "lead": "Alternative für Deutschland was the clear winner in state elections and the establishment has been rattled. But what to make of former ‘official communist’ Sahra Wagenknecht and her BSW? Carla Roberts investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/dont-bank-on-ayatollahs/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/dont-bank-on-ayatollahs/",
+   "title": "Don’t bank on ayatollahs",
+   "date": "2024-09-05",
+   "lead": "There are those, including on the ‘left’, who credit the Islamic Republic with being a bulwark of ‘anti‑imperialism’ and potentially the nemesis of Israel and US hegemony, writes Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/revenge-on-the-internet/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/revenge-on-the-internet/",
+   "title": "Revenge on the internet",
+   "date": "2024-09-05",
+   "lead": "Encryption can be broken with a $5 wrench. The legal actions against Telegram and X show the fragility of free expression in the face of state power, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/online-communist-forum-sunday-september-8-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/online-communist-forum-sunday-september-8-5pm/",
+   "title": "Online Communist Forum, Sunday September 8 5pm",
+   "date": "2024-09-05",
+   "lead": "Israel’s general strike: what it is and what it isn’t - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1505/you-did-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1505/you-did-it/",
+   "title": "You did it!",
+   "date": "2024-09-05",
+   "lead": "Many readers will no doubt recall that, as we approached the end of July’s Weekly Worker fighting fund, I pointed out that we were just £138 short of our £2,250 monthly target. One comrade in particular responded immediately - AC transferred exactly £138 via PayPal within hours!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
