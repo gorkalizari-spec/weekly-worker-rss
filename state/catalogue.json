@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1797981445,
+   "checked": 1798093264,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798067526,
+   "checked": 1798093264,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -5494,6 +5494,104 @@
     },
     "https://weeklyworker.co.uk/worker/1505/you-did-it/": {
      "signature": "263bf05bbb266e5a4eab89c0",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1504/": {
+   "checked": 1798093264,
+   "details_checked": 1798093264,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1504/end-of-the-beginning/": {
+     "signature": "28d5b8cdc0d035e74ee223b1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/letters/": {
+     "signature": "0fa6c7364e71d7ed3478552a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/things-can-only-get-worse/": {
+     "signature": "d2203f6f9d7921a63f061868",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/fascism-threatens-democracy/": {
+     "signature": "e6715910bf420dc8a7f00c18",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/solidarity-not-sectionalism/": {
+     "signature": "008f865ef7a76952ef8445c5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/historical-and-methodological-differences/": {
+     "signature": "58746ee113cb2e11d5fa29d0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/nuclear-powers-useful-idiots/": {
+     "signature": "efca3b002ced076284fdba19",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/not-two-equals/": {
+     "signature": "d8333a7dc37686a533c22aa2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/online-communist-forum-sunday-september-1-5pm/": {
+     "signature": "640a3816a20daaea9a056c4a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1504/see-us-through/": {
+     "signature": "9ab2b2984962aee45272eb45",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1503/": {
+   "checked": 1798093264,
+   "details_checked": 1798093264,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1503/after-the-riots/": {
+     "signature": "cbef9d9a39d29259ed49aa66",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/letters/": {
+     "signature": "f2cbb69f38f686ea916fe924",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/at-an-impasse/": {
+     "signature": "38b2eb39e764da28a0d829d9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/combat-the-far-right-online/": {
+     "signature": "cb36a450e63f26ecf78ffad6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/natures-gift-to-humanity/": {
+     "signature": "3c4bb6ca348de8d63663fe9a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/notes-on-the-war/": {
+     "signature": "1620ca7a581a858a03da97f8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/debating-in-urgent-times/": {
+     "signature": "5b5d319761652e9185cfda3c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/fight-ideas-with-ideas/": {
+     "signature": "c43b6daf6bd03ca4783a6175",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/online-communist-forum-sunday-august-25-5pm/": {
+     "signature": "279e9e266ac6d756da56459d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1503/what-is-lacking/": {
+     "signature": "81556dfe8c5fc79efa7c95b5",
      "validators": {}
     }
    },
@@ -24049,6 +24147,331 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1504/end-of-the-beginning/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/end-of-the-beginning/",
+   "title": "End of the beginning",
+   "date": "2024-08-29",
+   "lead": "With the Democratic national convention safely wound up, Paul Demarty assesses the presidential race and peers into an uncertain future",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/letters/",
+   "title": "Letters",
+   "date": "2024-08-29",
+   "lead": "Far right; Dan Lazare; Identity; Wrecking ball; Cracking down?; Apology",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Belbin",
+    "Jack Conrad",
+    "Kieron Smith",
+    "GG",
+    "David Lindsay",
+    "John Smithee"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/things-can-only-get-worse/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/things-can-only-get-worse/",
+   "title": "Things can only get worse",
+   "date": "2024-08-29",
+   "lead": "With three of the top five landlords in parliament Labour MPs, we are seeing a petty-bourgeoisification at the top of the party, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/fascism-threatens-democracy/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/fascism-threatens-democracy/",
+   "title": "Fascism threatens ‘democracy’",
+   "date": "2024-08-29",
+   "lead": "If Israel is not yet a fascist state, it is teetering on the brink, says Steve Freeman of the Republican Labour Education Forum. The comrade restates his case for a federal republic",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/solidarity-not-sectionalism/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/solidarity-not-sectionalism/",
+   "title": "Solidarity, not sectionalism",
+   "date": "2024-08-29",
+   "lead": "While communists want to abolish existing gender hierarchies, it does not follow that we should want to abolish gender as such. Mike Macnair responds to proposals for a communist programme on trans liberation",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "anthropology": "Anthropology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/historical-and-methodological-differences/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/historical-and-methodological-differences/",
+   "title": "Historical and methodological differences",
+   "date": "2024-08-29",
+   "lead": "Because revolutions have failed, that does not mean they were bound to fail. Steve Bloom continues his exploration of revolutionary strategy and history",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Bloom"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/nuclear-powers-useful-idiots/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/nuclear-powers-useful-idiots/",
+   "title": "Nuclear power’s useful idiots",
+   "date": "2024-08-29",
+   "lead": "Advocates claim that nuclear power is essential if humanity is to enjoy a life of abundance and nature is to have room to flourish. But, says Jack Conrad, that is falling for a big lie",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/not-two-equals/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/not-two-equals/",
+   "title": "Not two equals",
+   "date": "2024-08-29",
+   "lead": "Despite the reactionary nature of the Iranian dictatorship, there can be no drawing of an equivalence with Israel. Netanyahu’s government is doing its utmost to turn the West Bank into another Gaza and drag the whole region into war, says Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/online-communist-forum-sunday-september-1-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/online-communist-forum-sunday-september-1-5pm/",
+   "title": "Online Communist Forum, Sunday September 1 5pm",
+   "date": "2024-08-29",
+   "lead": "Israel moves to turn the West Bank into another Gaza and drag the whole region into war - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1504/see-us-through/": {
+   "url": "https://weeklyworker.co.uk/worker/1504/see-us-through/",
+   "title": "See us through!",
+   "date": "2024-08-29",
+   "lead": "With, as I write, three days still to go in August, we are now just £137 short of our monthly £2,250 fighting fund target. In other words, so far £2,113 has been donated to the Weekly Worker by our readers and supporters.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/after-the-riots/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/after-the-riots/",
+   "title": "After the riots",
+   "date": "2024-08-22",
+   "lead": "Racist violence erupted in almost every part of Britain. We need a better response than liberal hand-wringing and blinkered economism, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/letters/",
+   "title": "Letters",
+   "date": "2024-08-22",
+   "lead": "Trans liberation; Biblical quotes; Mind-controlled; Dog shit",
+   "lead_source": "editorial",
+   "authors": [
+    "Brunhilda O",
+    "Andrew Northall",
+    "Tony Clark",
+    "Bruno Kretzschmar"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/at-an-impasse/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/at-an-impasse/",
+   "title": "At an impasse",
+   "date": "2024-08-22",
+   "lead": "Paul Russell looks at the extraordinary difficulties in finding a prime minister who can command a workable majority. However, Marine Le Pen’s National Rally seems quite content to bide its time till the 2027 presidential election",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Russell"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/combat-the-far-right-online/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/combat-the-far-right-online/",
+   "title": "Combat the far right online",
+   "date": "2024-08-22",
+   "lead": "Social media and encrypted messaging are being used by the far right to shape politics. How should the left respond? Carl Collins thinks we should consider throwing away our leaflets and take to our keyboards",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/natures-gift-to-humanity/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/natures-gift-to-humanity/",
+   "title": "Nature’s gift to humanity?",
+   "date": "2024-08-22",
+   "lead": "It is neither particularly expensive nor particularly dangerous. Using nuclear energy is, though, essential if we are to enjoy a life of abundance and nature is to have room to flourish, claims Emil Jacobs",
+   "lead_source": "editorial",
+   "authors": [
+    "Emil Jacobs"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2024-08-22",
+   "lead": "Ukraine’s surprise attack on the Kursk oblast is a daring move, a military gamble, says Jack Conrad. It certainly exposes the one-dimensional thinking of Russia’s high command",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/debating-in-urgent-times/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/debating-in-urgent-times/",
+   "title": "Debating in urgent times",
+   "date": "2024-08-22",
+   "lead": "Against a background of a much expected Labour landslide, war in Gaza and Ukraine, the drive to encircle China and the looming threats of generalised nuclear exchange and climate breakdown, Ian Spencer and Carla Roberts report on this year’s talks",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/fight-ideas-with-ideas/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/fight-ideas-with-ideas/",
+   "title": "Fight ideas with ideas",
+   "date": "2024-08-22",
+   "lead": "Labour has vowed to crack down on ‘hateful beliefs’ associated with the far right and extreme misogyny. But what about anti-Zionism, asks Eddie Ford, which we are told equals anti-Semitism?",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/online-communist-forum-sunday-august-25-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/online-communist-forum-sunday-august-25-5pm/",
+   "title": "Online Communist Forum, Sunday August 25 5pm",
+   "date": "2024-08-22",
+   "lead": "Kursk in focus - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1503/what-is-lacking/": {
+   "url": "https://weeklyworker.co.uk/worker/1503/what-is-lacking/",
+   "title": "What is lacking!",
+   "date": "2024-08-22",
+   "lead": "Readers may recall that three weeks ago, in the issue just before our summer break (August 1), I reported that in July we had smashed through our monthly £2,250 fighting fund target, raising no less than £2,847. Just what we needed!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -27523,7 +27946,7 @@
      "the-left": "The left"
     },
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": true
    },
    "democracy-state": {
@@ -27541,7 +27964,7 @@
      "political-islam": "Political Islam"
     },
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": true
    },
    "imperialism-war": {
@@ -27555,7 +27978,7 @@
      "protoimperialism": "Protoimperialism"
     },
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": true
    },
    "capitalism-crisis": {
@@ -27568,7 +27991,7 @@
      "finance-capital": "Finance capital"
     },
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": true
    },
    "society-culture": {
@@ -27589,7 +28012,7 @@
      "womens-liberation": "Women's liberation"
     },
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": true
    },
    "cpgb-news": {
@@ -27597,7 +28020,7 @@
     "parents": {},
     "children": {},
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": false
    },
    "us-left": {
@@ -27607,7 +28030,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": false
    },
    "spartacist-league-and-descendants": {
@@ -27637,7 +28060,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": false
    },
    "reports": {
@@ -27647,7 +28070,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": false
    },
    "left-unity-group": {
@@ -27657,7 +28080,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": false
    },
    "global-left": {
@@ -27677,7 +28100,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": false
    },
    "events": {
@@ -27687,7 +28110,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": false
    },
    "european-left": {
@@ -27697,7 +28120,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-11-26",
+    "checked": "2026-12-24",
     "in_menu": false
    },
    "communist-party-of-britain": {
