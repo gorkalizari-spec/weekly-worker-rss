@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1798034385,
+   "checked": 1798153388,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798121223,
+   "checked": 1798153388,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -5682,6 +5682,100 @@
     },
     "https://weeklyworker.co.uk/worker/1501/august-break/": {
      "signature": "4188985e72f493f1b5472a8f",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1500/": {
+   "checked": 1798153388,
+   "details_checked": 1798153388,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1500/crime-and-revenge/": {
+     "signature": "25486c8c4830f859f27feaec",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/letters/": {
+     "signature": "e33703c6dc601b162aaacf11",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/a-grand-get-together/": {
+     "signature": "caaff57468e50ef0929fd1f7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/from-kick-off-to-finish/": {
+     "signature": "6ec532d618f6efb86854c556",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/fragile-unpopular-front/": {
+     "signature": "dc92f3e977285270c5e62d9f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/no-driver-at-the-wheel/": {
+     "signature": "1f793013f289d5d9870449df",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/primary-task-set/": {
+     "signature": "602dd7c4a756148a000ded8d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/rats-in-a-sack/": {
+     "signature": "efda67ced64efe7841e3fce2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/online-communist-forum-sunday-july-21-5pm/": {
+     "signature": "bfcc725e5cf8537e974dfbbf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1500/more-than-possible/": {
+     "signature": "0ab03d598efe12b26dc92506",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1499/": {
+   "checked": 1798153388,
+   "details_checked": 1798153388,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1499/a-gaza-election/": {
+     "signature": "1b0089e502eedc3479e6d607",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1499/letters/": {
+     "signature": "01136be6d03ef96e3a9ac4eb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1499/not-marvellous-at-all/": {
+     "signature": "7be8e683108f4ea4b0fec48a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1499/reform-ltd-gets-five/": {
+     "signature": "cd0c5d66335ad52712ba89bf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1499/counting-the-dead/": {
+     "signature": "f5290d45ebc3dad735de917b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1499/reeves-and-her-securonomics/": {
+     "signature": "1915843569f73b6a65528757",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1499/no-solutions-on-offer/": {
+     "signature": "87e4a89fe9a4bbc2d7609c1c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1499/online-communist-forum-sunday-july-14-5pm/": {
+     "signature": "6766e022c9e87a8f64655a66",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1499/keep-it-coming/": {
+     "signature": "056be199a97920fbaafdb7d7",
      "validators": {}
     }
    },
@@ -24847,6 +24941,319 @@
    "title": "August break",
    "date": "2024-07-25",
    "lead": "With Communist University just about to start, we’re only one issue away from our usual two week break, and at the moment it certainly looks like I’ll be able to give you some good news before we have that fortnight off!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/crime-and-revenge/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/crime-and-revenge/",
+   "title": "Crime and revenge",
+   "date": "2024-07-18",
+   "lead": "Eddie Ford welcomes the early release of prisoners, but the emphasis should be on rehabilitation, not crisis management",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour",
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/letters/",
+   "title": "Letters",
+   "date": "2024-07-18",
+   "lead": "NUM and Labour; Pre-revolutionary; American bills; Trump assassin",
+   "lead_source": "editorial",
+   "authors": [
+    "David John Douglass",
+    "Tony Clark",
+    "Jason Patrick Quinn",
+    "Bruno Kretzschmar"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/a-grand-get-together/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/a-grand-get-together/",
+   "title": "A grand get-together",
+   "date": "2024-07-18",
+   "lead": "Durham Miners Gala has always been a celebration of the labour and trade union movement. But this year, reports Ian Spencer, it had a special poignancy",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/from-kick-off-to-finish/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/from-kick-off-to-finish/",
+   "title": "From kick-off to finish",
+   "date": "2024-07-18",
+   "lead": "Carl Collins examines the current state of the beautiful game that is now worth billions, its origins in violent country ways and the influence of the far right",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Collins"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/fragile-unpopular-front/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/fragile-unpopular-front/",
+   "title": "Fragile unpopular front",
+   "date": "2024-07-18",
+   "lead": "Unity with the neoliberal Macronites made the Nouveau Front Populaire the largest bloc in the lower house. But, Mike Macnair warns, the signs of fragmentation are already all too apparent, and there is a real danger that Marine Le Pen will have a successful presidential run in 2027",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/no-driver-at-the-wheel/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/no-driver-at-the-wheel/",
+   "title": "No driver at the wheel",
+   "date": "2024-07-18",
+   "lead": "The incumbent is not all there; the challenger nearly dies in an assassination attempt. All the more reason to ditch the entire US presidential system, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/primary-task-set/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/primary-task-set/",
+   "title": "Primary task set",
+   "date": "2024-07-18",
+   "lead": "Theory and programme are treated seriously, but there are leftist and anarchistic carryovers. Martin Greenfield reports on the Revolutionary Communist Organisation conference in Australia and the next steps that are needed in what will doubtless be a long journey",
+   "lead_source": "editorial",
+   "authors": [
+    "Martin Greenfield"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/rats-in-a-sack/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/rats-in-a-sack/",
+   "title": "Rats in a sack",
+   "date": "2024-07-18",
+   "lead": "Local assemblies are a recipe for chaos, confusion and ineffectiveness. Jeremy Corbyn continues to disappoint, writes Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/online-communist-forum-sunday-july-21-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/online-communist-forum-sunday-july-21-5pm/",
+   "title": "Online Communist Forum, Sunday July 21 5pm",
+   "date": "2024-07-18",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1500/more-than-possible/": {
+   "url": "https://weeklyworker.co.uk/worker/1500/more-than-possible/",
+   "title": "More than possible",
+   "date": "2024-07-18",
+   "lead": "We are hoping Weekly Worker readers and supporters will ensure that we reach our monthly £2,250 fighting fund target in July and right now things are looking reasonably good. Thanks to a total of £646 that came our way over the last seven days, we now have £1,471 in the kitty!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/a-gaza-election/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/a-gaza-election/",
+   "title": "A Gaza election?",
+   "date": "2024-07-11",
+   "lead": "The low turnout and lack of enthusiasm for Labour could not prevent a Tory bloodbath on July 4. Paul Demarty examines the results, and warns of the right’s hidden strength",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/letters/",
+   "title": "Letters",
+   "date": "2024-07-11",
+   "lead": "BRS transition; BRS first; Own petard; Interesting; Post-election; Tolerance",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Bernardo Creadli",
+    "Gaby Rubin",
+    "John Smithee",
+    "Carl Collins",
+    "Bruno Kretzschmar"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/not-marvellous-at-all/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/not-marvellous-at-all/",
+   "title": "Not marvellous at all",
+   "date": "2024-07-11",
+   "lead": "Carla Roberts looks at the deluded souls who are celebrating the low turnout, Labour’s poor share of the vote and the election of four petty bourgeois independents",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/reform-ltd-gets-five/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/reform-ltd-gets-five/",
+   "title": "Reform Ltd gets five",
+   "date": "2024-07-11",
+   "lead": "Politics continues to move to the right, with Reform UK now having a ‘bridgehead’ of MPs, writes Eddie Ford. What happens next with the Tories, now that Kemi Badenoch is the front-runner, remains to be seen",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/counting-the-dead/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/counting-the-dead/",
+   "title": "Counting the dead",
+   "date": "2024-07-11",
+   "lead": "As the genocidal assault on the Palestinian population of Gaza continues, Israel is doing its damnedest to downplay the death toll. But, says, Ian Spencer, if anything, the figures issued by the Gaza health ministry are an underestimate",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/reeves-and-her-securonomics/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/reeves-and-her-securonomics/",
+   "title": "Reeves and her ‘securonomics’",
+   "date": "2024-07-11",
+   "lead": "Labour’s leadership is relying on big business to bring the economic growth needed to fix ‘broken Britain’. Michael Roberts predicts a one-term government",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "labour": "Labour",
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/no-solutions-on-offer/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/no-solutions-on-offer/",
+   "title": "No solutions on offer",
+   "date": "2024-07-11",
+   "lead": "Masoud Pezeshkian was elected on a wave of unenthusiasm. Yassamine Mather looks at the challenges facing the new president",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/online-communist-forum-sunday-july-14-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/online-communist-forum-sunday-july-14-5pm/",
+   "title": "Online Communist Forum, Sunday July 14 5pm",
+   "date": "2024-07-11",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1499/keep-it-coming/": {
+   "url": "https://weeklyworker.co.uk/worker/1499/keep-it-coming/",
+   "title": "Keep it coming",
+   "date": "2024-07-11",
+   "lead": "So far, so good. After 10 days of the Weekly Worker’s July fighting fund, we are hitting the right speed, as we aim to reach that much needed monthly target of £2,250.",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
