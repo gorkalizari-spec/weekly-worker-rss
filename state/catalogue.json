@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1798006407,
+   "checked": 1798121223,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798093264,
+   "checked": 1798121223,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -5592,6 +5592,96 @@
     },
     "https://weeklyworker.co.uk/worker/1503/what-is-lacking/": {
      "signature": "81556dfe8c5fc79efa7c95b5",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1502/": {
+   "checked": 1798121223,
+   "details_checked": 1798121223,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1502/delusions-of-techno-fix/": {
+     "signature": "accca799421694f9e0da5544",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1502/letters/": {
+     "signature": "466796cfb477df3cdb3786ee",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1502/communist-university-2024/": {
+     "signature": "9b08fffc49d7d496b9b9ba2a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1502/donald-the-fuhrer/": {
+     "signature": "7a397be76d5bcad0eead26e7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1502/free-speech-including-for-opponents/": {
+     "signature": "ebe8f46834d87a025d0dc861",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1502/in-search-of-a-synthesis/": {
+     "signature": "fd94da8421e886f7d807c17d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1502/trying-to-provoke-a-wider-conflict/": {
+     "signature": "bd721be7558284852d5c885c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1502/nothing-to-see-here/": {
+     "signature": "83d56fb138f8d302315a51d0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1502/what-a-month/": {
+     "signature": "63ca64cedc9863146a227633",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1501/": {
+   "checked": 1798121223,
+   "details_checked": 1798121223,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1501/a-day-of-chaos/": {
+     "signature": "7746542e62de4dc2fd4aaca9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1501/letters/": {
+     "signature": "dfdae383c3ad7a0bd3285b82",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1501/locusts-versus-vampires/": {
+     "signature": "59ac869c8187d5329f4f31e8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1501/promise-myth-as-template/": {
+     "signature": "72ecea5110764985a54a9565",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1501/flip-flopping-programmatically/": {
+     "signature": "7735c83b6de4791e0d3e72e3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1501/law-of-the-land/": {
+     "signature": "239cacffa230e92422cbd251",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1501/a-very-labour-ban/": {
+     "signature": "2f59de18c9eaa42d7239c68f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1501/online-communist-forum-sunday-july-28-5pm/": {
+     "signature": "82ea0792365834c0b57de062",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1501/august-break/": {
+     "signature": "4188985e72f493f1b5472a8f",
      "validators": {}
     }
    },
@@ -24462,6 +24552,301 @@
    "title": "What is lacking!",
    "date": "2024-08-22",
    "lead": "Readers may recall that three weeks ago, in the issue just before our summer break (August 1), I reported that in July we had smashed through our monthly £2,250 fighting fund target, raising no less than £2,847. Just what we needed!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/delusions-of-techno-fix/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/delusions-of-techno-fix/",
+   "title": "Delusions of techno-fix",
+   "date": "2024-08-01",
+   "lead": "Instead of dealing with the root causes of the climate crisis, there is a frantic search for technological solutions. However, argues Jack Conrad, there is a real danger of making what is already bad, badder still",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "keynesianism": "Keynesianism",
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/letters/",
+   "title": "Letters",
+   "date": "2024-08-01",
+   "lead": "Trans freedom; Welcome here; Communism?; Segregation",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad",
+    "John Smithee",
+    "Louis Shawcross",
+    "Gaby Rubin"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/communist-university-2024/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/communist-university-2024/",
+   "title": "Communist University 2024",
+   "date": "2024-08-01",
+   "lead": "Saturday August 3 to Saturday August 10, central London",
+   "lead_source": "editorial",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/donald-the-fuhrer/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/donald-the-fuhrer/",
+   "title": "Donald the Führer?",
+   "date": "2024-08-01",
+   "lead": "Liberal hysteria about Trump abolishing presidential elections - even being a new Hitler - sees the BBC acting as mere propagandists for the US Democrats, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/free-speech-including-for-opponents/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/free-speech-including-for-opponents/",
+   "title": "Free speech, including for opponents",
+   "date": "2024-08-01",
+   "lead": "Labour has dumped Tory culture war ‘free speech’ legislation. Mike Macnair explains why any left promotion of speech control legitimises the imposition of speech controls by the right",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/in-search-of-a-synthesis/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/in-search-of-a-synthesis/",
+   "title": "In search of a synthesis",
+   "date": "2024-08-01",
+   "lead": "General strikes can be a tactic. But do they amount to a strategy? Steve Bloom calls for a positive resolution of the differences he has with Mike Macnair’s Revolutionary strategy",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Bloom"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/trying-to-provoke-a-wider-conflict/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/trying-to-provoke-a-wider-conflict/",
+   "title": "Trying to provoke a wider conflict",
+   "date": "2024-08-01",
+   "lead": "Assassinating a Hezbollah, then a Hamas leader, is yet another dangerous escalation. Meanwhile, notes Yassamine Mather, general Sir Roly Walker talks about an ‘axis of upheaval’ and being three years from war",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/nothing-to-see-here/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/nothing-to-see-here/",
+   "title": "Nothing to see here",
+   "date": "2024-08-01",
+   "lead": "Protests are erupting against overtourism, but the problem is unlikely to go away without fundamental changes to the political economy, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1502/what-a-month/": {
+   "url": "https://weeklyworker.co.uk/worker/1502/what-a-month/",
+   "title": "What a month!",
+   "date": "2024-08-01",
+   "lead": "Last week I reported that we were just £138 short of our monthly £2,250 target for July, with a week still to go. Well, what a response there’s been!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/a-day-of-chaos/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/a-day-of-chaos/",
+   "title": "A day of chaos",
+   "date": "2024-07-25",
+   "lead": "After a botched software upgrade, Microsoft’s Blue Friday outage shows the price of putting software and IT infrastructure under the rule of capital, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "finance-capital": "Finance capital"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/letters/",
+   "title": "Letters",
+   "date": "2024-07-25",
+   "lead": "Israeli nation; Soviet muddle; RCO points; RCO trans; Hardie, a liberal?; Mine’s a pint; Spit on Pinochet",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman",
+    "Daniel Lazare",
+    "Max Jacobi",
+    "Brunhilda O",
+    "Dave Douglass",
+    "John Smithee",
+    "K Sean Vincent"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/locusts-versus-vampires/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/locusts-versus-vampires/",
+   "title": "Locusts versus vampires",
+   "date": "2024-07-25",
+   "lead": "As a matter of basic principle, Maciej Zurowski opposes the ban on the anti-establishment news magazine Compact. However, it is clear that those advocating a bloc of two classes, workers and industrial capitalists, have momentum behind them. The forces of liberalism, including the liberal left, are in a panic",
+   "lead_source": "editorial",
+   "authors": [
+    "Maciej Zurowski"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/promise-myth-as-template/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/promise-myth-as-template/",
+   "title": "Promise myth as template",
+   "date": "2024-07-25",
+   "lead": "An ancient saga is harnessed in service of settler-colonisation. Moshé Machover looks at how modern Zionism not only forged a nation through religion, but finds justification for ethnic cleansing and genocide in the words of Yahweh",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/flip-flopping-programmatically/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/flip-flopping-programmatically/",
+   "title": "Flip-flopping programmatically",
+   "date": "2024-07-25",
+   "lead": "Marcus Strom reviews David Lockwood The politics of the Malayan Communist Party from 1930 to 1948 NUS Press, 2024, pp248, £31",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "stalinism": "Stalinism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/law-of-the-land/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/law-of-the-land/",
+   "title": "Law of the land",
+   "date": "2024-07-25",
+   "lead": "Benjamin Netanyahu took to X to denounce the ICJ’s advisory opinion on the illegality of Israel still holding Palestinian territory captured in 1967. Biblical myth supposedly trumps international law. But, as Mike Macnair says, the opinion has some considerable legal significance. That is why the mass media in Britain has been so quiet",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/a-very-labour-ban/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/a-very-labour-ban/",
+   "title": "A very Labour ban",
+   "date": "2024-07-25",
+   "lead": "Eddie Ford welcomes any moves towards promoting public health, but a total ban on smoking - as with the so-called ‘war on drugs’ - is senseless and likely to be counterproductive",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/online-communist-forum-sunday-july-28-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/online-communist-forum-sunday-july-28-5pm/",
+   "title": "Online Communist Forum, Sunday July 28 5pm",
+   "date": "2024-07-25",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1501/august-break/": {
+   "url": "https://weeklyworker.co.uk/worker/1501/august-break/",
+   "title": "August break",
+   "date": "2024-07-25",
+   "lead": "With Communist University just about to start, we’re only one issue away from our usual two week break, and at the moment it certainly looks like I’ll be able to give you some good news before we have that fortnight off!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
