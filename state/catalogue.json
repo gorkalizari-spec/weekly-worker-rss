@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1798093264,
+   "checked": 1798179806,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798153388,
+   "checked": 1798179806,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -5776,6 +5776,100 @@
     },
     "https://weeklyworker.co.uk/worker/1499/keep-it-coming/": {
      "signature": "056be199a97920fbaafdb7d7",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1498/": {
+   "checked": 1798179806,
+   "details_checked": 1798179806,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1498/nigels-me-too-moment/": {
+     "signature": "ee63ca69991edaa567dea54e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1498/letters/": {
+     "signature": "53814d39bd6a2cca5120bc15",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1498/searching-for-solutions/": {
+     "signature": "9d0a5742f605ab5bdbd2e3ff",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1498/dont-expect-much/": {
+     "signature": "280f6fd8c955c5b6c20badbf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1498/thoughts-from-afar/": {
+     "signature": "b9de59f82635ddef4eb7041d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1498/best-hope-for-progress/": {
+     "signature": "af395ad0b904be80916a200f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1498/denialism-in-the-circles-of-hell/": {
+     "signature": "3efaf38569a68b7c369916af",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1498/online-communist-forum-sunday-july-7-5pm/": {
+     "signature": "5d409d1284a7682fd4ba3f43",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1498/you-did-it/": {
+     "signature": "bbf6843f2861013c0f583965",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1497/": {
+   "checked": 1798179806,
+   "details_checked": 1798179806,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1497/free-at-last/": {
+     "signature": "e1e6bc6c9e61ff5f98a10924",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/letters/": {
+     "signature": "122254acc8c6d3147699f6d3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/fissures-and-fusions/": {
+     "signature": "a5bf198b257c7c87cca060cc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/bookies-mugs-and-pollsters/": {
+     "signature": "08092da26763df3b145de46d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/not-about-to-be-overthrown/": {
+     "signature": "e8b222fe98ccd85f7eae9631",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/minimum-programme-again/": {
+     "signature": "11508101f656327c42e6d957",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/right-questions-wrong-answers/": {
+     "signature": "598ad017cd107b4946a37233",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/upping-the-fight/": {
+     "signature": "ad171e159a46cfb4adc155f5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/online-communist-forum-sunday-june-30-5pm/": {
+     "signature": "2bc73b1e3f852f4b2c402dc2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1497/four-days-left/": {
+     "signature": "2d1411fe7353a1e314bf16a3",
      "validators": {}
     }
    },
@@ -25264,6 +25358,320 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1498/nigels-me-too-moment/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/nigels-me-too-moment/",
+   "title": "Nigel’s me too moment",
+   "date": "2024-07-04",
+   "lead": "Reform UK attracts bigots like flies to shit. Meanwhile, the mainstream parties parade their anti-racist credentials and compete over who can be most beastly to migrants. The irony is not lost on Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1498/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/letters/",
+   "title": "Letters",
+   "date": "2024-07-04",
+   "lead": "Third-campist; Good old SPGB; Unconscious; Well done, Carla",
+   "lead_source": "editorial",
+   "authors": [
+    "Gerry Downing",
+    "Howard Moss",
+    "Tony Clark",
+    "Bruno Kretzschmar"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1498/searching-for-solutions/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/searching-for-solutions/",
+   "title": "Searching for solutions",
+   "date": "2024-07-04",
+   "lead": "One-state, two-state, federal one-state ‘solutions’ - all constitute a danger when it comes to navigating the way out of the hell that imperialism and Zionist settler-colonialism has created. Jack Conrad presents the communist alternative to economistic Zionism, PLO capitulation and the dead-end of Hamas tailism",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1498/dont-expect-much/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/dont-expect-much/",
+   "title": "Don’t expect much",
+   "date": "2024-07-04",
+   "lead": "Most voters did not vote. That might or might not change in the second round. But, says Yassamine Mather, whatever happens, the supreme leader will remain in charge",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1498/thoughts-from-afar/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/thoughts-from-afar/",
+   "title": "Thoughts from afar",
+   "date": "2024-07-04",
+   "lead": "Which way for the DSA? There are those who hanker after a Labor Party based on the trade unions, like the Labour Party in Britain. Max Shanly offers some considered words of advice",
+   "lead_source": "editorial",
+   "authors": [
+    "Max Shanly"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour",
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1498/best-hope-for-progress/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/best-hope-for-progress/",
+   "title": "Best hope for progress?",
+   "date": "2024-07-04",
+   "lead": "Michael Roberts reviews Ruchir Sharma What went wrong with capitalism? Allen Lane 2024, pp384, £10.99",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "keynesianism": "Keynesianism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1498/denialism-in-the-circles-of-hell/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/denialism-in-the-circles-of-hell/",
+   "title": "Denialism in the circles of hell",
+   "date": "2024-07-04",
+   "lead": "America has armed, financed and diplomatically supported Israel throughout the Gaza war. That makes it complicit in genocide, argues Paul Demarty. Yet, as the death toll remorselessly rises, the House of Representatives votes to deny the evidence",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1498/online-communist-forum-sunday-july-7-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/online-communist-forum-sunday-july-7-5pm/",
+   "title": "Online Communist Forum, Sunday July 7 5pm",
+   "date": "2024-07-04",
+   "lead": "UK politics after July 4: political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1498/you-did-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1498/you-did-it/",
+   "title": "You did it!",
+   "date": "2024-07-04",
+   "lead": "A big thank you to all our readers and supporters who helped us get over the line in June and raise that much needed monthly total of £2,250 for the Weekly Worker fighting fund!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/free-at-last/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/free-at-last/",
+   "title": "Free at last!",
+   "date": "2024-06-27",
+   "lead": "He exposed US war crimes, dissed the global hegemon and faced life imprisonment. Sir Keir Starmer did nothing to help him. On the contrary, there was complicity with the Obama administration. Marcus Strom welcomes the release, but worries about the continued threat to free speech",
+   "lead_source": "editorial",
+   "authors": [
+    "Marcus Strom"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/letters/",
+   "title": "Letters",
+   "date": "2024-06-27",
+   "lead": "War criminals; No Israel; Only SPGB; Not top-down; Vote WPB; Eat my hat!; Legalise drugs",
+   "lead_source": "editorial",
+   "authors": [
+    "Norman Thomas",
+    "Tony Greenstein",
+    "Robin Cox",
+    "L Bird",
+    "David Lindsay",
+    "Frank Kavanagh",
+    "John Smithee"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/fissures-and-fusions/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/fissures-and-fusions/",
+   "title": "Fissures and fusions",
+   "date": "2024-06-27",
+   "lead": "Mainstream parties feign outrage over Nigel Farage’s Trumpite comments about the west provoking Russia’s invasion of Ukraine - even though he is essentially correct, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/bookies-mugs-and-pollsters/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/bookies-mugs-and-pollsters/",
+   "title": "Bookies, mugs and pollsters",
+   "date": "2024-06-27",
+   "lead": "As Sunak’s campaign stumbles from bad to worse, Paul Demarty looks at the latest turn in the betting scandal and, in the absence of any differences of substance, the media obsession with the polls",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/not-about-to-be-overthrown/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/not-about-to-be-overthrown/",
+   "title": "Not about to be overthrown",
+   "date": "2024-06-27",
+   "lead": "What will the presidential election mean when it comes to sanctions, corruption and the economic woes of the mass of the population? Yassamine Mather looks at the candidates and their rival factions",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State",
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/minimum-programme-again/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/minimum-programme-again/",
+   "title": "Minimum programme again",
+   "date": "2024-06-27",
+   "lead": "To achieve the global transition to communism the working class must first conquer state power - that requires the minimum programme of economic - but crucially political - demands. Mike Macnair responds to Andrew Northall, Gerry Downing and Steve Freeman",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/right-questions-wrong-answers/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/right-questions-wrong-answers/",
+   "title": "Right questions, wrong answers",
+   "date": "2024-06-27",
+   "lead": "George Galloway launched his Workers Party of Britain manifesto before the assembled media. It is characterised by an eclectic mix of World War II nostalgia, radical populism and ‘socialism in one country’ Stalinism, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/upping-the-fight/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/upping-the-fight/",
+   "title": "Upping the fight",
+   "date": "2024-06-27",
+   "lead": "Neither the Tories nor Labour will commit to full pay restoration, writes Richard Galen - that despite the huge popular support for doctors",
+   "lead_source": "editorial",
+   "authors": [
+    "Richard Galen"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/online-communist-forum-sunday-june-30-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/online-communist-forum-sunday-june-30-5pm/",
+   "title": "Online Communist Forum, Sunday June 30 5pm",
+   "date": "2024-06-27",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1497/four-days-left/": {
+   "url": "https://weeklyworker.co.uk/worker/1497/four-days-left/",
+   "title": "Four days left",
+   "date": "2024-06-27",
+   "lead": "As we near the end of June, once again we have that monthly £2,250 fighting fund target in our sights. As I write, we have received a total of £1,880, which means the Weekly Worker still needs another £370 in just four days.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -28882,7 +29290,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-11-27",
+    "checked": "2026-12-25",
     "in_menu": false
    },
    "fighting-fund": {
