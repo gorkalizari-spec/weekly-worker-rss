@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1798067526,
+   "checked": 1798224537,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798179806,
+   "checked": 1798224537,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -5870,6 +5870,104 @@
     },
     "https://weeklyworker.co.uk/worker/1497/four-days-left/": {
      "signature": "2d1411fe7353a1e314bf16a3",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1496/": {
+   "checked": 1798224537,
+   "details_checked": 1798224537,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1496/new-old-popular-frontism/": {
+     "signature": "35aeb3cd20b76cfe235d86fc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/letters/": {
+     "signature": "8cea2c8c61a3c367870fd344",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/from-abyss-to-reform/": {
+     "signature": "6b624b12efc6ba0223867617",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/where-it-dont-shine-yet/": {
+     "signature": "10da56719f25ce5894ce5acb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/another-israel-is-possible/": {
+     "signature": "c099f9c5376d6d1b37091e5e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/no-time-to-waste/": {
+     "signature": "84ccff8f9f57cba8d3799931",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/neither-money-nor-personality/": {
+     "signature": "4647c1ecbd814b0f863427ec",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/losing-battle-of-ideas/": {
+     "signature": "cc3a1546aadb6480bc40ddf2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/online-communist-forum-sunday-june-23-5pm/": {
+     "signature": "74bf347b021a9a7b4453b5a3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1496/lets-make-sure/": {
+     "signature": "af31d995bdeef601f9b4aab0",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1495/": {
+   "checked": 1798224537,
+   "details_checked": 1798224537,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1495/operation-imperial-overlord/": {
+     "signature": "6c0f1f6ad8d7907368ed3f1b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/letters/": {
+     "signature": "0de21c738a356c8622a70224",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/focusing-our-commitment/": {
+     "signature": "19b9588f4b44ed16ed4d016d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/sir-keirs-sinister-past/": {
+     "signature": "427d7a68872f653c0d977d53",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/illusion-springs-eternal/": {
+     "signature": "564bf29e8c2cfb1c2f8a1cb1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/well-always-have-parris/": {
+     "signature": "3284c60e1d4091d93e5da433",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/programme-makers/": {
+     "signature": "4294e008d734ecfa713f16c7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/the-centre-is-cracking/": {
+     "signature": "ba5c57c5dd0188f325f90a50",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/online-communist-forum-sunday-june-16-5pm/": {
+     "signature": "5dd772c605b83210048cd090",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1495/we-can-do-it/": {
+     "signature": "db92de002d2ceb185a5c276f",
      "validators": {}
     }
    },
@@ -25662,6 +25760,338 @@
    "title": "Four days left",
    "date": "2024-06-27",
    "lead": "As we near the end of June, once again we have that monthly £2,250 fighting fund target in our sights. As I write, we have received a total of £1,880, which means the Weekly Worker still needs another £370 in just four days.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/new-old-popular-frontism/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/new-old-popular-frontism/",
+   "title": "New old popular frontism",
+   "date": "2024-06-20",
+   "lead": "Marine Le Pen’s RN is predicted to make big gains, the centre is not holding and what passes for the left has cobbled together an electoral front. Bariş Graham looks at the possibilities of a cohabitation regime",
+   "lead_source": "editorial",
+   "authors": [
+    "Baris Graham"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/letters/",
+   "title": "Letters",
+   "date": "2024-06-20",
+   "lead": "Minimum muddle; Maximum muddle; Labour muddle; Con-Reform; Different picture; Profound Gerry; Dave Spart; Bad influence",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Louis Shawcross",
+    "John Smithee",
+    "Elijah Traven",
+    "Jack William Grahl",
+    "Gerry Downing",
+    "Vincent David",
+    "Paul Cooper"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/from-abyss-to-reform/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/from-abyss-to-reform/",
+   "title": "From abyss to reform",
+   "date": "2024-06-20",
+   "lead": "Barring some freak accident, Labour is on course for a landslide. But what happens after that on the right? Eddie Ford discounts extinction, but not a merger and the formation of the Conservative and Reform Party",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/where-it-dont-shine-yet/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/where-it-dont-shine-yet/",
+   "title": "Where it don’t shine … yet",
+   "date": "2024-06-20",
+   "lead": "Murdoch’s papers have yet to endorse Sir Keir - Paul Demarty wonders how long they can hold out from backing a winner. Meanwhile Rupert is on honeymoon and indecision rules",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/another-israel-is-possible/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/another-israel-is-possible/",
+   "title": "Another Israel is possible",
+   "date": "2024-06-20",
+   "lead": "What kind of solution is workable, is acceptable? Steve Freeman refuses to discount Hebrew workers as an agency for change. They can be won, he argues, to give up their national privileges in return for legal equality in a democratic, federal Israel-Palestine",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/no-time-to-waste/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/no-time-to-waste/",
+   "title": "No time to waste",
+   "date": "2024-06-20",
+   "lead": "How to react to the upcoming election of the most rightwing Labour government ever? Recreating Corbynism is no solution, argues Max Shanly. We need something more",
+   "lead_source": "editorial",
+   "authors": [
+    "Max Shanly"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/neither-money-nor-personality/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/neither-money-nor-personality/",
+   "title": "Neither money nor personality",
+   "date": "2024-06-20",
+   "lead": "Carla Roberts reviews Alexei Sayle (narrator), Chris Reeves (director), Norman Thomas (writer) The big lie II - Starmer and the genocide Platform Films, 2024",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "labour": "Labour",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/losing-battle-of-ideas/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/losing-battle-of-ideas/",
+   "title": "Losing battle of ideas",
+   "date": "2024-06-20",
+   "lead": "Not surprisingly people in the Arab world have deep sympathy for the Palestinians. They also view the US, Germany, France and Britain negatively - a cause of deep concern for US-aligned rulers. Then there are the Palestinians themselves. Yassamine Mather reports on some recent…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/online-communist-forum-sunday-june-23-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/online-communist-forum-sunday-june-23-5pm/",
+   "title": "Online Communist Forum, Sunday June 23 5pm",
+   "date": "2024-06-20",
+   "lead": "George Galloway’s manifesto: a critique.Political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1496/lets-make-sure/": {
+   "url": "https://weeklyworker.co.uk/worker/1496/lets-make-sure/",
+   "title": "Let’s make sure",
+   "date": "2024-06-20",
+   "lead": "With £404 coming our way over the last week, we are edging closer to the Weekly Worker’s £2,250 fighting fund target for June.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/operation-imperial-overlord/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/operation-imperial-overlord/",
+   "title": "Operation Imperial Overlord",
+   "date": "2024-06-13",
+   "lead": "Rishi Sunak committed a ‘gaffe’ by leaving the D-Day celebrations before Joe Biden’s speech, it is claimed by an over-excited media. But, asks Mike Macnair, what was the military and strategic meaning of the Normandy landings?",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/letters/",
+   "title": "Letters",
+   "date": "2024-06-13",
+   "lead": "Be ever so ’umble; No soggy votes; Minimum replies; He’s pro-Zionist; Makes me sick; Comrade Delta; Unity psyche",
+   "lead_source": "editorial",
+   "authors": [
+    "Haoyu Tai",
+    "Robin Cox",
+    "Mike Macnair",
+    "Tony Greenstein",
+    "Elijah Traven",
+    "John Smithee",
+    "Adam Harper"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/focusing-our-commitment/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/focusing-our-commitment/",
+   "title": "Focusing our commitment",
+   "date": "2024-06-13",
+   "lead": "As the Tories stumble and tumble, and the country prepares to go to the polls, we discussed both who to support and the prospects for after July 4. If there is going to be a ‘crisis of expectations’, it is likely to be on the left. Ian Spencer reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "reports": "Reports"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/sir-keirs-sinister-past/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/sir-keirs-sinister-past/",
+   "title": "Sir Keir’s sinister past",
+   "date": "2024-06-13",
+   "lead": "Rightwing pundits have finally begun bringing up deep entryism and long-gone political affiliations to Pabloism. But Trot-baiting is unlikely to save Rishi Sunak, says Paul Demarty, he is a loser",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/illusion-springs-eternal/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/illusion-springs-eternal/",
+   "title": "Illusion springs eternal",
+   "date": "2024-06-13",
+   "lead": "A Starmer government will supposedly trigger a ‘crisis of expectations’. But, asks Carla Roberts, how can it? With promises of financial responsibility and keeping to Tory spending limits, popular expectations are almost non-existent",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/well-always-have-parris/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/well-always-have-parris/",
+   "title": "We’ll always have Parris",
+   "date": "2024-06-13",
+   "lead": "Sir Keir is now open to charges of dithering after Diane Abbott was allowed to stand, writes Eddie Ford. But the suggestion that he has ‘lost control’ over the Labour left is risible",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/programme-makers/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/programme-makers/",
+   "title": "Programme makers",
+   "date": "2024-06-13",
+   "lead": "Without the working class organising itself into a political party there can be no chance of socialism. But, argues Jack Conrad, without a comprehensive, fully worked-out programme, that party has no chance of taking coherent form, guarding against opportunism or navigating the road to socialism",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/the-centre-is-cracking/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/the-centre-is-cracking/",
+   "title": "The centre is cracking",
+   "date": "2024-06-13",
+   "lead": "EU parliamentary elections have shocked the political establishment and the soft left alike. Barış Graham looks at the far right’s surge in support",
+   "lead_source": "editorial",
+   "authors": [
+    "Baris Graham"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/online-communist-forum-sunday-june-16-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/online-communist-forum-sunday-june-16-5pm/",
+   "title": "Online Communist Forum, Sunday June 16 5pm",
+   "date": "2024-06-13",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1495/we-can-do-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1495/we-can-do-it/",
+   "title": "We can do it!",
+   "date": "2024-06-13",
+   "lead": "This week’s fighting fund received a boost just as I was preparing to write this column, when US comrade PM’s regular £50 PayPal donation landed in our account - good timing!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
