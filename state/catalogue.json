@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1798179806,
+   "checked": 1798291497,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798265416,
+   "checked": 1798291497,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -6066,6 +6066,120 @@
     },
     "https://weeklyworker.co.uk/worker/1493/300-needed/": {
      "signature": "ef165cc8d43efa7d2d42078c",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1492/": {
+   "checked": 1798291497,
+   "details_checked": 1798291497,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1492/mark-of-the-beast/": {
+     "signature": "910573a2e2c2c4cb520b4eae",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/letters/": {
+     "signature": "83a071baaab199dc5c0100f0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/so-its-july-4/": {
+     "signature": "7831e05764e06413ee2036c7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/regrets-theyve-had-a-few/": {
+     "signature": "24980622f6c31e2763d0fd8b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/minimal-symmetrical-errors/": {
+     "signature": "e3ba06aa7cfd34ce2784604f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/unholy-trinity-continues-to-push/": {
+     "signature": "3f41939fb5141ed2c7d4f9cd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/they-are-all-palestinians/": {
+     "signature": "b05152eed2c1889a8d1917e3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/genocide-by-starvation/": {
+     "signature": "bf92e23bd39fa75b2e0b33cf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/your-next-president-will-be/": {
+     "signature": "b4761964f9bb93f540f5262f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/blood-of-the-innocents/": {
+     "signature": "bd02f8e577acdb371a321bfb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/online-communist-forum-sunday-may-26-5pm/": {
+     "signature": "c5d003ba8d908274a3b4c80a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1492/keep-it-coming/": {
+     "signature": "b92167b988d6fd5cb23c4b2d",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1491/": {
+   "checked": 1798291497,
+   "details_checked": 1798291497,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1491/marching-towards-what-solution/": {
+     "signature": "b0cd1411722f10e09a844120",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/letters/": {
+     "signature": "d368345d54eb0c6878503f1e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/encamping-against-genocide/": {
+     "signature": "df642c396562beef1c3d336e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/continuing-the-war-of-lies/": {
+     "signature": "95abbbf89bd718d75ab7dd82",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/israels-nightmare/": {
+     "signature": "6977f7aff4c292d729102030",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/sir-keirs-tory-bigot/": {
+     "signature": "aec78c8fa0db6c4e027c1d5b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/toxic-red-brown-rhetoric/": {
+     "signature": "1f76249c8c1d205853681cf0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/breaking-free-of-their-mindset/": {
+     "signature": "b845bf319e840df8d1cd8945",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/delusions-of-a-progressive-capitalism/": {
+     "signature": "a76bf80ef25c8cbbf34bf3f0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/rot-runs-deep/": {
+     "signature": "1059871e4ace41ab5fb31b35",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/online-communist-forum-sunday-may-19-5pm/": {
+     "signature": "c2469476c8518a657d11985e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1491/help-required/": {
+     "signature": "25928af00cff5a5d44151c9c",
      "validators": {}
     }
    },
@@ -26527,6 +26641,398 @@
    "title": "£300 needed!",
    "date": "2024-05-30",
    "lead": "With just two days of May left as I write, we are quite a bit short of that £2,250 monthly target for the Weekly Worker fighting fund.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/mark-of-the-beast/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/mark-of-the-beast/",
+   "title": "Mark of the beast",
+   "date": "2024-05-23",
+   "lead": "Trying to ‘influence those with the greatest power’ to ‘minimise’ the ‘harmful effects of climate change’ with the ‘utmost speed and resolution’ has proven to be a predictable failure, argues Jack Conrad. Instead of soggy protest politics, we need the politics of power",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/letters/",
+   "title": "Letters",
+   "date": "2024-05-23",
+   "lead": "Working class; Solidarity; Free him; Made a start?; Cheap books",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare",
+    "Migrants Solidarity",
+    "John Smithee",
+    "David Lindsay",
+    "Paul Russell"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/so-its-july-4/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/so-its-july-4/",
+   "title": "So it’s July 4",
+   "date": "2024-05-23",
+   "lead": "Rishi Sunak has gambled on falling inflation, tepid economic growth and Rwanda flights to win this summer’s general election. Carla Roberts says: while the Tories richly deserve to lose, we should do nothing to foster illusions in Sir Keir",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/regrets-theyve-had-a-few/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/regrets-theyve-had-a-few/",
+   "title": "Regrets, they’ve had a few",
+   "date": "2024-05-23",
+   "lead": "Why has the SWP issued a public statement on its 2013 rape scandal? Paul Demarty looks at the record and searches for answers",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "womens-liberation": "Women's liberation"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/minimal-symmetrical-errors/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/minimal-symmetrical-errors/",
+   "title": "Minimal symmetrical errors",
+   "date": "2024-05-23",
+   "lead": "One upholds only the maximum programme in elections, the other rejects the maximum programme as ultra-leftist, but neither shows the least understanding of the minimum programme. Mike Macnair replies to Adam Buick and Steve Freeman",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/unholy-trinity-continues-to-push/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/unholy-trinity-continues-to-push/",
+   "title": "Unholy trinity continues to push",
+   "date": "2024-05-23",
+   "lead": "Thanks to the US, Nato and the EU, the Ukraine fallout is spreading, writes Daniel Lazare - not least in Georgia and Slovakia",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/they-are-all-palestinians/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/they-are-all-palestinians/",
+   "title": "They are all Palestinians",
+   "date": "2024-05-23",
+   "lead": "We should invest our hopes in national uprisings, not working class unity and socialism. Tony Greenstein replies to Moshé Machover",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/genocide-by-starvation/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/genocide-by-starvation/",
+   "title": "Genocide by starvation",
+   "date": "2024-05-23",
+   "lead": "Israel’s war cabinet is split over plans for Gaza: military occupation or an international civil administration? Meanwhile, Eddie Ford condemns the ICC for drawing a moral equivalence between Hamas and Israel",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/your-next-president-will-be/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/your-next-president-will-be/",
+   "title": "Your next president will be",
+   "date": "2024-05-23",
+   "lead": "Winning in June depends on who the supreme leader favours. Yassamine Mather also says that being elected president can amount to a poisoned chalice",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/blood-of-the-innocents/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/blood-of-the-innocents/",
+   "title": "Blood of the innocents",
+   "date": "2024-05-23",
+   "lead": "Sir Brian Langstaff’s Infected Blood Inquiry reveals a disgraceful litany of deceit, delay, neglect and corporate greed, writes Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/online-communist-forum-sunday-may-26-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/online-communist-forum-sunday-may-26-5pm/",
+   "title": "Online Communist Forum, Sunday May 26 5pm",
+   "date": "2024-05-23",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1492/keep-it-coming/": {
+   "url": "https://weeklyworker.co.uk/worker/1492/keep-it-coming/",
+   "title": "Keep it coming!",
+   "date": "2024-05-23",
+   "lead": "As expected, the third week of May produced the usual boost for the Weekly Worker fighting fund in the shape of those three-figure donations that always come our way this time of the month. Thank you very much indeed, comrades KB, GB, PM and SK!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/marching-towards-what-solution/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/marching-towards-what-solution/",
+   "title": "Marching towards what solution?",
+   "date": "2024-05-16",
+   "lead": "Steve Freeman gives a Menshevik twist to the old PLO demand for a single capitalist Palestinian state by making the case for a single capitalist federal republic. The perspective of working class rule and socialism is denounced as ultra-leftism",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Freeman"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/letters/",
+   "title": "Letters",
+   "date": "2024-05-16",
+   "lead": "Sentenced; No substance; State power; Shut Elbit; Min or max?; Local communists; Landlordism",
+   "lead_source": "editorial",
+   "authors": [
+    "RCIT International Bureau",
+    "Tony Greenstein",
+    "Elijah Traven",
+    "Palestine Action",
+    "Adam Buick",
+    "Communist Future",
+    "John Smithee"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/encamping-against-genocide/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/encamping-against-genocide/",
+   "title": "Encamping against genocide",
+   "date": "2024-05-16",
+   "lead": "Yassamine Mather reports from the city of dreaming spires and student protest",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/continuing-the-war-of-lies/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/continuing-the-war-of-lies/",
+   "title": "Continuing the war of lies",
+   "date": "2024-05-16",
+   "lead": "Truth is notoriously the first casualty of war. But the onslaught on Gaza requires Israel and its supporters in the main parties, the trade unions and the capitalist media to balance contradictory narratives. We need our own mass media, says Mike Macnair",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/israels-nightmare/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/israels-nightmare/",
+   "title": "Israel’s nightmare",
+   "date": "2024-05-16",
+   "lead": "Rewritten lyrics, canned applause and media spin could not hide the almost universal revulsion against the pending genocide in Gaza. Paul Demarty looks at the politics behind the songs",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/sir-keirs-tory-bigot/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/sir-keirs-tory-bigot/",
+   "title": "Sir Keir’s Tory bigot",
+   "date": "2024-05-16",
+   "lead": "Natalie Elphicke is welcomed in. Jeremy Corbyn and Diane Abbott are kept out. Meanwhile, the Corbynista left limps on in 57 insipid varieties, writes Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/toxic-red-brown-rhetoric/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/toxic-red-brown-rhetoric/",
+   "title": "Toxic red-brown rhetoric",
+   "date": "2024-05-16",
+   "lead": "Mass migration is causing political instability across the whole world. Far-right support grows in leaps and bounds and the tailist left eagerly follows. But, asks Daniel Lazare, why are huge numbers of people moving in the first place?",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/breaking-free-of-their-mindset/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/breaking-free-of-their-mindset/",
+   "title": "Breaking free of their mindset",
+   "date": "2024-05-16",
+   "lead": "Mike Belbin reviews Percival Everett James, Mantle (panmacmillan.com) 2024, pp320, £20",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Belbin"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/delusions-of-a-progressive-capitalism/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/delusions-of-a-progressive-capitalism/",
+   "title": "Delusions of a progressive capitalism",
+   "date": "2024-05-16",
+   "lead": "Michael Roberts reviews Joseph E Stiglitz The road to freedom: economics and the good society Allen Lane pp384, £25",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nature-of-crisis": "Nature of crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/rot-runs-deep/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/rot-runs-deep/",
+   "title": "Rot runs deep",
+   "date": "2024-05-16",
+   "lead": "‘Extreme protest groups’, such as Palestine Action and Just Stop Oil, are now under threat of an effective ban. But, writes, Eddie Ford, this is only the thin edge of the wedge",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "youth": "Youth"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/online-communist-forum-sunday-may-19-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/online-communist-forum-sunday-may-19-5pm/",
+   "title": "Online Communist Forum, Sunday May 19 5pm",
+   "date": "2024-05-16",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1491/help-required/": {
+   "url": "https://weeklyworker.co.uk/worker/1491/help-required/",
+   "title": "Help required",
+   "date": "2024-05-16",
+   "lead": "Unfortunately, we’ve fallen a little bit behind the going rate in the second week of the Weekly Worker fighting fund for May. We received just £286 in donations over the last seven days, when the monthly target is £2,250!",
    "lead_source": "excerpt",
    "authors": [
     "Robbie Rix"
