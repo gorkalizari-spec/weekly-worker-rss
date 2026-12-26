@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1798121223,
+   "checked": 1798265416,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798224537,
+   "checked": 1798265416,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -5968,6 +5968,104 @@
     },
     "https://weeklyworker.co.uk/worker/1495/we-can-do-it/": {
      "signature": "db92de002d2ceb185a5c276f",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1494/": {
+   "checked": 1798265416,
+   "details_checked": 1798265416,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1494/breaking-the-grip-of-zionism/": {
+     "signature": "1952b9c408f550c5cab5ad4b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1494/letters/": {
+     "signature": "ee383415650551dc98af3712",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1494/muddying-the-message/": {
+     "signature": "d171836216ea142901aac47f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1494/galloways-motley-crew/": {
+     "signature": "4ff26e4caced4c0932dc3649",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1494/rising-above-the-smog/": {
+     "signature": "51d3c0e636343c64612976dc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1494/another-step-towards-the-abyss/": {
+     "signature": "258b89129fe6fa02f4d48c0f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1494/lining-up-to-be-president/": {
+     "signature": "d6d90134763fb06d9a1779f8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1494/online-communist-forum-sunday-june-9-5pm/": {
+     "signature": "6ab7e733a3f42489bc70b99c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1494/make-up-the-deficit/": {
+     "signature": "3bed594b9c4556284fbf13c5",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1493/": {
+   "checked": 1798265416,
+   "details_checked": 1798265416,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1493/banging-the-drums-of-war/": {
+     "signature": "066b5c3eb9ae4f5841b7fb1c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/letters/": {
+     "signature": "c766961f3ff93eab8352764a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/alice-in-wonderland/": {
+     "signature": "fb5fec1892a3012e2e3bcbe2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/playing-word-games/": {
+     "signature": "131db94cf60ba53bd625e72b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/sir-keirs-little-helpers/": {
+     "signature": "4cb3829fa1b489bd405a80af",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/not-a-zero-sum-game/": {
+     "signature": "5797c0470cb332f08a9970a8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/muddleheaded-labourism/": {
+     "signature": "5ba27f3b0a33ec1b7aa9ab9e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/continuing-a-conversation/": {
+     "signature": "029c8936356235e6b4250d5a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/university-tops-call-cops/": {
+     "signature": "f08d3e7ab23ea435fd1a7e27",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/online-communist-forum-sunday-june-2-5pm/": {
+     "signature": "7fc6fa50944d1adf03e50f47",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1493/300-needed/": {
+     "signature": "ef165cc8d43efa7d2d42078c",
      "validators": {}
     }
    },
@@ -26102,6 +26200,343 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1494/breaking-the-grip-of-zionism/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/breaking-the-grip-of-zionism/",
+   "title": "Breaking the grip of Zionism",
+   "date": "2024-06-06",
+   "lead": "There is a way out of the hell into which the Palestinian masses have been consigned by Israeli settler‑colonialism. Jack Conrad presents the communist solution",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "political-islam": "Political Islam",
+    "class-and-consciousness": "Class and consciousness",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1494/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/letters/",
+   "title": "Letters",
+   "date": "2024-06-06",
+   "lead": "Manchester vote; Labour vote; Spart vote; Spart debate; RCP vote; No BDS; Lennon; Transitional",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad",
+    "Gerry Downing",
+    "Jim Nelson",
+    "John Smithee",
+    "Sean Carter",
+    "Daniel Lazare",
+    "Jack William Grahl",
+    "Andrew Northall"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1494/muddying-the-message/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/muddying-the-message/",
+   "title": "Muddying the message",
+   "date": "2024-06-06",
+   "lead": "In the end, Sir Keir bottled it and allowed Diane Abbott to stand, writes Eddie Ford. But will he have to pay a political price? Almost certainly, Sunak will exploit his dithering",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1494/galloways-motley-crew/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/galloways-motley-crew/",
+   "title": "Galloway’s motley crew",
+   "date": "2024-06-06",
+   "lead": "Economic nationalism and anti-war internationalism are combined together with social conservatism. Paul Demarty has a look at the Workers Party and its quirky slate of candidates",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1494/rising-above-the-smog/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/rising-above-the-smog/",
+   "title": "Rising above the smog",
+   "date": "2024-06-06",
+   "lead": "Dual power and the mass strike is a failed strategy that directly leads to today’s endlessly fragmented ‘far left’. Instead we need a mass Communist Party and a strategy of republican democracy. Mike Macnair replies to Steve Bloom",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1494/another-step-towards-the-abyss/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/another-step-towards-the-abyss/",
+   "title": "Another step towards the abyss",
+   "date": "2024-06-06",
+   "lead": "Donald Trump is now a convicted felon, but still looks set to win in November. Daniel Lazare warns that some kind of civil war beckons",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1494/lining-up-to-be-president/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/lining-up-to-be-president/",
+   "title": "Lining up to be president",
+   "date": "2024-06-06",
+   "lead": "Iran’s Islamic regime will ensure that the right man is ‘elected’ to replace Ibrahim Raisi. Yassamine Mather reports on what is for the moment a crowded field of candidates",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1494/online-communist-forum-sunday-june-9-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/online-communist-forum-sunday-june-9-5pm/",
+   "title": "Online Communist Forum, Sunday June 9 5pm",
+   "date": "2024-06-06",
+   "lead": "Thinking through Artificial Intelligence",
+   "lead_source": "editorial",
+   "authors": [
+    "Sima Asvadi"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1494/make-up-the-deficit/": {
+   "url": "https://weeklyworker.co.uk/worker/1494/make-up-the-deficit/",
+   "title": "Make up the deficit",
+   "date": "2024-06-06",
+   "lead": "Unfortunately, I have to start this week with some disappointing - but not entirely unexpected - news: we fell a bit short of our monthly fighting fund target for May.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/banging-the-drums-of-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/banging-the-drums-of-war/",
+   "title": "Banging the drums of war",
+   "date": "2024-05-30",
+   "lead": "Rishi Sunak’s dismal national service plan is certain to flop. However, Paul Demarty takes the opportunity to renew the call for a people’s militia",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/letters/",
+   "title": "Letters",
+   "date": "2024-05-30",
+   "lead": "Sparts hammered; Never understood; Min or max?; Abolish prison; One republic; Hutzpah; Beyond misguided; Gloves are off; Keep ’em out",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad",
+    "Robin Cox",
+    "Adam Buick",
+    "John Smithee",
+    "Steve Freeman",
+    "Moshé Machover",
+    "GG",
+    "Elijah Traven",
+    "Louis Shawcross"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/alice-in-wonderland/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/alice-in-wonderland/",
+   "title": "Alice in Wonderland",
+   "date": "2024-05-30",
+   "lead": "Record numbers have come over in small boats so far this year, while the Rwanda scheme seems like a dead duck. But, asks Eddie Ford, should the left support immigration controls, even if they are sugared as ‘non-racist’ immigration controls?",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/playing-word-games/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/playing-word-games/",
+   "title": "Playing word games",
+   "date": "2024-05-30",
+   "lead": "‘It’s only genocide when we say so’ - Daniel Lazare contrasts US grandstanding over Serbia and Xinjiang with its complicity in Israel’s war crimes in Gaza",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/sir-keirs-little-helpers/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/sir-keirs-little-helpers/",
+   "title": "Sir Keir’s little helpers",
+   "date": "2024-05-30",
+   "lead": "Behind the kitsch leftwing decoration there is anti-anti-imperialism, defence of Zionism and the aiding and abetting of the ‘anti-Semitism’ witch-hunt. Mike Macnair looks at one of those confessional sects calling for a blanket Labour vote",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "labour": "Labour",
+    "alliance-for-workers-liberty": "Alliance for Workers Liberty"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/not-a-zero-sum-game/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/not-a-zero-sum-game/",
+   "title": "Not a zero-sum game",
+   "date": "2024-05-30",
+   "lead": "Capitalist solutions are no solution. Moshé Machover argues that only a regional socialist ferment can win Jewish-Israeli workers away from Zionism and the politics of national privilege",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/muddleheaded-labourism/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/muddleheaded-labourism/",
+   "title": "Muddleheaded Labourism",
+   "date": "2024-05-30",
+   "lead": "Vincent David of the Spartacist League central committee says any Labour vote is “crossing the class line” - even in the absence of an alternative left candidate. Instead he urges everyone to join Tusc’s dead-end Labour Party mark two project",
+   "lead_source": "editorial",
+   "authors": [
+    "Vincent David"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/continuing-a-conversation/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/continuing-a-conversation/",
+   "title": "Continuing a conversation",
+   "date": "2024-05-30",
+   "lead": "‘Bourgeois democracy’ is democratic and also undemocratic. But the term correctly captures the class nature of a particular form of state, insists Steve Bloom",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Bloom"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/university-tops-call-cops/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/university-tops-call-cops/",
+   "title": "University tops call cops",
+   "date": "2024-05-30",
+   "lead": "Inspiring and impressive. Yassamine Mather reports on the student protest camps in Oxford and the support they are getting from the staff and the town",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/online-communist-forum-sunday-june-2-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/online-communist-forum-sunday-june-2-5pm/",
+   "title": "Online Communist Forum, Sunday June 2 5pm",
+   "date": "2024-05-30",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1493/300-needed/": {
+   "url": "https://weeklyworker.co.uk/worker/1493/300-needed/",
+   "title": "£300 needed!",
+   "date": "2024-05-30",
+   "lead": "With just two days of May left as I write, we are quite a bit short of that £2,250 monthly target for the Weekly Worker fighting fund.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -29560,6 +29995,9 @@
    },
    "communist-party-of-britain": {
     "party-programme": "Party & Programme"
+   },
+   "alliance-for-workers-liberty": {
+    "party-programme": "Party & Programme"
    }
   },
   "pages": {
@@ -29761,6 +30199,16 @@
     "children": {},
     "validators": {},
     "checked": "2026-12-04",
+    "in_menu": false
+   },
+   "alliance-for-workers-liberty": {
+    "name": "Alliance for Workers Liberty",
+    "parents": {
+     "the-left": "The left"
+    },
+    "children": {},
+    "validators": {},
+    "checked": "2026-12-26",
     "in_menu": false
    }
   }
