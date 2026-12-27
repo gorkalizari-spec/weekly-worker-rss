@@ -51,7 +51,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1610/": {
-   "checked": 1798153388,
+   "checked": 1798351094,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798322426,
+   "checked": 1798351094,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -6286,6 +6286,104 @@
     },
     "https://weeklyworker.co.uk/worker/1489/good-result/": {
      "signature": "eaba3afb92cc154db04d08cc",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1488/": {
+   "checked": 1798351094,
+   "details_checked": 1798351094,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1488/columbia-michigan-yale/": {
+     "signature": "658f099efd04389dd2da8e1d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/letters/": {
+     "signature": "fe89d92874767f4220a936c5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/in-the-end-of-times/": {
+     "signature": "3cc41b2ed010cddf28f04845",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/lights-going-out/": {
+     "signature": "d8fe9aa15a650cb28f2fbd52",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/my-zionist-general-secretary/": {
+     "signature": "514d3c8e7c3e5f077243a994",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/thinking-through-the-options/": {
+     "signature": "f6c7ab5991c8911b61d8ae19",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/applying-bolshevism-globally/": {
+     "signature": "2aed4bf4dea5197d82e09763",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/a-very-tory-ban/": {
+     "signature": "4baadf57f08b421ca7db8847",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/online-communist-forum-sunday-april-28-5pm/": {
+     "signature": "f93b98ce40c888b40d1bcc10",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1488/six-days-left/": {
+     "signature": "228f3b3ba6b269f657e4dda5",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1487/": {
+   "checked": 1798351094,
+   "details_checked": 1798351094,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1487/further-criminalising-speech/": {
+     "signature": "feea27719dd5e39daaaff4bb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/letters/": {
+     "signature": "cef0dd185dd8c8d63f67e189",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/selective-memory-syndrome/": {
+     "signature": "f9433781195f002dbc1fc287",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/netanyahus-war-wish/": {
+     "signature": "aa16ab606a61b63e5686efb4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/just-what-israel-wants/": {
+     "signature": "403502a307f3919759483427",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/congress-does-its-imperial-duty/": {
+     "signature": "412570183176f512d6014268",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/two-election-tactics/": {
+     "signature": "85a0f547f6f174c1ca7fefa0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/turning-the-tide/": {
+     "signature": "5ea97efd4ac3a77eaf352c23",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/online-communist-forum-sunday-april-21-5pm/": {
+     "signature": "f344bfcb14a23b26eb12618b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1487/play-your-part/": {
+     "signature": "7c94737d87db64054f024dcd",
      "validators": {}
     }
    },
@@ -27511,6 +27609,337 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1488/columbia-michigan-yale/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/columbia-michigan-yale/",
+   "title": "Columbia, Michigan, Yale",
+   "date": "2024-04-25",
+   "lead": "Daniel Lazare reports on the explosion of pro-Palestine campus protests sweeping America and how the authorities are once again resorting to the anti-Semitism big lie",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/letters/",
+   "title": "Letters",
+   "date": "2024-04-25",
+   "lead": "No to boycott; Vote for who?; Excellent; Polemic; Corbyn film",
+   "lead_source": "editorial",
+   "authors": [
+    "Peter Moody",
+    "Carl Collins",
+    "Andrew Northall",
+    "Mike Macnair",
+    "Norman Thomas"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/in-the-end-of-times/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/in-the-end-of-times/",
+   "title": "In the end of times",
+   "date": "2024-04-25",
+   "lead": "Militarily Israel and Iran are in different leagues. However, says Yassamine Mather, when it comes to popular opinion in the Middle East, Israel is completely isolated - apart, that is, from the ruling circles doing the bidding of the United States",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/lights-going-out/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/lights-going-out/",
+   "title": "Lights going out",
+   "date": "2024-04-25",
+   "lead": "Dissatisfaction rates soar, surgeries close and new contracts are imposed on unwilling GPs - all part of the ongoing privatisation drive, writes James Linney",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/my-zionist-general-secretary/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/my-zionist-general-secretary/",
+   "title": "My Zionist general secretary",
+   "date": "2024-04-25",
+   "lead": "Sharon Graham attacks Unite’s own staff and declares her support for Nato and western imperialism, writes Tony Greenstein. So when are the SWP, SPEW and Counterfire going to stop supporting her?",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/thinking-through-the-options/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/thinking-through-the-options/",
+   "title": "Thinking through the options",
+   "date": "2024-04-25",
+   "lead": "Vote Labour to get the Tories out? What about the Greens and the various left candidates? Mike Macnair discussed the coming general election at the April 21 aggregate of CPGB members",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/applying-bolshevism-globally/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/applying-bolshevism-globally/",
+   "title": "Applying Bolshevism globally",
+   "date": "2024-04-25",
+   "lead": "Comintern came into existence because of, on the one hand, the treachery of most of the social democratic parties and, on the other hand, the inspiration provided by the Bolsheviks and the October Revolution. However, as Jack Conrad explains, the main problem encountered in the early years was leftism - not least when it came to electoral strategy and tactics",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "class-and-consciousness": "Class and consciousness",
+    "democratic-centralism": "Democratic centralism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/a-very-tory-ban/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/a-very-tory-ban/",
+   "title": "A very Tory ban",
+   "date": "2024-04-25",
+   "lead": "With Labour support, the Tories’ smoking ban is likely to pass - but, on historical evidence, prohibition is hardly likely to work, says Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/online-communist-forum-sunday-april-28-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/online-communist-forum-sunday-april-28-5pm/",
+   "title": "Online Communist Forum, Sunday April 28 5pm",
+   "date": "2024-04-25",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1488/six-days-left/": {
+   "url": "https://weeklyworker.co.uk/worker/1488/six-days-left/",
+   "title": "Six days left",
+   "date": "2024-04-25",
+   "lead": "Thankfully, our April fighting fund got a much-needed boost with the help of three three-figure donations to the Weekly Worker (thank you, comrades SK, PM and GB!), which took this week’s total to a handy £522.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/further-criminalising-speech/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/further-criminalising-speech/",
+   "title": "Further criminalising speech",
+   "date": "2024-04-18",
+   "lead": "Tory opposition to the Scottish ‘hate crime’ act is about protecting their ‘traditional right’ to stir up hatred. Once it was Jews and Huguenots. Now it is illegal migrants, trans activists and marchers who oppose genocide in Gaza. But, asks Mike Macnair, what the hell is the SWP doing with its call for prosecutions?",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "gender-sexuality": "Gender & sexuality"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/letters/",
+   "title": "Letters",
+   "date": "2024-04-18",
+   "lead": "Republicanism; Extremism; Shallowness; Get out!; Dance of death; Alien Christians",
+   "lead_source": "editorial",
+   "authors": [
+    "Steve Bloom",
+    "Louis Shawcross",
+    "Don Hoskins",
+    "Palestine Action",
+    "Bruno Kretzschmar",
+    "Tony Clark"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/selective-memory-syndrome/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/selective-memory-syndrome/",
+   "title": "Selective memory syndrome",
+   "date": "2024-04-18",
+   "lead": "Paul Demarty admires George Galloway’s grand ambitions, but warns about a complete inability to deliver. Meanwhile, a forgetful SWP sticks to ‘strikes and streets’",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/netanyahus-war-wish/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/netanyahus-war-wish/",
+   "title": "Netanyahu’s war wish",
+   "date": "2024-04-18",
+   "lead": "A provocation like the attack on the Iranian consulate in Damascus has long been expected, says Moshé Machover. War with Iran would provide the cover needed for the mass expulsion of yet more Palestinians",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/just-what-israel-wants/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/just-what-israel-wants/",
+   "title": "Just what Israel wants",
+   "date": "2024-04-18",
+   "lead": "Despite its criminal repression, the Iranian regime should not be equated with the genocidal Zionist state, argues Yassamine Mather. In the global pecking order, Israel is way towards the top",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/congress-does-its-imperial-duty/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/congress-does-its-imperial-duty/",
+   "title": "Congress does its imperial duty",
+   "date": "2024-04-18",
+   "lead": "Biden’s military aid package looks like passing at long last. However, America’s political system is one of almost permanent gridlock, says Daniel Lazare",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/two-election-tactics/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/two-election-tactics/",
+   "title": "Two election tactics",
+   "date": "2024-04-18",
+   "lead": "The Bolsheviks are rightly famous for their armed street demonstrations and storming of the Winter Palace. But what they are less known for is their use of elections to the duma, the tsar’s toothless parliament. Jack Conrad puts the record straight",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/turning-the-tide/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/turning-the-tide/",
+   "title": "Turning the tide",
+   "date": "2024-04-18",
+   "lead": "Ukraine’s summer 2023 offensive was a complete failure and Russia now appears to be making tactical gains. But Kyiv is not going to be a pushover, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/online-communist-forum-sunday-april-21-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/online-communist-forum-sunday-april-21-5pm/",
+   "title": "Online Communist Forum, Sunday April 21 5pm",
+   "date": "2024-04-18",
+   "lead": "Israel and Iran: war spiral provides cover for ethnic cleansing and genocide. Speakers: Moshé Machover and Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover",
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1487/play-your-part/": {
+   "url": "https://weeklyworker.co.uk/worker/1487/play-your-part/",
+   "title": "Play your part",
+   "date": "2024-04-18",
+   "lead": "With just under two weeks of April still to go, we have now received £1,409 towards the Weekly Worker monthly fighting fund target of £2,250. In other words, we still need to raise another £841 in the remaining 13 days.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -27604,7 +28033,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2025/": {
-   "checked": 1795723776,
+   "checked": 1798351094,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1566/",
