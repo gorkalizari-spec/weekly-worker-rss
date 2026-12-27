@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1798291497,
+   "checked": 1798378529,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798351094,
+   "checked": 1798378529,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -6384,6 +6384,112 @@
     },
     "https://weeklyworker.co.uk/worker/1487/play-your-part/": {
      "signature": "7c94737d87db64054f024dcd",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1486/": {
+   "checked": 1798378529,
+   "details_checked": 1798378529,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1486/tipping-into-the-unknown/": {
+     "signature": "383f5666154b57baa60b8b28",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/letters/": {
+     "signature": "719a1be0471d16225ddc2163",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/money-debt-and-crap/": {
+     "signature": "d25d586bbbf37acf5c24313f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/two-party-dictatorship/": {
+     "signature": "68bc9fe0da78a548d7ec88d9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/using-every-avenue/": {
+     "signature": "81ba118cbca2634c6dd02e24",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/strengthen-those-red-lines/": {
+     "signature": "661ddc2d79a522cd25f6b747",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/from-magnificent-to-desperate/": {
+     "signature": "b5bb4676a619f17066b6944b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/gaza-and-militarisation/": {
+     "signature": "6d711c9392247c0ca71fa7c7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/a-paper-tiger-revealed/": {
+     "signature": "bd79a2af23dc6e82942e6adc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/online-communist-forum-sunday-april-14-5pm/": {
+     "signature": "00fc3f85f9edb5666bb8efe4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1486/so-far-so-good/": {
+     "signature": "2519222638e7fb1fa4a6c021",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1485/": {
+   "checked": 1798378529,
+   "details_checked": 1798378529,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1485/threshold-for-genocide-met/": {
+     "signature": "f8c896951d244ec9d0909829",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/letters/": {
+     "signature": "f68da18d68483d2c9a1fcd5c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/through-fog-of-war/": {
+     "signature": "ff8c8c45b84be957bce50442",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/notes-on-the-war/": {
+     "signature": "a29bb482937e3a0b398d70f5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/same-old-same-old/": {
+     "signature": "96c2d0cbdb0763180048fedc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/regulation-has-failed/": {
+     "signature": "f746126ba1b00acfcbb14c3e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/delight-and-rising-hopes/": {
+     "signature": "67a9e863866204f1275bde75",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/war-on-the-airwaves/": {
+     "signature": "6431ad70144f7e565ceaa57a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/lifelong-friend-and-comrade/": {
+     "signature": "c4b44619acd430f5311c864a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/online-communist-forum-sunday-april-7-5pm/": {
+     "signature": "717b2d83bb64dbc6af7b80da",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1485/just-a-bit-short/": {
+     "signature": "18282d58015bfa0f6b256039",
      "validators": {}
     }
    },
@@ -27940,6 +28046,367 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1486/tipping-into-the-unknown/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/tipping-into-the-unknown/",
+   "title": "Tipping into the unknown",
+   "date": "2024-04-11",
+   "lead": "Staggering temperature rises in the Antarctic should serve as an urgent warning, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/letters/",
+   "title": "Letters",
+   "date": "2024-04-11",
+   "lead": "When did it start?; Not guilty!; Complicity; Fantasy world; Anti-Muslim",
+   "lead_source": "editorial",
+   "authors": [
+    "Jim Nelson",
+    "Palestine Action",
+    "Tam Dean Burn",
+    "Ted Talbot",
+    "Partisan Defence Committee"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/money-debt-and-crap/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/money-debt-and-crap/",
+   "title": "Money, debt and crap",
+   "date": "2024-04-11",
+   "lead": "Thames Water has defaulted on debt repayments; there is talk of renationalisation. Meanwhile there is an ongoing scandal about the release of untreated sewage into rivers and seas. Mike Macnair investigates the problems and possible solutions",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/two-party-dictatorship/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/two-party-dictatorship/",
+   "title": "Two-party dictatorship",
+   "date": "2024-04-11",
+   "lead": "Third parties face a whole series of increasingly impossible hurdles. Daniel Lazare looks at how both Republicans and Democrats oppose democracy",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/using-every-avenue/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/using-every-avenue/",
+   "title": "Using every avenue",
+   "date": "2024-04-11",
+   "lead": "In what is almost certainly a general election year, Jack Conrad looks at the evolution, limits and possibilities of parliament. We don’t have to settle for Sir Keir’s Labour Party and the lesser evil",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/strengthen-those-red-lines/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/strengthen-those-red-lines/",
+   "title": "Strengthen those red lines",
+   "date": "2024-04-11",
+   "lead": "Left groups are arguing about the class nature of a possible Sinn Féin-led government. Even about joining as coalition partners and getting the perks and privileges of junior ministers. Anne McShane calls for unity around tried and tested principles, not diplomatic fudges",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "class-and-consciousness": "Class and consciousness",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/from-magnificent-to-desperate/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/from-magnificent-to-desperate/",
+   "title": "From magnificent to desperate",
+   "date": "2024-04-11",
+   "lead": "Share prices hit record highs, profits soar. Is another recession really off the agenda? Michael Roberts investigates present-day capitalism’s inability to end stagnation and revolutionise productivity",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/gaza-and-militarisation/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/gaza-and-militarisation/",
+   "title": "Gaza and militarisation",
+   "date": "2024-04-11",
+   "lead": "Toby Abse reports on the links between Italian universities and Israel’s war machine. Inevitably anyone who dares protest is branded an anti-Semite by the rightwing media",
+   "lead_source": "editorial",
+   "authors": [
+    "Toby Abse"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/a-paper-tiger-revealed/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/a-paper-tiger-revealed/",
+   "title": "A paper tiger revealed",
+   "date": "2024-04-11",
+   "lead": "Israel is acting in an ever more bellicose fashion, doing everything it can to provoke war with Iran. Yassamine Mather looks at the Damascus consulate attack",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/online-communist-forum-sunday-april-14-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/online-communist-forum-sunday-april-14-5pm/",
+   "title": "Online Communist Forum, Sunday April 14 5pm",
+   "date": "2024-04-11",
+   "lead": "Stopping arms exports to a genocidal Israel: a week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1486/so-far-so-good/": {
+   "url": "https://weeklyworker.co.uk/worker/1486/so-far-so-good/",
+   "title": "So far, so good",
+   "date": "2024-04-11",
+   "lead": "Our readers and supporters will be pleased to hear that the good start to the Weekly Worker fighting fund for April that I reported a week ago has continued. In fact, whereas the first few days of the month produced £379 in donations, we received £479 in the last week - exactly…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/threshold-for-genocide-met/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/threshold-for-genocide-met/",
+   "title": "Threshold for genocide met",
+   "date": "2024-04-04",
+   "lead": "Death toll will climb and climb. Israel’s war on Gaza has reached new depths of depravity - but it won’t stop there, warns Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/letters/",
+   "title": "Letters",
+   "date": "2024-04-04",
+   "lead": "Good-natured RCP; Welcome RCP; Greens RCP; Fairness wanting; Inside job; Assange MP?",
+   "lead_source": "editorial",
+   "authors": [
+    "Ansell Eade",
+    "Gerry Downing",
+    "John Smithee",
+    "Louis Shawcross",
+    "Daniel Lazare",
+    "David Lindsay"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/through-fog-of-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/through-fog-of-war/",
+   "title": "Through fog of war",
+   "date": "2024-04-04",
+   "lead": "First casualty is the truth. Paul Demarty says Al Jazeera should be congratulated for presenting what is probably a fair and accurate account of the October 7 events",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2024-04-04",
+   "lead": "At this particular juncture the west’s proxy finds itself on the back foot, says Jack Conrad. Doubtless that explains why Donald Tusk is warning Russia that a wider war in Europe is “a real threat”",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/same-old-same-old/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/same-old-same-old/",
+   "title": "Same old same old",
+   "date": "2024-04-04",
+   "lead": "Having abandoned clause four Fabianism, the Woods-Sewell tendency has issued a manifesto with a view to grandly renaming their oil slick international. Mike Macnair asks what, if anything, is new about their Revolutionary Communist International",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/regulation-has-failed/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/regulation-has-failed/",
+   "title": "Regulation has failed",
+   "date": "2024-04-04",
+   "lead": "Gambling and swindling on a colossal scale. Hedge funds and bitcoin exchanges should be closed down, demands Michael Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "technology": "Technology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/delight-and-rising-hopes/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/delight-and-rising-hopes/",
+   "title": "Delight and rising hopes",
+   "date": "2024-04-04",
+   "lead": "Esen Uslu highlights the economics and politics behind the huge defeat suffered by Erdoğan’s electoral bloc and the opportunities that have opened up",
+   "lead_source": "editorial",
+   "authors": [
+    "Esen Uslu"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "political-islam": "Political Islam",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/war-on-the-airwaves/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/war-on-the-airwaves/",
+   "title": "War on the airwaves",
+   "date": "2024-04-04",
+   "lead": "Nation shall speak unto nation. Yassamine Mather looks at the truths, half-truths and outright lies being broadcast to Iranians and asks who was behind the stabbing of Pouria Zeraati",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/lifelong-friend-and-comrade/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/lifelong-friend-and-comrade/",
+   "title": "Lifelong friend and comrade",
+   "date": "2024-04-04",
+   "lead": "David Douglass remembers Tom Kilburn, August 25 1946 - March 17 2024",
+   "lead_source": "editorial",
+   "authors": [
+    "Dave Douglass"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/online-communist-forum-sunday-april-7-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/online-communist-forum-sunday-april-7-5pm/",
+   "title": "Online Communist Forum, Sunday April 7 5pm",
+   "date": "2024-04-04",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1485/just-a-bit-short/": {
+   "url": "https://weeklyworker.co.uk/worker/1485/just-a-bit-short/",
+   "title": "Just a bit short",
+   "date": "2024-04-04",
+   "lead": "I’m sorry to say that we just failed to make our £2,250 fighting fund target for March - but, to be honest, we couldn’t have got much closer. Our total for the month was an incredible £2,242!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -28086,7 +28553,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2024/": {
-   "checked": 1795723801,
+   "checked": 1798378529,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1519/",
