@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1798322426,
+   "checked": 1798410384,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798378529,
+   "checked": 1798410384,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -6490,6 +6490,108 @@
     },
     "https://weeklyworker.co.uk/worker/1485/just-a-bit-short/": {
      "signature": "18282d58015bfa0f6b256039",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1484/": {
+   "checked": 1798410384,
+   "details_checked": 1798410384,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1484/repeating-past-failures/": {
+     "signature": "cd3604ac1010d4167720c43c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/letters/": {
+     "signature": "6f39240be656dec10e633675",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/we-deserve-better/": {
+     "signature": "b85e93e5b602ad33b82fe8f9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/thoughtful-end-rulers/": {
+     "signature": "6e32d8634554c4bae9ebc48e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/drug-war-denialism/": {
+     "signature": "ff675775a518eb706742f002",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/not-dealing-with-causes/": {
+     "signature": "0ce752596a1ef9386dd25739",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/promote-a-second-front/": {
+     "signature": "4a72750bc7a830446f1a1a4a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/messiahs-and-money-men/": {
+     "signature": "0ec0431eebd24d81d70e76d2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/limiting-competition-is-key/": {
+     "signature": "2a59d08ae0030c81252dfb4a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/online-communist-forum-sunday-march-31-5pm-bst/": {
+     "signature": "6591baa7510c27c48e994198",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1484/three-in-a-row/": {
+     "signature": "49d04013a998a3a957bdf23d",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1483/": {
+   "checked": 1798410384,
+   "details_checked": 1798410384,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1483/delusions-of-official-optimism/": {
+     "signature": "3acdc7ea78aa3b5716322d5d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/letters/": {
+     "signature": "564c7bf83b6ddf98c65d991a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/selective-justice-is-no-justice/": {
+     "signature": "c6addfa936d476e3504b49b4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/doctoring-the-princess/": {
+     "signature": "9f029bf03310d4d8c057a7ee",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/spirit-lives-on-still/": {
+     "signature": "b8e9b193c067ddd28b8ba866",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/ten-thousand-years-of-sorrow/": {
+     "signature": "32c7a243d7cda8cfc7b5d95c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/thinking-beyond-ceasefires/": {
+     "signature": "a9847794d9fcdfd7110faf01",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/part-of-the-establishment/": {
+     "signature": "1a06a78ff48d9be20ca4a9e8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/online-communist-forum-sunday-march-24-5pm/": {
+     "signature": "594f03cf77776af63a7fc100",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1483/up-your-game/": {
+     "signature": "68340171b95a0822394bb6a6",
      "validators": {}
     }
    },
@@ -28407,6 +28509,351 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1484/repeating-past-failures/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/repeating-past-failures/",
+   "title": "Repeating past failures",
+   "date": "2024-03-28",
+   "lead": "Socialist Appeal’s proposed ‘Revolutionary Communist Party’ claims to offer a ‘clean break with the sects’. In fact, the proposal is a mere repetition of the method of the confessional sects, argues Mike Macnair",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/letters/",
+   "title": "Letters",
+   "date": "2024-03-28",
+   "lead": "Short and bitter; Proud and strong; Extremism; Far-rightist; Terror attack",
+   "lead_source": "editorial",
+   "authors": [
+    "Sterre Wichelaar",
+    "Dave Collins",
+    "Louis Shawcross",
+    "Gerry Downing",
+    "Andrew Northall"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/we-deserve-better/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/we-deserve-better/",
+   "title": "We deserve better",
+   "date": "2024-03-28",
+   "lead": "Owen Jones has a dodgy record and still shows no understanding of what the anti-Zionism equals anti‑Semitism big lie is all about, says Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/thoughtful-end-rulers/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/thoughtful-end-rulers/",
+   "title": "Thoughtful end rulers",
+   "date": "2024-03-28",
+   "lead": "As we head towards a general election, the Murdoch press is busy promoting big pharma’s ‘vision’ of future healthcare, writes Ian Spencer. But it is not ours",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/drug-war-denialism/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/drug-war-denialism/",
+   "title": "Drug war denialism",
+   "date": "2024-03-28",
+   "lead": "Marx called for the toleration of the opium trade. Certainly only the legalisation of drugs can end the sort of ongoing tragedy we are seeing in Haiti, argues Daniel Lazare",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "imperialism-war": "Imperialism & War"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/not-dealing-with-causes/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/not-dealing-with-causes/",
+   "title": "Not dealing with causes",
+   "date": "2024-03-28",
+   "lead": "IMF managing director Kristalina Georgieva is suddenly worrying about inequality, says Michael Roberts. A significant ideological shift away from the neoliberal consensus",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/promote-a-second-front/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/promote-a-second-front/",
+   "title": "Promote a second front",
+   "date": "2024-03-28",
+   "lead": "Boycotting Israel and its military suppliers can make a real difference when it comes to the court of public opinion. But, complains Tam Dean Burn, some do not take cultural politics seriously",
+   "lead_source": "editorial",
+   "authors": [
+    "Tam Dean Burn"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/messiahs-and-money-men/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/messiahs-and-money-men/",
+   "title": "Messiahs and money men",
+   "date": "2024-03-28",
+   "lead": "Harley Filben reviews Denis Villeneuve (director) Dune: part two 2024, general release",
+   "lead_source": "editorial",
+   "authors": [
+    "Harley Filben"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/limiting-competition-is-key/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/limiting-competition-is-key/",
+   "title": "Limiting competition is key",
+   "date": "2024-03-28",
+   "lead": "Whatever the government does over Rwanda, irregular migrants will keep coming. Eddie Ford defends the right of people to live in whatever country they choose, but we clearly need more than individual rights",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "racism": "Racism",
+    "trade-unions": "Trade unions"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/online-communist-forum-sunday-march-31-5pm-bst/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/online-communist-forum-sunday-march-31-5pm-bst/",
+   "title": "Online Communist Forum, Sunday March 31 5pm BST",
+   "date": "2024-03-28",
+   "lead": "Falling out: a week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1484/three-in-a-row/": {
+   "url": "https://weeklyworker.co.uk/worker/1484/three-in-a-row/",
+   "title": "Three in a row?",
+   "date": "2024-03-28",
+   "lead": "I’m pleased to report that, with four days still remaining for the Weekly Worker fighting fund for March, we are edging very close to that monthly £2,250 target.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/delusions-of-official-optimism/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/delusions-of-official-optimism/",
+   "title": "Delusions of ‘official optimism’",
+   "date": "2024-03-21",
+   "lead": "Socialist Appeal has discarded its ‘clause four’ Fabianism and made a ‘communist turn’, all explained by heady talk of a coming revolutionary crisis. Mike Macnair assesses its perspectives",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/letters/",
+   "title": "Letters",
+   "date": "2024-03-21",
+   "lead": "National question; Absolute farce; Evidence; Kick Elbit out; Israel and BDS",
+   "lead_source": "editorial",
+   "authors": [
+    "Martin Greenfield",
+    "Louis Shawcross",
+    "Ted Talbot",
+    "Palestine Action",
+    "BDS Movement"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/selective-justice-is-no-justice/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/selective-justice-is-no-justice/",
+   "title": "Selective justice is no justice",
+   "date": "2024-03-21",
+   "lead": "John McDonnell has rightly called for her reinstatement. But, asks Eddie Ford, what about all the many others wrongly accused of anti-Semitism?",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/doctoring-the-princess/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/doctoring-the-princess/",
+   "title": "Doctoring the princess",
+   "date": "2024-03-21",
+   "lead": "Kate Middleton’s photo fiasco casts an unflattering light on the relationship between the crown and the press, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/spirit-lives-on-still/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/spirit-lives-on-still/",
+   "title": "Spirit lives on still",
+   "date": "2024-03-21",
+   "lead": "There was something approaching panic when George Galloway announced he was attending. David Douglass reports on this month’s commemoration in Doncaster marking the 40th anniversary of the Great Strike",
+   "lead_source": "editorial",
+   "authors": [
+    "Dave Douglass"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/ten-thousand-years-of-sorrow/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/ten-thousand-years-of-sorrow/",
+   "title": "Ten thousand years of sorrow",
+   "date": "2024-03-21",
+   "lead": "Class exploitation and war go hand in hand. Jack Conrad explores origins, Greek warriors, Christian theology and the widely held idea that Marx and Engels urged the backing of the lesser evil",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion",
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/thinking-beyond-ceasefires/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/thinking-beyond-ceasefires/",
+   "title": "Thinking beyond ceasefires",
+   "date": "2024-03-21",
+   "lead": "Zionism is predicated on ethnic cleansing, oppression and ultimately genocide. Carl Stevens of the Republican Labour Education Forum gives his take on different possible progressive solutions to the Israel-Palestine conflict",
+   "lead_source": "editorial",
+   "authors": [
+    "Carl Stevens"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/part-of-the-establishment/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/part-of-the-establishment/",
+   "title": "Part of the establishment",
+   "date": "2024-03-21",
+   "lead": "There are still those who look to Hezbollah and the opening of a second front to save the Gazan population from genocide. But the last thing Hezbollah wants is war with Israel, writes Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/online-communist-forum-sunday-march-24-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/online-communist-forum-sunday-march-24-5pm/",
+   "title": "Online Communist Forum, Sunday March 24 5pm",
+   "date": "2024-03-21",
+   "lead": "Rwanda and small boats: a week in politics - political report from CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1483/up-your-game/": {
+   "url": "https://weeklyworker.co.uk/worker/1483/up-your-game/",
+   "title": "Up your game",
+   "date": "2024-03-21",
+   "lead": "As I predicted in the last issue of the Weekly Worker, our fighting fund running total shot up this week - the third week of the month is when we receive those substantial standing orders.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -28607,7 +29054,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2023/": {
-   "checked": 1795723801,
+   "checked": 1798410384,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1471/",
