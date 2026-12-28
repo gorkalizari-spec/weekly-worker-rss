@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1798378529,
+   "checked": 1798497628,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798440865,
+   "checked": 1798497628,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -6690,6 +6690,108 @@
     },
     "https://weeklyworker.co.uk/worker/1481/not-a-bad-start/": {
      "signature": "6c95fd5540d15285285614c8",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1480/": {
+   "checked": 1798497628,
+   "details_checked": 1798497628,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1480/the-wealth-of-nature/": {
+     "signature": "03e4612ca7351b9fdc6b2da4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/letters/": {
+     "signature": "72c824839e342b9916c8f656",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/threat-to-sunak-from-right/": {
+     "signature": "2913b6453b2a55f78e62181b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/screaming-blue-murder/": {
+     "signature": "cbb40d79fdb932b695314741",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/decay-fast-and-furious/": {
+     "signature": "31d47874392f2cec62fc2d64",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/we-need-political-action/": {
+     "signature": "2b61e70df1fbcf8175c53d41",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/only-solution-socialist-democracy/": {
+     "signature": "5c4fbdf9f6e7ed63a5b0514b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/consequences-of-deception/": {
+     "signature": "e4624f072338668a0c118c79",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/short-memory-syndrome/": {
+     "signature": "5249e23c0e5abf4153876766",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/online-communist-university-spring-2024-their-wars/": {
+     "signature": "253805318f1a425decf671c6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1480/brilliant/": {
+     "signature": "623c8a76157c96fb5d8896d3",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1479/": {
+   "checked": 1798497628,
+   "details_checked": 1798497628,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1479/through-the-looking-glass/": {
+     "signature": "007703c7bcee482a5832844a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/letters/": {
+     "signature": "fd99cbdca29f3deeb4ae2846",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/unseating-the-right-hon-sir-keir/": {
+     "signature": "00742af264139e6b51416bbe",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/notes-on-the-war/": {
+     "signature": "a101d82d59be82afeccb59e9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/navalnys-sticky-end/": {
+     "signature": "16b16a89c2df50a137512242",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/attacks-at-every-level/": {
+     "signature": "d4e94b2d92084f2be3209449",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/deal-with-the-arguments/": {
+     "signature": "4e1f5e88bd5c6b984ea98c7a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/sentiments-have-steadily-shifted/": {
+     "signature": "7e38c4db2eaea90ed77d9284",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/online-communist-forum-sunday-february-25-5pm/": {
+     "signature": "769bb8f9bf1c4c64d0e3897c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1479/get-us-there/": {
+     "signature": "9f13641d80cc720f17b54786",
      "validators": {}
     }
    },
@@ -29284,6 +29386,357 @@
    "categories": {
     "events": "Events"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1480/the-wealth-of-nature/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/the-wealth-of-nature/",
+   "title": "The wealth of nature",
+   "date": "2024-02-29",
+   "lead": "Despite tailing the climate crisis movement, some on the left still think of labour as the source of all wealth. Jack Conrad spells out the ABCs for the SWP and the IST",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "socialist-workers-party": "Socialist Workers Party"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/letters/",
+   "title": "Letters",
+   "date": "2024-02-29",
+   "lead": "Food for thought; Inaccurate; Vote Galloway; Unworthy victims",
+   "lead_source": "editorial",
+   "authors": [
+    "Ben Lewis",
+    "Angie Ray",
+    "Ben Rust",
+    "Louis Shawcross"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/threat-to-sunak-from-right/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/threat-to-sunak-from-right/",
+   "title": "Threat to Sunak from right",
+   "date": "2024-02-29",
+   "lead": "If polls and by-elections are to be trusted, the Tories face a big challenge from the far right - and before that the possible loss of former vice-chair Lee Anderson, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/screaming-blue-murder/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/screaming-blue-murder/",
+   "title": "Screaming blue murder",
+   "date": "2024-02-29",
+   "lead": "Lee Anderson, Liz Truss and Suella Braverman are trying to further their despicable careers in the only way they know how, writes Paul Demarty: by hate-mongering against Muslims",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "racism": "Racism",
+    "religion": "Religion",
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/decay-fast-and-furious/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/decay-fast-and-furious/",
+   "title": "Decay fast and furious",
+   "date": "2024-02-29",
+   "lead": "At great human cost NHS dentistry has been driven almost to the point of extinction. A similar outcome threatens health services in general, writes Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/we-need-political-action/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/we-need-political-action/",
+   "title": "We need political action",
+   "date": "2024-02-29",
+   "lead": "What comes first? Politics or economics? Mike Macnair responds to the criticisms of Robert Schlosser and upholds the general approach of the Marx-Engels team and their strategy of revolutionary patience",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "bolshevism": "Bolshevism",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/only-solution-socialist-democracy/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/only-solution-socialist-democracy/",
+   "title": "Only solution: socialist democracy",
+   "date": "2024-02-29",
+   "lead": "Is the People’s Republic heading for a crack-up or uninterrupted progress, asks Daniel Lazare. Perhaps we should ask Frederick Engels - or maybe not",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "finance-capital": "Finance capital"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/consequences-of-deception/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/consequences-of-deception/",
+   "title": "Consequences of deception",
+   "date": "2024-02-29",
+   "lead": "Oslo and the two-state ‘solution’ lay behind the events of October 7, argues Ghada Karmi. Suffice to say, we disagree with her well-meaning one-state ‘solution’",
+   "lead_source": "editorial",
+   "authors": [
+    "Ghada Karmi"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/short-memory-syndrome/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/short-memory-syndrome/",
+   "title": "Short memory syndrome",
+   "date": "2024-02-29",
+   "lead": "SWP members are being told they cannot possibly ‘call for a vote’ for George Galloway, but, as Carla Roberts reminds us, it was a very different story when they operated together in Respect",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/online-communist-university-spring-2024-their-wars/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/online-communist-university-spring-2024-their-wars/",
+   "title": "Online Communist University Spring 2024: Their wars and ours",
+   "date": "2024-02-29",
+   "lead": "Friday March 1 to Sunday March 3",
+   "lead_source": "editorial",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1480/brilliant/": {
+   "url": "https://weeklyworker.co.uk/worker/1480/brilliant/",
+   "title": "Brilliant",
+   "date": "2024-02-29",
+   "lead": "Some great news, comrades: with one day still to go for the February fighting fund, we have already shot past our £2,250 monthly target.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/through-the-looking-glass/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/through-the-looking-glass/",
+   "title": "Through the looking glass",
+   "date": "2024-02-22",
+   "lead": "Scott Evans spotlights Sir Keir’s desperate balancing act between a pro-Palestine electorate, wobbly MPs and the shifting messages coming from the White House … and the surreal goings on in the Commons",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "labour": "Labour",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/letters/",
+   "title": "Letters",
+   "date": "2024-02-22",
+   "lead": "Left opposition; New Zoom series; Factions; Revolution?; Not Galloway; No debate; Same clowns; Mass party?; Dogmatic",
+   "lead_source": "editorial",
+   "authors": [
+    "Eibhlin McColgan",
+    "Why Marx? and LLA",
+    "Tony Clark",
+    "Gerry Downing",
+    "Ian Birchall",
+    "John Wake",
+    "Louis Shawcross",
+    "Ant Evans",
+    "Jack Grahl"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/unseating-the-right-hon-sir-keir/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/unseating-the-right-hon-sir-keir/",
+   "title": "Unseating the Right Hon Sir Keir",
+   "date": "2024-02-22",
+   "lead": "In a bit of political theatre, two campaigns have selected Andrew Feinstein to contest Keir Starmer’s seat in the forthcoming general election. Carla Roberts reports",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2024-02-22",
+   "lead": "After two years of battlefield carnage there is stalemate. Jack Conrad calls for the left to break from social-pacifism and centrism",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/navalnys-sticky-end/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/navalnys-sticky-end/",
+   "title": "Navalny’s sticky end",
+   "date": "2024-02-22",
+   "lead": "Paul Demarty looks at the death of a persistent critic and irritant to Vladimir Putin and the FSB regime ... and a hero of the west, who showed undoubted courage in the face of cruel persecution",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "europe": "Europe",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/attacks-at-every-level/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/attacks-at-every-level/",
+   "title": "Attacks at every level",
+   "date": "2024-02-22",
+   "lead": "Trump faces legal battles in local, state and federal courts. But Democratic attempts to derail his presidential bid may well backfire, reckons Daniel Lazare",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/deal-with-the-arguments/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/deal-with-the-arguments/",
+   "title": "Deal with the arguments",
+   "date": "2024-02-22",
+   "lead": "The left needs to stop tailing spontaneity and start thinking strategically. Mike Macnair takes issue with Steve Bloom’s canonisation of Luxemburg and criticisms of democratic republicanism",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/sentiments-have-steadily-shifted/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/sentiments-have-steadily-shifted/",
+   "title": "Sentiments have steadily shifted",
+   "date": "2024-02-22",
+   "lead": "There is a massive gulf over Gaza between the servile political class and the majority of the British population, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/online-communist-forum-sunday-february-25-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/online-communist-forum-sunday-february-25-5pm/",
+   "title": "Online Communist Forum, Sunday February 25 5pm",
+   "date": "2024-02-22",
+   "lead": "Two years since the launch of the ‘special military operation’ - a week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1479/get-us-there/": {
+   "url": "https://weeklyworker.co.uk/worker/1479/get-us-there/",
+   "title": "Get us there!",
+   "date": "2024-02-22",
+   "lead": "In contrast to the rather meagre £252 that came our way the previous week, in the last seven days no less than £973 (!) has been received by the Weekly Worker fighting fund. Just what the doctor ordered!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -29591,7 +30044,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2021/": {
-   "checked": 1795723801,
+   "checked": 1798497628,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1376/",
