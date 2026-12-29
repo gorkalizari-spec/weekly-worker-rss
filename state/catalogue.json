@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1798440865,
+   "checked": 1798574849,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798528919,
+   "checked": 1798574849,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -6902,6 +6902,108 @@
     },
     "https://weeklyworker.co.uk/worker/1477/up-the-pace/": {
      "signature": "579c4484883cb6c80a485858",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1476/": {
+   "checked": 1798574849,
+   "details_checked": 1798574849,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1476/full-spectrum-complicity/": {
+     "signature": "5a889b4ac952c93a92a3e67c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1476/letters/": {
+     "signature": "9f5c29cbbd6d2307aac873e1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1476/coming-apart-at-the-seams/": {
+     "signature": "cff5015bdd249e858e1b8a2a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1476/sir-patrick-sanders-citizen-army/": {
+     "signature": "88563eaee8bb1edfdb396d55",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1476/symbolic-victory-in-the-hague/": {
+     "signature": "f4306c4077b72df6d49370cd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1476/clear-the-smoke-and-mirrors/": {
+     "signature": "55334ac1d47c12782098d3eb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1476/safe-space-for-business/": {
+     "signature": "86fd76413e2cff5a50536eae",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1476/online-communist-forum-sunday-february-4-5pm/": {
+     "signature": "fd582088bd986f3cd97bbec7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1476/smash-through/": {
+     "signature": "f5c999b8146cf506a6a00901",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1475/": {
+   "checked": 1798574849,
+   "details_checked": 1798574849,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1475/first-they-came-for/": {
+     "signature": "e9be8feac6f403f607b1fad9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/letters/": {
+     "signature": "ec1436611b79f1bcb5d241f7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/a-stale-left-in-a-tumultuous-world/": {
+     "signature": "7921f62205c04bbf4277ffa1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/israel-gaza-war-and-communist-strategy/": {
+     "signature": "6943a473c673423cea3c231b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/communist-unity-and-its-refuseniks/": {
+     "signature": "5dd0f09e30834087974c7b96",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/all-together-against-far-right/": {
+     "signature": "a493487e945e66c789684848",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/corrupt-dems-hand-trump-another-win/": {
+     "signature": "4c5c0ca43c8db39735c649e9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/cruel-and-inefficient/": {
+     "signature": "548e7f81f67391ca8cdbad8e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/a-comedy-of-errors/": {
+     "signature": "c9dae7ddb417a91f4c78ad46",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/rivals-or-allies/": {
+     "signature": "0bbf7a76cb07901f08d136c4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/online-communist-forum-sunday-january-28-5pm/": {
+     "signature": "0c5aa4312fbea5f05e27b655",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1475/best-possible-deal/": {
+     "signature": "c3240a22a5ef962de045d99e",
      "validators": {}
     }
    },
@@ -30226,6 +30328,355 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1476/full-spectrum-complicity/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/full-spectrum-complicity/",
+   "title": "Full-spectrum complicity",
+   "date": "2024-02-01",
+   "lead": "By ‘suspending’ funding, the west’s diversionary campaign against UNRWA gives the lie to bourgeois cant about ‘genocide prevention’, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1476/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/letters/",
+   "title": "Letters",
+   "date": "2024-02-01",
+   "lead": "Ignoring reality; Minimum demands; No factions; Depressing; Swedish justice; Afghan poppies; Lurid claim",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare",
+    "Steve Freeman",
+    "Andrew Northall",
+    "Archie Woodrow",
+    "Jim Nelson",
+    "Jack William Grahl",
+    "Paul Russell"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1476/coming-apart-at-the-seams/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/coming-apart-at-the-seams/",
+   "title": "Coming apart at the seams",
+   "date": "2024-02-01",
+   "lead": "Despite last week’s E Jean Carroll defamation verdict, Trump’s popularity continues to surge. Daniel Lazare explains why events keep boomeranging in his favour",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1476/sir-patrick-sanders-citizen-army/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/sir-patrick-sanders-citizen-army/",
+   "title": "Sir Patrick Sanders’ citizen army",
+   "date": "2024-02-01",
+   "lead": "There is much talk in establishment circles about the British army being too small and the need to gear up for war against Russia. Under these circumstances the left needs clear programmatic answers, says Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1476/symbolic-victory-in-the-hague/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/symbolic-victory-in-the-hague/",
+   "title": "Symbolic victory in The Hague",
+   "date": "2024-02-01",
+   "lead": "Whatever its limitations, Mike Macnair welcomes the ruling of the International Court of Justice. It helps undermine the ‘anti-Zionism equals anti-Semitism’ big lie",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1476/clear-the-smoke-and-mirrors/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/clear-the-smoke-and-mirrors/",
+   "title": "Clear the smoke and mirrors",
+   "date": "2024-02-01",
+   "lead": "Zionism relies on anti-Semitism and is itself a form of anti-Semitism. Thomas Suárez discusses the ability of the Israeli state to excuse its crimes and silence critics",
+   "lead_source": "editorial",
+   "authors": [
+    "Thomas Suárez"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1476/safe-space-for-business/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/safe-space-for-business/",
+   "title": "Safe space for business",
+   "date": "2024-02-01",
+   "lead": "Team Starmer is being supported financially by very high-net-worth individuals and big companies. Have no doubts we are on course for the most rightwing Labour government ever, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1476/online-communist-forum-sunday-february-4-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/online-communist-forum-sunday-february-4-5pm/",
+   "title": "Online Communist Forum, Sunday February 4 5pm",
+   "date": "2024-02-01",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1476/smash-through/": {
+   "url": "https://weeklyworker.co.uk/worker/1476/smash-through/",
+   "title": "Smash through",
+   "date": "2024-02-01",
+   "lead": "Good news, comrades. In January, once again, we have exceeded our £2,250 fighting fund target (by £141) and, once again, comrade BK has kept his word and matched that excess as soon as he was told!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/first-they-came-for/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/first-they-came-for/",
+   "title": "First, they came for …",
+   "date": "2024-01-25",
+   "lead": "The ban on Hizb ut-Tahrir demonstrates that our rulers have no effective way to control the Gaza narrative other than by legally silencing critics, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "religion": "Religion",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/letters/",
+   "title": "Letters",
+   "date": "2024-01-25",
+   "lead": "Factional rights; Wiki factions; Faction free; Police attacks; Sunshine",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad",
+    "Peter Manson",
+    "Tony Clark",
+    "Ian Donovan",
+    "Bruno Kretzschmar"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/a-stale-left-in-a-tumultuous-world/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/a-stale-left-in-a-tumultuous-world/",
+   "title": "A stale left in a tumultuous world",
+   "date": "2024-01-25",
+   "lead": "There were two topics on the agenda: the Israel-Gaza war and the coming general election. Scott Evans reports on the January 21 aggregate for CPGB members and supporters",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/israel-gaza-war-and-communist-strategy/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/israel-gaza-war-and-communist-strategy/",
+   "title": "Israel-Gaza war and communist strategy",
+   "date": "2024-01-25",
+   "lead": "Theses agreed by January 21 aggregate of CPGB members, including the two agreed amendments",
+   "lead_source": "editorial",
+   "authors": [
+    "Communist Party of Great Britain"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/communist-unity-and-its-refuseniks/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/communist-unity-and-its-refuseniks/",
+   "title": "Communist unity and its refuseniks",
+   "date": "2024-01-25",
+   "lead": "We must reject bureaucratic centralism, sects of one and diplomatic unity-mongering. Instead, we must uphold the right to engage in sharp polemics and form factions, says Mike Macnair. This is an edited version of his January 21 Online Communist Forum talk",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/all-together-against-far-right/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/all-together-against-far-right/",
+   "title": "All together against far right",
+   "date": "2024-01-25",
+   "lead": "A secret meeting of a dozen abhorrent rightwingers has finally given the establishment a rod with which to beat the AfD, writes Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism",
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/corrupt-dems-hand-trump-another-win/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/corrupt-dems-hand-trump-another-win/",
+   "title": "Corrupt Dems hand Trump another win",
+   "date": "2024-01-25",
+   "lead": "Moves against the former president continue to backfire. Daniel Lazare reports on the Fani Willis case",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/cruel-and-inefficient/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/cruel-and-inefficient/",
+   "title": "Cruel and inefficient",
+   "date": "2024-01-25",
+   "lead": "Equality means good health outcomes, inequality bad health outcomes. Ian Spencer savages Labour’s Singapore plans",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/a-comedy-of-errors/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/a-comedy-of-errors/",
+   "title": "A comedy of errors",
+   "date": "2024-01-25",
+   "lead": "Vastly expensive, unsafe and inextricably linked to weapons of mass destruction - Eddie Ford rejects the madness of nuclear power",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/rivals-or-allies/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/rivals-or-allies/",
+   "title": "Rivals or allies?",
+   "date": "2024-01-25",
+   "lead": "It was not in revenge for Kerman. Yassamine Mather explains what really lay behind the recent missile attack on Pakistan",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/online-communist-forum-sunday-january-28-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/online-communist-forum-sunday-january-28-5pm/",
+   "title": "Online Communist Forum, Sunday January 28 5pm",
+   "date": "2024-01-25",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1475/best-possible-deal/": {
+   "url": "https://weeklyworker.co.uk/worker/1475/best-possible-deal/",
+   "title": "Best possible deal",
+   "date": "2024-01-25",
+   "lead": "We have not yet made any permanent arrangement for a replacement printer after that fire. But hopefully that will be done very soon and we will then be in a position to know whether or not we face increased costs.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -30641,7 +31092,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2019/": {
-   "checked": 1795723801,
+   "checked": 1798574849,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1280/",
