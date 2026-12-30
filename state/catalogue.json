@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1798528919,
+   "checked": 1798659701,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798613200,
+   "checked": 1798659701,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -7106,6 +7106,116 @@
     },
     "https://weeklyworker.co.uk/worker/1473/upping-the-rate/": {
      "signature": "569bd94afd454c62992ab0c0",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1472/": {
+   "checked": 1798659701,
+   "details_checked": 1798659701,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1472/cpgb-provisional-central-committee-statement-on-is/": {
+     "signature": "9dd69b789f115d8fe12fcde9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/letters/": {
+     "signature": "857b995a96f37631dc7597ba",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/fire/": {
+     "signature": "1c9e9ebd4fd1a4190b7e27bf",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/joining-the-living-dead/": {
+     "signature": "56669bb12fed09c9755d18d4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/more-ballot-games/": {
+     "signature": "3a62d0094e887a1ef9b268d8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/haleys-telling-blunder/": {
+     "signature": "cccfc807adcd8950bd487b20",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/not-a-religious-war/": {
+     "signature": "97d4f264901d1995753ea42d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/threats-mask-timid-actions/": {
+     "signature": "bfd489bac6df2c7cfced3ca9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/nothing-positive-to-be-gained/": {
+     "signature": "d168040a19fb016481e25468",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/record-breaking-in-the-wrong-way/": {
+     "signature": "dfb5495387d0e10679039fa4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1472/online-communist-forum-sunday-january-7-5pm/": {
+     "signature": "66b5f0b088ef8f656b898579",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1471/": {
+   "checked": 1798659701,
+   "details_checked": 1798659701,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1471/notes-on-the-war/": {
+     "signature": "c4b5d3c45d0fe6afcf41e7a6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/letters/": {
+     "signature": "779f6183efb4f378d16a1a1e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/class-war-by-other-means/": {
+     "signature": "674647538cb5cf300500a24d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/new-kind-of-cruelty/": {
+     "signature": "51b14a37df2627c5431b35b3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/a-world-turned-upside-down/": {
+     "signature": "f8344ad2e9f409ce77db1658",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/their-tolkien-and-ours/": {
+     "signature": "92241231bc802bfa77a73ccc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/socialism-and-socialising/": {
+     "signature": "b54c76cbdbe68436a1bc9e72",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/an-international-socialist/": {
+     "signature": "ff445f1fd96d54d299adf36d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/living-on-a-knife-edge/": {
+     "signature": "b5a5f9bb7a4c3ee87fd9f9f6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/online-communist-forum/": {
+     "signature": "20e7161c5f6e9345cfe5ae8c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/islam-and-christianity/": {
+     "signature": "91fc425050b82d3c3b5421fe",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1471/final-2023-issue/": {
+     "signature": "cdaabd46a68431543f98224c",
      "validators": {}
     }
    },
@@ -31126,6 +31236,388 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1472/cpgb-provisional-central-committee-statement-on-is/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/cpgb-provisional-central-committee-statement-on-is/",
+   "title": "CPGB Provisional Central Committee: Statement on Israel-Gaza war",
+   "date": "2024-01-04",
+   "lead": "1.Democratic opinion throughout the world is justifiably outraged by the Israeli assault on Gaza. In what is a blatant act of ethnic cleansing almost the entire population has been uprooted. Getting “our hostages back” provides the Israeli war cabinet with a smokescreen for a…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/letters/",
+   "title": "Letters",
+   "date": "2024-01-04",
+   "lead": "Zionist lies; Factional answers; Two questions; Inventing myths; United defence",
+   "lead_source": "editorial",
+   "authors": [
+    "Pete Gregson (Chair)",
+    "Andrew Northall",
+    "Nguyễn Phan Quang Anh",
+    "Jack William Grahl",
+    "Partisan Defence Committee"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/fire/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/fire/",
+   "title": "No print edition this week",
+   "date": "2024-01-04",
+   "lead": "Bad news. Our printers have suffered a fire. We do not know the cause. To make matters worse, as the fire brigade struggled to extinguish the flames, water from their hoses flooded down onto the computer and other equipment.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "cpgb-news": "CPGB News"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/joining-the-living-dead/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/joining-the-living-dead/",
+   "title": "Joining the living dead",
+   "date": "2024-01-04",
+   "lead": "Carla Roberts wishes she was surprised that Jon Lansman has joined the Jewish Labour Movement",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "party-programme": "Party & Programme",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/more-ballot-games/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/more-ballot-games/",
+   "title": "More ballot games",
+   "date": "2024-01-04",
+   "lead": "Another year, another legal attempt to stymie Donald Trump. Daniel Lazare detects echoes of 1860",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/haleys-telling-blunder/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/haleys-telling-blunder/",
+   "title": "Haley’s telling blunder",
+   "date": "2024-01-04",
+   "lead": "Many southerners happily fly the stars and bars, but they prefer to talk of state rights, not black slavery. Paul Demarty looks at Donald Trump’s nearest Republican rival",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/not-a-religious-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/not-a-religious-war/",
+   "title": "Not a religious war",
+   "date": "2024-01-04",
+   "lead": "Daniel Lazare lumps Hamas together with the Zionists, argues Tony Greenstein. But socialists should unconditionally support the oppressed",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "religion": "Religion",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/threats-mask-timid-actions/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/threats-mask-timid-actions/",
+   "title": "Threats mask timid actions",
+   "date": "2024-01-04",
+   "lead": "Yassamine Mather says that neither the US nor Iran want an all-out war, but after the assassination of Saleh al-Arouri in Beirut and the bomb attacks on Qasem Soleimani’s admirers, tensions are reaching breaking-point",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/nothing-positive-to-be-gained/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/nothing-positive-to-be-gained/",
+   "title": "Nothing positive to be gained",
+   "date": "2024-01-04",
+   "lead": "On the need for a new mass socialist/communist party: a reply to the CPGB-PCC from Talking About Socialism…from a Marxist point of view",
+   "lead_source": "editorial",
+   "authors": [
+    "Nick Wrack",
+    "Will McMahon"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/record-breaking-in-the-wrong-way/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/record-breaking-in-the-wrong-way/",
+   "title": "Record-breaking in the wrong way",
+   "date": "2024-01-04",
+   "lead": "Storms, floods, drought and fire on an almost biblical scale presage social breakdown. It is socialism or barbarism, says Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1472/online-communist-forum-sunday-january-7-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1472/online-communist-forum-sunday-january-7-5pm/",
+   "title": "Online Communist Forum, Sunday January 7 5pm",
+   "date": "2024-01-04",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/notes-on-the-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/notes-on-the-war/",
+   "title": "Notes on the war",
+   "date": "2023-12-14",
+   "lead": "With the failure of Zelensky’s offensive there can be no doubt that there is a stalemate now. Perfect conditions for unofficial ceasefires and fraternisation, argues Jack Conrad",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/letters/",
+   "title": "Letters",
+   "date": "2023-12-14",
+   "lead": "Mega-denial; Zionist power; Political revival; Sect collapse; Factions; Word games; Argentina myth; Still committed; Gratuitous",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshé Machover",
+    "Ian Donovan",
+    "Paul B Smith",
+    "Ian Spencer",
+    "Ansell Eade",
+    "Lawrence Parker",
+    "Jack William Grahl",
+    "Caitriona Rylance",
+    "Adam Buick"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/class-war-by-other-means/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/class-war-by-other-means/",
+   "title": "Class war by other means",
+   "date": "2023-12-14",
+   "lead": "Heather Hallett’s enquiry gives no grounds for optimism that the next pandemic will be handled better, but its exposure of the failings of the system and its hired servants is a lesson to be learned, writes Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/new-kind-of-cruelty/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/new-kind-of-cruelty/",
+   "title": "New kind of cruelty",
+   "date": "2023-12-14",
+   "lead": "Shaming and demonising the poor: James Linney takes apart the Tories’ ‘back to work plan’, but nobody should expect anything positive from Sir Keir and Wes Streeting",
+   "lead_source": "editorial",
+   "authors": [
+    "James Linney"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/a-world-turned-upside-down/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/a-world-turned-upside-down/",
+   "title": "A world turned upside-down",
+   "date": "2023-12-14",
+   "lead": "Festivals of wild disorder symbolically assert human solidarity. Mike Macnair explores the history, ancient and modern, of a constantly reproduced Golden Age",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/their-tolkien-and-ours/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/their-tolkien-and-ours/",
+   "title": "Their Tolkien and ours",
+   "date": "2023-12-14",
+   "lead": "Neo-fascist interpretations of JRR Tolkien’s works are resurgent - and understandable. But can the left make room in its culture for hobbits? Paul Demarty revisits The lord of the rings",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/socialism-and-socialising/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/socialism-and-socialising/",
+   "title": "Socialism and socialising",
+   "date": "2023-12-14",
+   "lead": "Eduard Bernstein gets us into the Christmas spirit with his fascinating recollections of Frederick Engels’ London home as an often ‘squiffy’ salon of international socialism and good cheer - with an introduction by Ben Lewis.",
+   "lead_source": "editorial",
+   "authors": [
+    "Ben Lewis"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/an-international-socialist/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/an-international-socialist/",
+   "title": "An international socialist?",
+   "date": "2023-12-14",
+   "lead": "Daniel Lazare has Jesus reaching out to the Roman oppressors, disowning his siblings and mother and affronting popular morality, to promote what was a cause parallel to modern socialism. There is always the danger, when we look back at the past, of finding a reflection of ourselves - but Jesus was undoubtedly a revolutionary",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/living-on-a-knife-edge/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/living-on-a-knife-edge/",
+   "title": "Living on a knife edge",
+   "date": "2023-12-14",
+   "lead": "Attacked on all fronts over Rwanda, Rishi Sunak survived the vote this time. But, with the various factions pulling in opposite directions, he seems to be heading for a general election defeat, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/online-communist-forum/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/online-communist-forum/",
+   "title": "Online communist forum, Sunday December 17 5pm",
+   "date": "2023-12-14",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/islam-and-christianity/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/islam-and-christianity/",
+   "title": "Islam and Christianity",
+   "date": "2023-12-16",
+   "lead": "Yassamine Mather looks at the connection between various religious festivals",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1471/final-2023-issue/": {
+   "url": "https://weeklyworker.co.uk/worker/1471/final-2023-issue/",
+   "title": "Final 2023 issue",
+   "date": "2023-12-14",
+   "lead": "This, of course, is the final fighting fund column for 2023. For those who don’t know, that’s because this is the last Weekly Worker before our two-week winter break - and to give you something extra to read over the festive season we’ve added an extra four pages. We will, of…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -31649,7 +32141,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2017/": {
-   "checked": 1795723801,
+   "checked": 1798659701,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1184/",
