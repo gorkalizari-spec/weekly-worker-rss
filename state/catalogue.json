@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1798497628,
+   "checked": 1798613200,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798574849,
+   "checked": 1798613200,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -7004,6 +7004,108 @@
     },
     "https://weeklyworker.co.uk/worker/1475/best-possible-deal/": {
      "signature": "c3240a22a5ef962de045d99e",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1474/": {
+   "checked": 1798613200,
+   "details_checked": 1798613200,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1474/communists-and-holy-war/": {
+     "signature": "33cdf47fb7e63f2253b968f1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/letters/": {
+     "signature": "10350bf133259858e4aa9cdd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/one-trick-pony/": {
+     "signature": "9ea0429155d30fbdf7e1fd79",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/stopping-trump-juggernaut/": {
+     "signature": "7b97bc492b7fa7bb8bcef419",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/police-soldiers-and-gangs/": {
+     "signature": "a94c74c858b749ff1936b768",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/justice-at-a-huge-price/": {
+     "signature": "09b2f8ac84a472cb63541bc9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/is-hamas-anti-semitic/": {
+     "signature": "8ca8a3f5623b9d5a59b76446",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/a-drop-in-the-ocean/": {
+     "signature": "f9fc7026bb581913413063ab",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/grim-fate-awaits-him/": {
+     "signature": "d7d3e29ccd3c5cbc58377355",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/online-communist-forum/": {
+     "signature": "d67cf3ef21ef2a5c07ce2d75",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1474/you-can-do-it/": {
+     "signature": "80b20e663d82d1c74566de6c",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1473/": {
+   "checked": 1798613200,
+   "details_checked": 1798613200,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1473/how-crybullying-works/": {
+     "signature": "c5d3c4f7d81bff77cff22707",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/letters/": {
+     "signature": "3967ce9c84a6f163f490130c",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/showing-exceptional-weakness/": {
+     "signature": "a8339bcab2746de47bc5a417",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/preparing-for-disillusionment/": {
+     "signature": "335019a958b49cce705b3ba9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/how-britain-helped-create-israel/": {
+     "signature": "9ae63e5bef2a1041186aa7b9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/after-october-7/": {
+     "signature": "db6b954152935c26b0464a91",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/taciturns-offer-nothing-positive/": {
+     "signature": "4a69d1c8fd8d36e2231c2ca9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/orders-for-a-killing/": {
+     "signature": "158886893c365cfd8a9c54f7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/online-communist-forum-sunday-january-14-5pm/": {
+     "signature": "8ab507f78623e0a1e9e007c6",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1473/upping-the-rate/": {
+     "signature": "569bd94afd454c62992ab0c0",
      "validators": {}
     }
    },
@@ -30677,6 +30779,353 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1474/communists-and-holy-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/communists-and-holy-war/",
+   "title": "Communists and holy war",
+   "date": "2024-01-18",
+   "lead": "While the past should not and cannot be mapped onto the present, Jack Conrad argues that the approach taken by Comintern to the Muslim east contains many useful lessons - if, that is, we retain our critical faculties",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/letters/",
+   "title": "Letters",
+   "date": "2024-01-18",
+   "lead": "Factions; Triviality; Hamas; Come clean; Focus on need",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Steven Johnston",
+    "Pete Gregson",
+    "Moshé Machover",
+    "GG"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/one-trick-pony/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/one-trick-pony/",
+   "title": "One-trick pony",
+   "date": "2024-01-18",
+   "lead": "High end computer chips are now being made elsewhere. Michael Roberts looks at the economic and political background to last weekend’s elections in Taiwan",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nature-of-crisis": "Nature of crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/stopping-trump-juggernaut/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/stopping-trump-juggernaut/",
+   "title": "Stopping Trump juggernaut",
+   "date": "2024-01-18",
+   "lead": "Sleepy Joe is driving voters into Republican arms. The more he tries to stop Trump, the stronger Trump gets, argues Daniel Lazare",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/police-soldiers-and-gangs/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/police-soldiers-and-gangs/",
+   "title": "Police, soldiers and gangs",
+   "date": "2024-01-18",
+   "lead": "Once relatively stable, Ecuador has quickly become a failed state, highlighting the criminal failure of the insane ‘war on drugs’, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "global-left": "Global left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/justice-at-a-huge-price/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/justice-at-a-huge-price/",
+   "title": "Justice at a huge price",
+   "date": "2024-01-18",
+   "lead": "The Horizon scandal was about faulty software, individual gullibility and corporate indifference, writes Mike Macnair. But the fundamental problem dates back to the 1660s and the selling of legal services to the highest bidder",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "finance-capital": "Finance capital"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/is-hamas-anti-semitic/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/is-hamas-anti-semitic/",
+   "title": "Is Hamas anti-Semitic?",
+   "date": "2024-01-18",
+   "lead": "October 7 was an attack directed against Israelis - not because they were Jews, but because they were occupiers. Tony Greenstein accuses Dan Lazare of being an apologist for Zionism",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/a-drop-in-the-ocean/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/a-drop-in-the-ocean/",
+   "title": "A drop in the ocean",
+   "date": "2024-01-18",
+   "lead": "Houthis are no mere proxies of Iran, argues Yassamine Mather. They have their own political goals and agenda",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/grim-fate-awaits-him/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/grim-fate-awaits-him/",
+   "title": "Grim fate awaits him",
+   "date": "2024-01-18",
+   "lead": "Julian Assange’s imminent extradition draws a line under the idea of the internet as an untameable new frontier, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/online-communist-forum/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/online-communist-forum/",
+   "title": "Online communist forum",
+   "date": "2024-01-18",
+   "lead": "Sunday January 21 5pm",
+   "lead_source": "editorial",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1474/you-can-do-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1474/you-can-do-it/",
+   "title": "You can do it",
+   "date": "2024-01-18",
+   "lead": "As we’ve been reporting in this column over the last couple of weeks, we’ve had to change our printers, but unfortunately we still haven’t yet agreed a firm deal. In the meantime, we’re using the same printers as last week, but, of course, we’re not yet in a position to say what…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/how-crybullying-works/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/how-crybullying-works/",
+   "title": "How crybullying works",
+   "date": "2024-01-11",
+   "lead": "Politics should have no ‘safe spaces’. Sob stories about ‘anti-Semitism’ on campus strike at a weak point in contemporary left politics, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "uk-state": "UK state",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/letters/",
+   "title": "Letters",
+   "date": "2024-01-11",
+   "lead": "Faction nonsence; Faction again; Faction ban; Hamas symmetry; Membership; Scorned; Contradiction; Correction",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad",
+    "Ansell Eade",
+    "Tony Clark",
+    "Daniel Lazare",
+    "Frank Kavanagh",
+    "Bruno Kretzschmar",
+    "Martin Greenfield",
+    "Alex Steiner"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/showing-exceptional-weakness/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/showing-exceptional-weakness/",
+   "title": "Showing exceptional weakness",
+   "date": "2024-01-11",
+   "lead": "Claudine Gay wants to defend the status quo against the radical right. But since the status quo is indefensible, it’s a lost cause, says Daniel Lazare",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/preparing-for-disillusionment/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/preparing-for-disillusionment/",
+   "title": "Preparing for disillusionment",
+   "date": "2024-01-11",
+   "lead": "Losing ground badly in the polls, facing more by-election defeats, and with Reform UK breathing down his neck, it is not surprising that Rishi Sunak wants to go for a late election, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/how-britain-helped-create-israel/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/how-britain-helped-create-israel/",
+   "title": "How Britain helped create Israel",
+   "date": "2024-01-11",
+   "lead": "Tony Greenstein and Thomas Suarez discussed ‘The Ottoman Empire, the 1917 Balfour Declaration and Zionism before 1948’. Kenneth Syme reports on the December 21 Why Marx? webinar",
+   "lead_source": "editorial",
+   "authors": [
+    "Kenneth Syme",
+    "Kent Kiser"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/after-october-7/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/after-october-7/",
+   "title": "After October 7",
+   "date": "2024-01-11",
+   "lead": "The war in Gaza has to be put in regional, global and historic context. Moshé Machover talked to Yassamine Mather at a Voice of Revolution meeting held online on December 20",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover",
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/taciturns-offer-nothing-positive/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/taciturns-offer-nothing-positive/",
+   "title": "Taciturns offer nothing positive",
+   "date": "2024-01-11",
+   "lead": "Naming your organisation Talking About Socialism and then not wanting to talk is as perverse as it is revealing. Mike Macnair responds to the arguments of Nick Wrack and Will McMahon",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/orders-for-a-killing/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/orders-for-a-killing/",
+   "title": "Orders for a killing",
+   "date": "2024-01-11",
+   "lead": "Assassinating political opponents frequently has a paradoxical effect: instead of weakening and defeating, it strengthens, argues Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/online-communist-forum-sunday-january-14-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/online-communist-forum-sunday-january-14-5pm/",
+   "title": "Online Communist Forum, Sunday January 14 5pm",
+   "date": "2024-01-11",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1473/upping-the-rate/": {
+   "url": "https://weeklyworker.co.uk/worker/1473/upping-the-rate/",
+   "title": "Upping the rate",
+   "date": "2024-01-11",
+   "lead": "As reported last week, our printers were badly affected by a fire, which meant, especially given the time of year, that we couldn’t arrange a substitute at short notice. It should be added that our printer was intending to sell their traditional, four-drum Heidelberg press and…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -31146,7 +31595,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2018/": {
-   "checked": 1795723801,
+   "checked": 1798613200,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1232/",
