@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1798574849,
+   "checked": 1798699519,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798659701,
+   "checked": 1798699519,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -7216,6 +7216,104 @@
     },
     "https://weeklyworker.co.uk/worker/1471/final-2023-issue/": {
      "signature": "cdaabd46a68431543f98224c",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1470/": {
+   "checked": 1798699519,
+   "details_checked": 1798699519,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1470/abcs-of-muslim-brothers/": {
+     "signature": "07d425d8a28ad8d5c148ac2f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/letters/": {
+     "signature": "c960ea22f266abe94efc7290",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/blowtorching-the-planet/": {
+     "signature": "05bd9872e8296087ba2ce6c9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/zionist-drives-and-divisions/": {
+     "signature": "4f0155120622aa2971770022",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/far-from-pacified/": {
+     "signature": "763edaa3cb12db5a832962a5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/whitewashing-marine-le-pen/": {
+     "signature": "4914dbedfec6cb5d67b2749d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/a-marxist-seeker/": {
+     "signature": "8caf2b2bbab1ee44ebeb0f26",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/monarchy-and-mystery/": {
+     "signature": "d0e2b9a83ab8db8a9086091b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/online-communist-forum-sunday-december-10-5pm/": {
+     "signature": "57a97e48045fdcbc06bbd285",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1470/do-much-better/": {
+     "signature": "452f4695e89d57fe21f1747f",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1469/": {
+   "checked": 1798699519,
+   "details_checked": 1798699519,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1469/sixty-seconds-and-no-politics/": {
+     "signature": "c3f151d9d513ab1716b6c6d7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/letters/": {
+     "signature": "bc0de764e2e0565b178aaa37",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/class-culture-and-generation/": {
+     "signature": "9e85a37167ea8b7de235d702",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/abcs-of-muslim-brothers/": {
+     "signature": "35dc8f4f5bbd13749ffca877",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/media-migrants-and-mobs/": {
+     "signature": "4b99da0b9fad6b81db1f6109",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/battle-for-tory-soul/": {
+     "signature": "2f6a510ecfb7556c1b37d7c2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/upfront-sharp-and-personalmj/": {
+     "signature": "ece801e30e4f80e9ebc9bdf2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/dont-cry-for-milei-argentina/": {
+     "signature": "046ac8a265986fdc9fbf0ad4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/ocf-ad/": {
+     "signature": "38cd247eef2d3f3e97b459dc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1469/contribute-now/": {
+     "signature": "f013f9b758cb9b6f04d99090",
      "validators": {}
     }
    },
@@ -31618,6 +31716,332 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1470/abcs-of-muslim-brothers/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/abcs-of-muslim-brothers/",
+   "title": "ABCs of Muslim Brothers",
+   "date": "2023-12-07",
+   "lead": "Jack Conrad looks at MAB, its internal power struggles, its relationship to the British state and its encounters with the popular-frontist left. Last of three articles",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/letters/",
+   "title": "Letters",
+   "date": "2023-12-07",
+   "lead": "Twin trick unity; Civility, please; Ceasefire; Marginal theory; Support DPRK!; Veganuary",
+   "lead_source": "editorial",
+   "authors": [
+    "Andrew Northall",
+    "Jon D White",
+    "John Wake",
+    "Gerry Downing",
+    "Dr Dermot Hudson",
+    "Tom Taylor"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/blowtorching-the-planet/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/blowtorching-the-planet/",
+   "title": "Blowtorching the planet",
+   "date": "2023-12-07",
+   "lead": "Despite carbon emissions hitting record highs, Cop28 has been yet another talking shop, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "ecology": "Ecology"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/zionist-drives-and-divisions/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/zionist-drives-and-divisions/",
+   "title": "Zionist drives and divisions",
+   "date": "2023-12-07",
+   "lead": "Eradicating Hamas provides a useful cover, but everything points to ethnic cleansing, says Moshé Machover",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/far-from-pacified/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/far-from-pacified/",
+   "title": "Far from pacified",
+   "date": "2023-12-07",
+   "lead": "There can be no possibility of a military solution in Gaza. October 7 was a death trip, argues Daniel Lazare",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/whitewashing-marine-le-pen/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/whitewashing-marine-le-pen/",
+   "title": "Whitewashing Marine Le Pen",
+   "date": "2023-12-07",
+   "lead": "Italy and Giorgia Meloni provide the model. David Broder asks what lies behind the ‘mainstreaming’ of the far right",
+   "lead_source": "editorial",
+   "authors": [
+    "David Broder"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "europe": "Europe"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/a-marxist-seeker/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/a-marxist-seeker/",
+   "title": "A Marxist seeker",
+   "date": "2023-12-07",
+   "lead": "From Maoism to the Sparts and beyond their sordid detritus. Alex Steiner remembers his friend and comrade Jim Creegan",
+   "lead_source": "editorial",
+   "authors": [
+    "Alex Steiner"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/monarchy-and-mystery/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/monarchy-and-mystery/",
+   "title": "Monarchy and mystery",
+   "date": "2023-12-07",
+   "lead": "Omid Scobie’s book suggests that the king may be a racist. Why wouldn’t he be? asks Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/online-communist-forum-sunday-december-10-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/online-communist-forum-sunday-december-10-5pm/",
+   "title": "Online Communist Forum, Sunday December 10 5pm",
+   "date": "2023-12-07",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1470/do-much-better/": {
+   "url": "https://weeklyworker.co.uk/worker/1470/do-much-better/",
+   "title": "Do much better!",
+   "date": "2023-12-07",
+   "lead": "Readers may recall that last week I reported in the November 30 issue that we needed another £416 before the end of that day! But, not surprisingly, we didn’t reach our £2,250 monthly fighting fund target - only one comrade read my appeal in time and was able to transfer a…",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/sixty-seconds-and-no-politics/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/sixty-seconds-and-no-politics/",
+   "title": "Sixty seconds and no politics",
+   "date": "2023-11-30",
+   "lead": "Launched in Nottingham, Transform is unlikely to set British politics alight. Carla Roberts reports on a truly bizarre event",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/letters/",
+   "title": "Letters",
+   "date": "2023-11-30",
+   "lead": "Admit defeat; Scurvy pacifist; Significant role; Not terrorist; Graft and greed",
+   "lead_source": "editorial",
+   "authors": [
+    "Lawrence Parker",
+    "Gerry Downing",
+    "Martin Greenfield",
+    "Pete Gregson",
+    "Fra Hughes"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/class-culture-and-generation/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/class-culture-and-generation/",
+   "title": "Class, culture and generation",
+   "date": "2023-11-30",
+   "lead": "Daniel Lazare welcomes the Jewish civil war that is being fought out in cancellations, sackings, demonstrations, petitions and boycotts",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "us-left": "US left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/abcs-of-muslim-brothers/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/abcs-of-muslim-brothers/",
+   "title": "ABCs of Muslim Brothers",
+   "date": "2023-11-30",
+   "lead": "Three typologies, three stages, three martyrs. In the second of three articles, Jack Conrad investigates a highly variegated history of the organisation in Egypt",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/media-migrants-and-mobs/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/media-migrants-and-mobs/",
+   "title": "Media, migrants and mobs",
+   "date": "2023-11-30",
+   "lead": "People Before Profit says the state is soft on far-right groups, but failure to deal with the housing crisis is the main problem, argues Anne McShane",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "multiculturalism": "Multiculturalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/battle-for-tory-soul/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/battle-for-tory-soul/",
+   "title": "Battle for Tory soul",
+   "date": "2023-11-30",
+   "lead": "There is more trouble for Sunak, writes Eddie Ford, with record net figures - much to the anger and consternation of the Tory right",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nature-of-crisis": "Nature of crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/upfront-sharp-and-personalmj/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/upfront-sharp-and-personalmj/",
+   "title": "Upfront, sharp and personal",
+   "date": "2023-11-30",
+   "lead": "Communist unity cannot come about through broad-frontism, safe spaces or tailing the existing left. Mike Macnair responds to three recent contributions",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/dont-cry-for-milei-argentina/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/dont-cry-for-milei-argentina/",
+   "title": "Don’t cry for Milei, Argentina",
+   "date": "2023-11-30",
+   "lead": "The election of an anarcho-capitalist eccentric as president is the latest example of bourgeois politics descending into irrationality, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/ocf-ad/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/ocf-ad/",
+   "title": "Online Communist Forum, Sunday December 3 5pm",
+   "date": "2023-11-30",
+   "lead": "Why supporting Israel’s war doesn’t stop Marine Le Pen’s party being anti-Semitic Why supporting Israel’s war doesn’t stop Marine Le Pen’s party being anti-Semitic Speaker: David Broder Use this link to join meeting: communistparty.co.uk/ocf-register Organised by CPGB: communistparty.co.uk and Labour Party Marxists: www.labourpartymarxists.org.uk For further information, email Stan Keable at Secretary@labourpartymarxists.org.uk A selection of previous Online Communist Forum talks can be viewed at: youtube.com/c/CommunistPartyofGreatBritain",
+   "lead_source": "editorial",
+   "authors": [
+    "David Broder"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "society-culture": "Society & Culture"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1469/contribute-now/": {
+   "url": "https://weeklyworker.co.uk/worker/1469/contribute-now/",
+   "title": "Contribute now!",
+   "date": "2023-11-30",
+   "lead": "Very bad news, I’m afraid. With, as I write, only one day left to reach our £2,250 target for November, the Weekly Worker fighting fund stands at just £1,809. In other words, we still need £416!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -32195,7 +32619,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2016/": {
-   "checked": 1795723801,
+   "checked": 1798699519,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1136/",
