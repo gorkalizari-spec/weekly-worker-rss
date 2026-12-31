@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1798613200,
+   "checked": 1798747088,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798699519,
+   "checked": 1798747088,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -7314,6 +7314,112 @@
     },
     "https://weeklyworker.co.uk/worker/1469/contribute-now/": {
      "signature": "f013f9b758cb9b6f04d99090",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1468/": {
+   "checked": 1798747088,
+   "details_checked": 1798747088,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1468/zionism-needs-anti-semitism/": {
+     "signature": "4dbf153bf47f8cc508a619fa",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/letters/": {
+     "signature": "d65bf088b8c1985865f2efc1",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/desperately-seeking-martyrdom/": {
+     "signature": "8c053d0f833e49731afbd590",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/abcs-of-muslim-brothers/": {
+     "signature": "582aedd63945fc787aab221f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/defend-and-extend-the-jury-system/": {
+     "signature": "a2a4e94e562a421f3a759025",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/cowards-careerists-and-corbyn-diehards/": {
+     "signature": "1521ac06e2907f9ac42d482b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/doing-their-party-turn/": {
+     "signature": "4e79ab1e232c130d174605a3",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/nigels-next-adventure/": {
+     "signature": "2a7b985eb16c8078134f33d5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/online-communist-forum-sunday-november-26-5pm/": {
+     "signature": "e9bf669638bdb0f8203d9a69",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1468/dont-let-up/": {
+     "signature": "7ba3b3d0064734136a7d13a3",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1467/": {
+   "checked": 1798747088,
+   "details_checked": 1798747088,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1467/anti-semitism-and-other-lies/": {
+     "signature": "8a5b2b86e44d0e4a17552bac",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/letters/": {
+     "signature": "179b9e5112185068bd9df175",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/aim-for-dezionisation/": {
+     "signature": "5637f61d36c900a8161b5b11",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/hamas-and-its-backers/": {
+     "signature": "e7a07c1ba46cda2ff914f137",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/americas-neo-weimar-constitution/": {
+     "signature": "05f858b417a2d3f16acc61f5",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/too-little-too-late/": {
+     "signature": "226ecc016028a4526511997d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/sahm-recession-to-downturn/": {
+     "signature": "c4a128e532ca99f6a71ab8dc",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/scooby-doo-marxism/": {
+     "signature": "1b5f4e04557b4646f1e44bdd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/success-brings-challenges/": {
+     "signature": "f3bb9af1de6c1f533cf74926",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/march-of-time/": {
+     "signature": "3be98aad007ce4bbb58fb59b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/online-communist-forum-sunday-november-19-5pm/": {
+     "signature": "91474d4950588c01bbd43768",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1467/play-your-part/": {
+     "signature": "1ed274fb2cd49f14163fd285",
      "validators": {}
     }
    },
@@ -32042,6 +32148,375 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1468/zionism-needs-anti-semitism/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/zionism-needs-anti-semitism/",
+   "title": "Zionism needs anti-Semitism",
+   "date": "2023-11-23",
+   "lead": "John Hagee’s turn as a key speaker caused much liberal consternation - he is, after all, a notorious anti‑Semite. Daniel Lazare comments on the aftermath of the huge pro-Israel demonstration in Washington DC",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/letters/",
+   "title": "Letters",
+   "date": "2023-11-23",
+   "lead": "Global defeat?; Brittle polemic; Corrections; Zionist caste; Starmer’s Zionism; Sugary foam",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer",
+    "Caitriona Rylance",
+    "Moshé Machover",
+    "Ian Donovan",
+    "Jim Moody",
+    "Lawrence Parker"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/desperately-seeking-martyrdom/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/desperately-seeking-martyrdom/",
+   "title": "Desperately seeking martyrdom",
+   "date": "2023-11-23",
+   "lead": "With the Tories facing an electoral drubbing and having no coherent strategy, Rishi Sunak is reduced to day-to-day politicking, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "keynesianism": "Keynesianism",
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/abcs-of-muslim-brothers/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/abcs-of-muslim-brothers/",
+   "title": "ABCs of Muslim Brothers",
+   "date": "2023-11-23",
+   "lead": "In the first of three articles, Jack Conrad looks at the origins, evolution and current reality of the Muslim Brotherhood in Britain, Egypt and internationally",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/defend-and-extend-the-jury-system/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/defend-and-extend-the-jury-system/",
+   "title": "Defend and extend the jury system",
+   "date": "2023-11-23",
+   "lead": "Acquittals of pro-Palestine activists, BLM protestors and XR campaigners have infuriated the Tory press and seen a judicial backlash. Mike Macnair argues for juries and their right to hear ‘lawful excuse’",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/cowards-careerists-and-corbyn-diehards/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/cowards-careerists-and-corbyn-diehards/",
+   "title": "Cowards, careerists and Corbyn diehards",
+   "date": "2023-11-23",
+   "lead": "Momentum MP Navendu Mishra claims to be in favour of a Gaza ceasefire. Despite that he followed Starmer’s orders to abstain, reports Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/doing-their-party-turn/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/doing-their-party-turn/",
+   "title": "Doing their party turn",
+   "date": "2023-11-23",
+   "lead": "What lies beneath the new communist wrapping? Baris Graham takes a look at Socialist Appeal’s latest incarnation",
+   "lead_source": "editorial",
+   "authors": [
+    "Baris Graham"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/nigels-next-adventure/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/nigels-next-adventure/",
+   "title": "Nigel’s next adventure",
+   "date": "2023-11-23",
+   "lead": "However he gets on in the jungle, Nigel Farage is far from done with frontline politics, writes Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "europe": "Europe",
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/online-communist-forum-sunday-november-26-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/online-communist-forum-sunday-november-26-5pm/",
+   "title": "Online Communist Forum, Sunday November 26 5pm",
+   "date": "2023-11-23",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1468/dont-let-up/": {
+   "url": "https://weeklyworker.co.uk/worker/1468/dont-let-up/",
+   "title": "Don’t let up",
+   "date": "2023-11-23",
+   "lead": "As I predicted last week, over the last seven days we’ve seen an excellent boost to the Weekly Worker fighting fund.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/anti-semitism-and-other-lies/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/anti-semitism-and-other-lies/",
+   "title": "Anti-Semitism and other lies",
+   "date": "2023-11-16",
+   "lead": "Accusations against the Palestinian solidarity movement of hating Jews qua Jews are obvious nonsense, says Paul Demarty. Many Jews support the Palestinian cause and are welcomed and cheered",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/letters/",
+   "title": "Letters",
+   "date": "2023-11-16",
+   "lead": "Factions test; No factions; Ultra-leftism; Hate marches?; Discipline him; With Hamas; From the skies; Plugging holes",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts",
+    "Andrew Northall",
+    "Tony Clark",
+    "Talal Hangari",
+    "John Wake",
+    "GG",
+    "Jack William Grahl",
+    "Bruno Kretzschmar"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/aim-for-dezionisation/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/aim-for-dezionisation/",
+   "title": "Aim for deZionisation",
+   "date": "2023-11-16",
+   "lead": "Israel is a work colony based on an ideology of blood and soil. Mike Macnair gets to grips with the logic and history of ethnic cleansing and expansionism",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/hamas-and-its-backers/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/hamas-and-its-backers/",
+   "title": "Hamas and its backers",
+   "date": "2023-11-16",
+   "lead": "Plenty of talk, but precious little action. Gaza offers the opportunity for the Arab masses to rise up and overthrow their own governments, writes Yassamine Mather",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/americas-neo-weimar-constitution/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/americas-neo-weimar-constitution/",
+   "title": "America’s neo-Weimar constitution",
+   "date": "2023-11-16",
+   "lead": "Outwardly, America still seems like a normal country, so predictions of doom and gloom may seem over the top. But, says Daniel Lazare, the danger of authoritarianism is all too real",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "democracy-state": "Democracy & State"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/too-little-too-late/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/too-little-too-late/",
+   "title": "Too little, too late",
+   "date": "2023-11-16",
+   "lead": "Capitalism is frying the planet. This year will almost certainly be the hottest on record and next year might possibly be even worse, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/sahm-recession-to-downturn/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/sahm-recession-to-downturn/",
+   "title": "Sahm recession to downturn",
+   "date": "2023-11-16",
+   "lead": "There is a slowdown in productivity and world trade, and increased geopolitical rivalry, So, writes Michael Roberts, don’t expect increased growth",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "ecology": "Ecology",
+    "neoliberalism": "Neoliberalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/scooby-doo-marxism/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/scooby-doo-marxism/",
+   "title": "Scooby-Doo Marxism",
+   "date": "2023-11-16",
+   "lead": "There was a lot about the enemy being capitalism, but nothing much when it comes to strategy. Scott Evans reports on the SWP’s weekend festival in Glasgow",
+   "lead_source": "editorial",
+   "authors": [
+    "Scott Evans"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/success-brings-challenges/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/success-brings-challenges/",
+   "title": "Success brings challenges",
+   "date": "2023-11-16",
+   "lead": "There is a need to struggle against peaceful co-existence between factions, insists Anne McShane - an observer at last weekend’s Marxist Unity Group congress",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/march-of-time/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/march-of-time/",
+   "title": "March of time",
+   "date": "2023-11-16",
+   "lead": "There were peaceful multitudes from front to end. Ian Spencer reports on London’s giant demonstration",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/online-communist-forum-sunday-november-19-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/online-communist-forum-sunday-november-19-5pm/",
+   "title": "Online Communist Forum, Sunday November 19 5pm",
+   "date": "2023-11-16",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1467/play-your-part/": {
+   "url": "https://weeklyworker.co.uk/worker/1467/play-your-part/",
+   "title": "Play your part",
+   "date": "2023-11-16",
+   "lead": "I’m afraid to say that, despite a couple of excellent donations, the last week has been a little disappointing for the Weekly Worker fighting fund.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -32674,7 +33149,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2015/": {
-   "checked": 1795723801,
+   "checked": 1798747088,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1087/",
