@@ -1357,7 +1357,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1612/": {
-   "checked": 1798659701,
+   "checked": 1798787513,
    "details_checked": 1796371304,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798747088,
+   "checked": 1798787513,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -7420,6 +7420,108 @@
     },
     "https://weeklyworker.co.uk/worker/1467/play-your-part/": {
      "signature": "1ed274fb2cd49f14163fd285",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1466/": {
+   "checked": 1798787513,
+   "details_checked": 1798787513,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1466/anatomy-of-genocide/": {
+     "signature": "2462e3059a6aa51fc51584c4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/letters/": {
+     "signature": "ec79df468445c6eb8db3cfe9",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/wider-solution-needed/": {
+     "signature": "99d445f6173aae9455455b2b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/a-communist-appeal-to-socialist-appeal/": {
+     "signature": "0db1f9512f6c8e15e172bfc2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/a-curse-on-free-speech/": {
+     "signature": "58e66e1f6e1d88820342d30f",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/the-forgotten-war/": {
+     "signature": "a423a36b0e7e2c7612340d3b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/towards-a-vanguard-party/": {
+     "signature": "3c176982f6b1dd38defd74ea",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/a-right-based-on-need/": {
+     "signature": "cb5f1e227210a7f69a560707",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/online-communist-forum-sunday-november-12-5pm/": {
+     "signature": "a2e33c48da16a1600c485649",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1466/justified-confidence/": {
+     "signature": "453382bc12134fef324a85d2",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1465/": {
+   "checked": 1798787513,
+   "details_checked": 1798787513,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1465/a-jewish-crisis/": {
+     "signature": "36c9c737229d2861a930f12a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/letters/": {
+     "signature": "2c04bb555e5e49a32ee5c17a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/declaring-moral-bankruptcy/": {
+     "signature": "135eccf63e1984a9b549717d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/doubling-down-on-genocide/": {
+     "signature": "5267429690c2cd28cd34f8d7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/unity-based-on-solid-principles/": {
+     "signature": "b7ef29a5bf5289ea98b79001",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/transition-to-nowhere/": {
+     "signature": "76a8e9f74c62e99587b77b1a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/a-potent-cause/": {
+     "signature": "21fdd2b3af9cdfdb113912d8",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/what-happened-to-solidarity/": {
+     "signature": "20a714b883d2081dbae1acc2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/digging-to-resist/": {
+     "signature": "04de80678033c44664e4af48",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/online-communist-forum-sunday-november-5-5pm/": {
+     "signature": "96995db76a452fdb153bb1dd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1465/through-barrier/": {
+     "signature": "2b60ebe884a6b7bf667ba792",
      "validators": {}
     }
    },
@@ -32517,6 +32619,358 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1466/anatomy-of-genocide/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/anatomy-of-genocide/",
+   "title": "Anatomy of genocide",
+   "date": "2023-11-09",
+   "lead": "Targeting of health infrastructure is definite policy. Ian Spencer assesses the terrible human cost of the Israeli assault since October 7",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/letters/",
+   "title": "Letters",
+   "date": "2023-11-09",
+   "lead": "Principled unity; Remarkably wrong; Real terrorists; Ceasefire; Semitic union; Right Jews; Absolute contempt",
+   "lead_source": "editorial",
+   "authors": [
+    "James Harvey",
+    "Daniel Lazare",
+    "Pete Gregson",
+    "John Wake",
+    "Mike Belbin",
+    "Gaby Rubin",
+    "Gerry Downing"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/wider-solution-needed/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/wider-solution-needed/",
+   "title": "Wider solution needed",
+   "date": "2023-11-09",
+   "lead": "The SWP is championing a single-state Palestine using mistaken comparisons with apartheid South Africa. When it comes to Israel-Palestine, there is no bourgeois democratic solution, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "socialist-workers-party": "Socialist Workers Party"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/a-communist-appeal-to-socialist-appeal/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/a-communist-appeal-to-socialist-appeal/",
+   "title": "A communist appeal to Socialist Appeal",
+   "date": "2023-11-09",
+   "lead": "Going from Fabian clause four socialism to self-declared communism is welcome progress, says Mike Macnair. But what that poses is unity in a Communist Party",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/a-curse-on-free-speech/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/a-curse-on-free-speech/",
+   "title": "A curse on free speech",
+   "date": "2023-11-09",
+   "lead": "They want to stop us marching, they want to stop us protesting. The censoriousness of government ministers exposes the limits of free expression under capitalism, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/the-forgotten-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/the-forgotten-war/",
+   "title": "The forgotten war",
+   "date": "2023-11-09",
+   "lead": "Ukraine demonstrates how the sun is beginning to set on the US empire, argues Daniel Lazare. And now there is Gaza and the danger of a general conflagration in the Middle East",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/towards-a-vanguard-party/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/towards-a-vanguard-party/",
+   "title": "Towards a vanguard party",
+   "date": "2023-11-09",
+   "lead": "Left forces made some real advances and the right is now on the back foot. Joseph Perez of the Marxist Unity Group reflects on the 2023 national convention",
+   "lead_source": "editorial",
+   "authors": [
+    "Joseph Perez"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/a-right-based-on-need/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/a-right-based-on-need/",
+   "title": "A right based on need",
+   "date": "2023-11-09",
+   "lead": "Moral outrage against Braverman’s repugnant ‘lifestyle choice’ remarks is justified, but clearly not enough. Kevin Bean makes the case for the political economy of the working class when it comes to housing",
+   "lead_source": "editorial",
+   "authors": [
+    "Kevin Bean"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/online-communist-forum-sunday-november-12-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/online-communist-forum-sunday-november-12-5pm/",
+   "title": "Online Communist Forum, Sunday November 12 5pm",
+   "date": "2023-11-09",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1466/justified-confidence/": {
+   "url": "https://weeklyworker.co.uk/worker/1466/justified-confidence/",
+   "title": "Justified confidence",
+   "date": "2023-11-09",
+   "lead": "The highlight of this week’s fighting fund is the fantastic donation of no less than £130 from Australian comrade MS. He writes: “Been remiss of me not to have been subscribing. So I’ve just subscribed. But you don’t need to send me the paper - I’ll read it online”!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/a-jewish-crisis/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/a-jewish-crisis/",
+   "title": "A Jewish crisis",
+   "date": "2023-11-02",
+   "lead": "Zionism ≠ Judaism. Daniel Lazare looks at the effect that Israel’s oppression of Palestine is having on American Jews - as more and more of them join protests against the threat of genocide in Gaza",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion",
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/letters/",
+   "title": "Letters",
+   "date": "2023-11-02",
+   "lead": "Two Dans; US and Israel; Terrorist?; Missing aspects; Humble bragging; Polemic or fact",
+   "lead_source": "editorial",
+   "authors": [
+    "Tony Greenstein",
+    "Fra Hughes",
+    "Martin Greenfield",
+    "Bruno Kretzschmar",
+    "Jack Conrad",
+    "Anne McShane"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/declaring-moral-bankruptcy/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/declaring-moral-bankruptcy/",
+   "title": "Declaring moral bankruptcy",
+   "date": "2023-11-02",
+   "lead": "Our leaders cannot justify Israel’s war on the Palestinians, writes Paul Demarty, so they slander protestors and try to suppress dissent in their own ranks",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "media-arts-sport": "Media, arts & sport",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/doubling-down-on-genocide/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/doubling-down-on-genocide/",
+   "title": "Doubling down on genocide",
+   "date": "2023-11-02",
+   "lead": "Sir Keir’s Chatham House speech shows exactly where he stands. But, asks Kevin Bean, where will the official Labour left go, given the massive popular movement against Israel’s war on Gaza? An uncertain tincture of courage combines with continued fear for careers and expense accounts",
+   "lead_source": "editorial",
+   "authors": [
+    "Kevin Bean"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/unity-based-on-solid-principles/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/unity-based-on-solid-principles/",
+   "title": "Unity based on solid principles",
+   "date": "2023-11-02",
+   "lead": "Mike Macnair replies to criticism of the CPGB on partyism and explains why we uphold the use of sharp open polemics and reject the soggy methods of diplomacy",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "programmes": "Programmes",
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/transition-to-nowhere/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/transition-to-nowhere/",
+   "title": "Transition to nowhere",
+   "date": "2023-11-02",
+   "lead": "The so-called transitional method relies on economism and spontaneity. Jack Conrad makes the case for the minimum-maximum programme and the struggle to win the battle for democracy",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/a-potent-cause/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/a-potent-cause/",
+   "title": "A potent cause",
+   "date": "2023-11-02",
+   "lead": "Israel’s genocidal assault on Gaza creates complex problems for the dictatorial regimes in the region. Yassamine Mather examines the different responses both from above and below",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/what-happened-to-solidarity/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/what-happened-to-solidarity/",
+   "title": "What happened to solidarity?",
+   "date": "2023-11-02",
+   "lead": "Anne McShane celebrates the fellow feeling with the Palestinians and notes the drift of Sinn Féin into the mainstream pro-Israel consensus",
+   "lead_source": "editorial",
+   "authors": [
+    "Anne McShane"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/digging-to-resist/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/digging-to-resist/",
+   "title": "Digging to resist",
+   "date": "2023-11-02",
+   "lead": "The Gaza metro of underground tunnels presents a formidable challenge for the Israeli killing machine. In this case, writes Eddie Ford, the weak might just overcome the strong",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/online-communist-forum-sunday-november-5-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/online-communist-forum-sunday-november-5-5pm/",
+   "title": "Online Communist Forum, Sunday November 5 5pm",
+   "date": "2023-11-02",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1465/through-barrier/": {
+   "url": "https://weeklyworker.co.uk/worker/1465/through-barrier/",
+   "title": "Through barrier",
+   "date": "2023-11-02",
+   "lead": "More good news, comrades. Thanks to a very welcome £574 donated to the Weekly Worker fighting fund in the last six days of the month, we got past our £2,250 target for October to reach £2,331.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -33203,7 +33657,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2014/": {
-   "checked": 1795723801,
+   "checked": 1798787513,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/1039/",
@@ -36091,7 +36545,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-12-04",
+    "checked": "2027-01-01",
     "in_menu": false
    },
    "socialist-workers-party": {
@@ -36181,7 +36635,7 @@
     },
     "children": {},
     "validators": {},
-    "checked": "2026-12-04",
+    "checked": "2027-01-01",
     "in_menu": false
    },
    "alliance-for-workers-liberty": {
