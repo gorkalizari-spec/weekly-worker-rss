@@ -2508,7 +2508,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1613/": {
-   "checked": 1798747088,
+   "checked": 1798833584,
    "details_checked": 1796943771,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798787513,
+   "checked": 1798833584,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -7522,6 +7522,112 @@
     },
     "https://weeklyworker.co.uk/worker/1465/through-barrier/": {
      "signature": "2b60ebe884a6b7bf667ba792",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1464/": {
+   "checked": 1798833584,
+   "details_checked": 1798833584,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1464/genocide-in-gaza/": {
+     "signature": "5f77f2fd5e8b65b8b620413e",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/letters/": {
+     "signature": "0922d06b5268c8fd726be0ce",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/expect-the-worst/": {
+     "signature": "2b148e0160b157af0247fd83",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/opportunism-in-matters-of-organisation/": {
+     "signature": "5366b520c8a6bf51f164752b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/etymology-of-terror/": {
+     "signature": "73b2b8f31d40db77c68ca735",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/unprecedented-numbers-for-palestine/": {
+     "signature": "6824c65b7b31946610a17933",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/named-after-the-leaderene/": {
+     "signature": "7037feb1eb7d34cdde675cb7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/joe-bidens-two-front-war/": {
+     "signature": "f6d306cca3558653bc626767",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/rhetoric-and-double-talk/": {
+     "signature": "6225303bc348614853b8bf94",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/deserting-the-ship/": {
+     "signature": "acbe87b95bbe1f06dde5949b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/online-communist-forum-sunday-october-29-5pm/": {
+     "signature": "3eee40313f0dd3560af0eb7b",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1464/show-your-face/": {
+     "signature": "c949c24f8569f91f53a1ac97",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1463/": {
+   "checked": 1798833584,
+   "details_checked": 1798833584,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1463/what-you-need-to-know-about-hamas/": {
+     "signature": "3e603ecc673f7a02229f3266",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/letters/": {
+     "signature": "5b7c672087bd3110638e202a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/dont-mention-apartheid/": {
+     "signature": "ade0e211709e50e82ad07a36",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/the-nature-of-the-beast/": {
+     "signature": "0cfc177bf72c44c518835e78",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/not-tough-on-the-causes/": {
+     "signature": "00a8c311342e52ec99b06c09",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/getting-in-touch/": {
+     "signature": "b942f470e82c8fa6d4e51169",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/placing-demands-on-labour/": {
+     "signature": "f9505164b28c65eca88b57ee",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/week-in-the-hall-of-mirrors/": {
+     "signature": "8009910fbfae62b2d2068b6a",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/online-communist-forum-sunday-october-22-5pm/": {
+     "signature": "b8c96b2eb4c34954afccddc0",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1463/double-not-quits/": {
+     "signature": "0c29c9ab45913e779c83a198",
      "validators": {}
     }
    },
@@ -32971,6 +33077,374 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1464/genocide-in-gaza/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/genocide-in-gaza/",
+   "title": "Genocide in Gaza",
+   "date": "2023-10-26",
+   "lead": "Electricity cut off, no petrol, an absence of drinkable water, together with grotesquely reduced healthcare, all point in one direction, warns Ian Spencer",
+   "lead_source": "editorial",
+   "authors": [
+    "Ian Spencer"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/letters/",
+   "title": "Letters",
+   "date": "2023-10-26",
+   "lead": "Reactionary; Genuine unity; Critical support; Not terrorist; Ever so ’umble",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Harvey",
+    "Andrew Northall",
+    "Gerry Downing",
+    "GG",
+    "Caitriona Rylance"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/expect-the-worst/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/expect-the-worst/",
+   "title": "Expect the worst",
+   "date": "2023-10-26",
+   "lead": "October 7 was a disaster for the Palestinian people because it has created the conditions for yet another round of ethnic cleansing. There is also the danger, argues Moshé Machover, of a wider regional conflagration",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/opportunism-in-matters-of-organisation/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/opportunism-in-matters-of-organisation/",
+   "title": "Opportunism in matters of organisation",
+   "date": "2023-10-26",
+   "lead": "While we broadly agreed over Israel and Gaza, we sharply disagreed over membership commitment and maintaining barriers. James Harvey reports",
+   "lead_source": "editorial",
+   "authors": [
+    "James Harvey"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "left-unity": "Marxist unity",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/etymology-of-terror/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/etymology-of-terror/",
+   "title": "Etymology of terror",
+   "date": "2023-10-26",
+   "lead": "Accusations of terrorism have become all but meaningless. Paul Demarty examines the strategy, tactics and hypocrisy of the T-word",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/unprecedented-numbers-for-palestine/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/unprecedented-numbers-for-palestine/",
+   "title": "Unprecedented numbers for Palestine",
+   "date": "2023-10-26",
+   "lead": "Ryan Frost gives his impressions of the demonstrations and why it is vital to go beyond the essentially circular politics of protest",
+   "lead_source": "editorial",
+   "authors": [
+    "Ryan Frost"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/named-after-the-leaderene/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/named-after-the-leaderene/",
+   "title": "Named after the leaderene",
+   "date": "2023-10-26",
+   "lead": "Sahra Wagenknecht is that rarest of rare things - a popular politician - and she is set on a split with Die Linke and going her own way. Carla Roberts takes a look at her BSW project",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "european-left": "European left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/joe-bidens-two-front-war/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/joe-bidens-two-front-war/",
+   "title": "Joe Biden’s two-front war",
+   "date": "2023-10-26",
+   "lead": "Economically more and more debt, diplomatically more and more enemies, militarily more and more wars. Daniel Lazare sees imperial overload",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/rhetoric-and-double-talk/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/rhetoric-and-double-talk/",
+   "title": "Rhetoric and double talk",
+   "date": "2023-10-26",
+   "lead": "How will the Islamic Republic react to Gaza? Yassamine Mather explains why the masses are for the moment largely passive and how that could easily change",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/deserting-the-ship/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/deserting-the-ship/",
+   "title": "Deserting the ship",
+   "date": "2023-10-26",
+   "lead": "Birds of ill omen are flying for Rishi Sunak and the Tory government. After two big by-election wins, Sir Keir increasingly looks like a prime minister in waiting, writes Eddie Ford",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/online-communist-forum-sunday-october-29-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/online-communist-forum-sunday-october-29-5pm/",
+   "title": "Online Communist Forum, Sunday October 29 5pm",
+   "date": "2023-10-26",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1464/show-your-face/": {
+   "url": "https://weeklyworker.co.uk/worker/1464/show-your-face/",
+   "title": "Show your face!",
+   "date": "2023-10-26",
+   "lead": "In stark contrast to last week, a rather meagre £387 was donated to the Weekly Worker fighting fund over the last seven days. That takes our running total up to £1,757 towards our £2,250 monthly target - in other words, we still need just under £500 in just six days.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/what-you-need-to-know-about-hamas/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/what-you-need-to-know-about-hamas/",
+   "title": "What you need to know about Hamas",
+   "date": "2023-10-19",
+   "lead": "Eddie Ford looks at the history and politics of what is a deeply reactionary organisation and how we could win the battle of ideas",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "religion": "Religion",
+    "war-and-peace": "War and peace"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/letters/",
+   "title": "Letters",
+   "date": "2023-10-19",
+   "lead": "Hamas empathy; Fascist crime; Iran link; Not an ally?; Grotesque; More bunk",
+   "lead_source": "editorial",
+   "authors": [
+    "Pete Gregson",
+    "Roland Laycock",
+    "Louis Shawcross",
+    "David Lindsay",
+    "Bruno Kretzschmar",
+    "Tony Clark"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/dont-mention-apartheid/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/dont-mention-apartheid/",
+   "title": "Don’t mention apartheid",
+   "date": "2023-10-19",
+   "lead": "Sir Keir bans Labour banners at Palestine demonstrations, Jeremy Corbyn appeals to‘international law’, while the Campaign Group of Socialist MPs sticks to empty platitudes, reports Carla Roberts",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "labour": "Labour",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/the-nature-of-the-beast/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/the-nature-of-the-beast/",
+   "title": "The nature of the beast",
+   "date": "2023-10-19",
+   "lead": "Could the Soviet Union be described as a ‘workers’ state’ of any type? Drawing on the groundbreaking work of Hillel Ticktin, Yassamine Mather says that the only serious answer must be an emphatic ‘no’",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/not-tough-on-the-causes/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/not-tough-on-the-causes/",
+   "title": "Not tough on the causes",
+   "date": "2023-10-19",
+   "lead": "The prison system is in deep trouble. Mike Macnair suggests that there is more to it than bad government",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "drugs": "Drugs"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/getting-in-touch/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/getting-in-touch/",
+   "title": "Getting in touch",
+   "date": "2023-10-19",
+   "lead": "Jack Conrad takes up the offer made by Will McMahon and Nick Wrack about talks and joint work towards creating the basis for a mass Communist Party",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/placing-demands-on-labour/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/placing-demands-on-labour/",
+   "title": "Placing demands on Labour",
+   "date": "2023-10-19",
+   "lead": "Jack Bernard retells the hoary old tale of the inadequacies of the minimum-maximum programme of classical Marxism and the wonders that can be performed once equipped with transitional demands",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Bernard"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/week-in-the-hall-of-mirrors/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/week-in-the-hall-of-mirrors/",
+   "title": "Week in the hall of mirrors",
+   "date": "2023-10-19",
+   "lead": "Reporting of Israel’s assault on Gaza provides an object lesson in how the bourgeois media works, argues Paul Demarty",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "war-and-peace": "War and peace",
+    "middle-east": "Middle East"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/online-communist-forum-sunday-october-22-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/online-communist-forum-sunday-october-22-5pm/",
+   "title": "Online Communist Forum, Sunday October 22 5pm",
+   "date": "2023-10-19",
+   "lead": "A week in politics - political report from CPGB’s Provisional Central Committee and discussion",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1463/double-not-quits/": {
+   "url": "https://weeklyworker.co.uk/worker/1463/double-not-quits/",
+   "title": "Double, not quits!",
+   "date": "2023-10-19",
+   "lead": "In sharp contrast to last week, the Weekly Worker fighting fund shot up by a very substantial £809 over the last seven days, taking our running total for October up to £1,370 towards our £2,250 monthly target. Well done, everybody!",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -33711,7 +34185,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2013/": {
-   "checked": 1795723801,
+   "checked": 1798833584,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/991/",
