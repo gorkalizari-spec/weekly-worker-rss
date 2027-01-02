@@ -2,7 +2,7 @@
  "version": 1,
  "issues": {
   "https://weeklyworker.co.uk/worker/1611/": {
-   "checked": 1798699519,
+   "checked": 1798872181,
    "details_checked": 1795723648,
    "complete": true,
    "validators": {},
@@ -3663,7 +3663,7 @@
    "retry": 0
   },
   "https://weeklyworker.co.uk/worker/1614/": {
-   "checked": 1798833584,
+   "checked": 1798872181,
    "details_checked": 1797545660,
    "complete": true,
    "validators": {},
@@ -7628,6 +7628,112 @@
     },
     "https://weeklyworker.co.uk/worker/1463/double-not-quits/": {
      "signature": "0c29c9ab45913e779c83a198",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1462/": {
+   "checked": 1798872181,
+   "details_checked": 1798872181,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1462/oppression-breeds-resistance/": {
+     "signature": "3687c3dbc8b6811b3830c8a7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/letters/": {
+     "signature": "8a9687b4f434e9aa24d10dc2",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/two-term-chatter-being-heard/": {
+     "signature": "03a1d0ef616101557be31820",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/backing-a-winner/": {
+     "signature": "5b24ae9e4e687f511f3da7cd",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/following-the-national-road/": {
+     "signature": "43c0d425014a8b9d2dba7e76",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/bidens-sinking-ship/": {
+     "signature": "05a71877e4d3f020b7c53092",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/heading-for-the-rocks/": {
+     "signature": "e8954b08b0deea05cc257109",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/get-in-touch-with-us/": {
+     "signature": "ede32e44d1a9242b03c19c21",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/part-of-the-western-order/": {
+     "signature": "a8ff21da5a45dbdcbab0db99",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/online-communist-forum-sunday-october-15-5pm/": {
+     "signature": "bdb48340b62d03725186d4a4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1462/dont-let-us-down/": {
+     "signature": "85c2539edcff0a5b72c304d3",
+     "validators": {}
+    }
+   },
+   "retry": 0
+  },
+  "https://weeklyworker.co.uk/worker/1461/": {
+   "checked": 1798872181,
+   "details_checked": 1798872181,
+   "complete": true,
+   "validators": {},
+   "items": {
+    "https://weeklyworker.co.uk/worker/1461/staring-at-an-electoral-drubbing/": {
+     "signature": "58e08161720f38840ee0ad73",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/letters/": {
+     "signature": "b29f4ead7d453f6cae7f79eb",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/the-last-emperor/": {
+     "signature": "a9cb746987d97ae170286427",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/not-much-left-of-the-left/": {
+     "signature": "d5d42ff22d6297226f1fb961",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/debating-unity-in-socialist-alliance/": {
+     "signature": "33561dbc9bc7723ec1a06556",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/liberals-and-authoritarians/": {
+     "signature": "8a1cc0fb3ad0806e4038c259",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/hiding-in-the-shadows/": {
+     "signature": "aed09c61ff3659f9b600ab3d",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/state-oppression-and-a-turncoat/": {
+     "signature": "3d8a3e1c996f5388e386fcc4",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/europe-swings-right/": {
+     "signature": "83e31aa25eae3e6c6c191646",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/online-communist-forum-sunday-october-8-5pm/": {
+     "signature": "a090ef31f32fdf5fd54fe0b7",
+     "validators": {}
+    },
+    "https://weeklyworker.co.uk/worker/1461/you-did-it/": {
+     "signature": "a159e2da8b020714eec598a8",
      "validators": {}
     }
    },
@@ -33445,6 +33551,375 @@
    "categories": {
     "fighting-fund": "Fighting fund"
    }
+  },
+  "https://weeklyworker.co.uk/worker/1462/oppression-breeds-resistance/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/oppression-breeds-resistance/",
+   "title": "Oppression breeds resistance",
+   "date": "2023-10-12",
+   "lead": "A revolt of the hopeless by the hopeless for the hopeless. Moshé Machover explores the background to the predictable Hamas attack on Israel and the likely consequences",
+   "lead_source": "editorial",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?",
+    "war-and-peace": "War and peace",
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/letters/",
+   "title": "Letters",
+   "date": "2023-10-12",
+   "lead": "Dues issues; Within and around; Outsider; Criticise Hamas; Wet dreams; Schrödinger’s cat",
+   "lead_source": "editorial",
+   "authors": [
+    "Jack Conrad",
+    "Caitriona Rylance",
+    "Lawrence Parker",
+    "Daniel Lazare",
+    "Gerry Downing",
+    "John Wake"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/two-term-chatter-being-heard/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/two-term-chatter-being-heard/",
+   "title": "Two-term chatter being heard",
+   "date": "2023-10-12",
+   "lead": "James Harvey reports on the stage-managed Labour conference, the courting of big business and unconditional support for Israeli colonial oppression",
+   "lead_source": "editorial",
+   "authors": [
+    "James Harvey"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/backing-a-winner/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/backing-a-winner/",
+   "title": "Backing a winner",
+   "date": "2023-10-12",
+   "lead": "Rupert Murdoch may well bring his papers in behind Sir Keir - but how great is his influence in Britain nowadays? Paul Demarty investigates",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "labour": "Labour"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/following-the-national-road/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/following-the-national-road/",
+   "title": "Following the national road",
+   "date": "2023-10-12",
+   "lead": "Defeat for the SNP in the Rutherglen and Hamilton West by-election is probably a foretaste of what will happen in the general election, yet much of the left still clings to petty nationalism. Mike Macnair offers a radical alternative",
+   "lead_source": "editorial",
+   "authors": [
+    "Mike Macnair"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state",
+    "scottish-socialist-party": "Scottish Socialist Party",
+    "socialist-party-in-england-and-wales": "Socialist Party in England and Wales",
+    "counterfire": "Counterfire"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/bidens-sinking-ship/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/bidens-sinking-ship/",
+   "title": "Biden’s sinking ship",
+   "date": "2023-10-12",
+   "lead": "The greater the disarray, the greater the odds that Trump will return to the White House. Daniel Lazare charts the administration’s self-inflicted woes and the necessity of breaking with the Democrats",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism",
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/heading-for-the-rocks/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/heading-for-the-rocks/",
+   "title": "Heading for the rocks",
+   "date": "2023-10-12",
+   "lead": "Hand-picked advisors and no power. The Voice referendum offers no solution when it comes to Aboriginal rights, argues Martin Greenfield",
+   "lead_source": "editorial",
+   "authors": [
+    "Martin Greenfield"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "racism": "Racism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/get-in-touch-with-us/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/get-in-touch-with-us/",
+   "title": "Get in touch with us",
+   "date": "2023-10-12",
+   "lead": "We have all been thrown back over the last 30-40 years. Will McMahon and Nick Wrack make a call to all who agree with, or can accept, their statement",
+   "lead_source": "editorial",
+   "authors": [
+    "Nick Wrack",
+    "Will McMahon"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "party-programme": "Party & Programme"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/part-of-the-western-order/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/part-of-the-western-order/",
+   "title": "Part of the western order",
+   "date": "2023-10-12",
+   "lead": "Yassamine Mather is not celebrating the 2023 Nobel Peace Prize won by Narges Mohammadi, a liberal but brave human rights activist. She is being cynically used as part of the ideological preparations for a military attack on Iran",
+   "lead_source": "editorial",
+   "authors": [
+    "Yassamine Mather"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "what-is-imperialism": "What is imperialism?"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/online-communist-forum-sunday-october-15-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/online-communist-forum-sunday-october-15-5pm/",
+   "title": "Online Communist Forum, Sunday October 15 5pm",
+   "date": "2023-10-12",
+   "lead": "A week in politics - political report from the CPGB’s Provisional Central Committee",
+   "lead_source": "excerpt",
+   "authors": [
+    "Provisional Central Committee of the CPGB"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1462/dont-let-us-down/": {
+   "url": "https://weeklyworker.co.uk/worker/1462/dont-let-us-down/",
+   "title": "Don’t let us down",
+   "date": "2023-10-12",
+   "lead": "As usual for the second week of the month, the last seven days saw a bit of a drop, compared to the first. As I reported last week, we raised £336 in the first four days of October, while in the second (full) week just £225 came our way.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/staring-at-an-electoral-drubbing/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/staring-at-an-electoral-drubbing/",
+   "title": "Staring at an electoral drubbing",
+   "date": "2023-10-05",
+   "lead": "Peddling conspiracy theories, bashing the EU, migrants and the undeserving poor - no wonder Nigel Farage loved it. But, writes Eddie Ford, this year’s Tory conference was dominated by one issue: HS2",
+   "lead_source": "editorial",
+   "authors": [
+    "Eddie Ford"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "technology": "Technology",
+    "finance-capital": "Finance capital"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/letters/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/letters/",
+   "title": "Letters",
+   "date": "2023-10-05",
+   "lead": "Fund translations; Bankrupting dues; Whole left; Severe punishment; Prison rights; Cancel visit; Abolish Ofcom",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul B Smith",
+    "Sam Turner",
+    "Mike Macnair",
+    "Andrew Northall",
+    "Gaby Rubin",
+    "Dermot Hudson",
+    "David Lindsay"
+   ],
+   "sections": {},
+   "categories": {
+    "letters": "Letters"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/the-last-emperor/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/the-last-emperor/",
+   "title": "The last emperor",
+   "date": "2023-10-05",
+   "lead": "Rupert Murdoch is due to step down as chair of Fox and News Corp. In his place will come his lacklustre son, Lachlan. Paul Demarty finds much of interest in Michael Wolff’s latest blockbuster about the real-life version of the TV drama ‘Succession’",
+   "lead_source": "editorial",
+   "authors": [
+    "Paul Demarty"
+   ],
+   "sections": {
+    "society-culture": "Society & Culture"
+   },
+   "categories": {
+    "united-states": "United States"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/not-much-left-of-the-left/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/not-much-left-of-the-left/",
+   "title": "Not much left of the left",
+   "date": "2023-10-05",
+   "lead": "So many rival projects and not a serious idea amongst the lot of them. A week ahead of the Liverpool conference, Carla Roberts looks at what little remains of the once mighty Corbyn movement",
+   "lead_source": "editorial",
+   "authors": [
+    "Carla Roberts"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "trade-unions": "Trade unions",
+    "the-left": "The left"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/debating-unity-in-socialist-alliance/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/debating-unity-in-socialist-alliance/",
+   "title": "Debating unity in Socialist Alliance",
+   "date": "2023-10-05",
+   "lead": "Recently there has been talk going around about CPGB-AWL ‘fusion talks’ in the early 2000s. There were talks, that is for sure, but not about fusion. This was before the Iraq war and in the context of the Socialist Alliance, which brought together six principal organisations, including the CPGB, AWL, SPEW and SWP. In the interests of clarity and to encourage worthwhile left unity, we republish our report from October 2 2002 of the CPGB’s membership aggregate, written by Mary Godwin",
+   "lead_source": "editorial",
+   "authors": [
+    "Mary Godwin"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "democratic-centralism": "Democratic centralism",
+    "bolshevism": "Bolshevism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/liberals-and-authoritarians/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/liberals-and-authoritarians/",
+   "title": "Liberals and authoritarians",
+   "date": "2023-10-05",
+   "lead": "Joe Biden does not, cannot, understand the MAGA movement. Daniel Lazare looks at his September 28 speech and finds something rotten in the state of America",
+   "lead_source": "editorial",
+   "authors": [
+    "Daniel Lazare"
+   ],
+   "sections": {
+    "imperialism-war": "Imperialism & War"
+   },
+   "categories": {
+    "republican-democracy": "Republican democracy"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/hiding-in-the-shadows/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/hiding-in-the-shadows/",
+   "title": "Hiding in the shadows",
+   "date": "2023-10-05",
+   "lead": "Interest rates are at a long-term high and look set to stay that way for at least a couple of years more. Michael Roberts warns that there are likely to be severe economic consequences",
+   "lead_source": "editorial",
+   "authors": [
+    "Michael Roberts"
+   ],
+   "sections": {
+    "capitalism-crisis": "Capitalism & Crisis"
+   },
+   "categories": {
+    "finance-capital": "Finance capital"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/state-oppression-and-a-turncoat/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/state-oppression-and-a-turncoat/",
+   "title": "State oppression and a turncoat",
+   "date": "2023-10-05",
+   "lead": "David John Douglass reviews Richard O’Rawe, Stakeknife’s dirty war: the inside story of Scappaticci, the IRA’s Nutting Squad and the British spooks who ran the war Merrion Press, 2023, pp272, £14.95",
+   "lead_source": "editorial",
+   "authors": [
+    "Dave Douglass"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "uk-state": "UK state"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/europe-swings-right/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/europe-swings-right/",
+   "title": "Europe swings right",
+   "date": "2023-10-05",
+   "lead": "With far-right parties making big gains and set for further advance in EU elections in 2024, Kevin Bean asks how the left should respond",
+   "lead_source": "editorial",
+   "authors": [
+    "Kevin Bean"
+   ],
+   "sections": {
+    "democracy-state": "Democracy & State"
+   },
+   "categories": {
+    "nationalism": "Nationalism"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/online-communist-forum-sunday-october-8-5pm/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/online-communist-forum-sunday-october-8-5pm/",
+   "title": "Online Communist Forum, Sunday October 8 5pm",
+   "date": "2023-10-05",
+   "lead": "Israel \"at war with Hamas\", with speaker Moshe Machover",
+   "lead_source": "excerpt",
+   "authors": [
+    "Moshe Machover"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "events": "Events"
+   }
+  },
+  "https://weeklyworker.co.uk/worker/1461/you-did-it/": {
+   "url": "https://weeklyworker.co.uk/worker/1461/you-did-it/",
+   "title": "You did it!",
+   "date": "2023-10-05",
+   "lead": "Good news, comrade readers! Thanks to some splendid donations received in the last few days of the month, we managed to scrape past that monthly Weekly Worker fighting fund target of £2,250.",
+   "lead_source": "excerpt",
+   "authors": [
+    "Robbie Rix"
+   ],
+   "sections": {
+    "party-programme": "Party & Programme"
+   },
+   "categories": {
+    "fighting-fund": "Fighting fund"
+   }
   }
  },
  "official": {
@@ -34238,7 +34713,7 @@
    ]
   },
   "https://weeklyworker.co.uk/worker/year/2012/": {
-   "checked": 1795723801,
+   "checked": 1798872181,
    "validators": {},
    "links": [
     "https://weeklyworker.co.uk/worker/944/",
@@ -36886,6 +37361,12 @@
    "socialist-resistance": {
     "party-programme": "Party & Programme"
    },
+   "socialist-party-in-england-and-wales": {
+    "party-programme": "Party & Programme"
+   },
+   "scottish-socialist-party": {
+    "party-programme": "Party & Programme"
+   },
    "reports": {
     "cpgb-news": "CPGB News"
    },
@@ -36902,6 +37383,9 @@
     "cpgb-news": "CPGB News"
    },
    "european-left": {
+    "party-programme": "Party & Programme"
+   },
+   "counterfire": {
     "party-programme": "Party & Programme"
    },
    "communist-party-of-britain": {
@@ -37042,6 +37526,26 @@
     "checked": "2026-12-24",
     "in_menu": false
    },
+   "socialist-party-in-england-and-wales": {
+    "name": "Socialist Party in England and Wales",
+    "parents": {
+     "the-left": "The left"
+    },
+    "children": {},
+    "validators": {},
+    "checked": "2027-01-02",
+    "in_menu": false
+   },
+   "scottish-socialist-party": {
+    "name": "Scottish Socialist Party",
+    "parents": {
+     "left-unity": "Marxist unity"
+    },
+    "children": {},
+    "validators": {},
+    "checked": "2027-01-02",
+    "in_menu": false
+   },
    "reports": {
     "name": "Reports",
     "parents": {
@@ -37100,6 +37604,16 @@
     "children": {},
     "validators": {},
     "checked": "2026-12-24",
+    "in_menu": false
+   },
+   "counterfire": {
+    "name": "Counterfire",
+    "parents": {
+     "the-left": "The left"
+    },
+    "children": {},
+    "validators": {},
+    "checked": "2027-01-02",
     "in_menu": false
    },
    "communist-party-of-britain": {
